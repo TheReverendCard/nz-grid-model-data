@@ -2,92 +2,92 @@
   "model_year": 2024,
   "method": "Monthly installed residential solar capacity, linearly averaged between month-end observations, multiplied by scenario-specific annual PV yield.",
   "capacity": {
-    "year_start_mw": 250.475,
-    "year_end_mw": 322.133,
-    "capacity_weighted_annual_average_mw": 286.133484,
+    "year_start_mw": 250.48,
+    "year_end_mw": 322.143,
+    "capacity_weighted_annual_average_mw": 286.143272,
     "monthly": [
       {
         "month": "2024-01",
-        "start_capacity_mw": 250.475,
-        "end_capacity_mw": 254.436,
-        "average_capacity_mw": 252.4555,
+        "start_capacity_mw": 250.48,
+        "end_capacity_mw": 254.446,
+        "average_capacity_mw": 252.463,
         "days": 31
       },
       {
         "month": "2024-02",
-        "start_capacity_mw": 254.436,
-        "end_capacity_mw": 259.649,
-        "average_capacity_mw": 257.0425,
+        "start_capacity_mw": 254.446,
+        "end_capacity_mw": 259.659,
+        "average_capacity_mw": 257.0525,
         "days": 29
       },
       {
         "month": "2024-03",
-        "start_capacity_mw": 259.649,
-        "end_capacity_mw": 265.675,
-        "average_capacity_mw": 262.662,
+        "start_capacity_mw": 259.659,
+        "end_capacity_mw": 265.685,
+        "average_capacity_mw": 262.672,
         "days": 31
       },
       {
         "month": "2024-04",
-        "start_capacity_mw": 265.675,
-        "end_capacity_mw": 272.834,
-        "average_capacity_mw": 269.2545,
+        "start_capacity_mw": 265.685,
+        "end_capacity_mw": 272.844,
+        "average_capacity_mw": 269.2645,
         "days": 30
       },
       {
         "month": "2024-05",
-        "start_capacity_mw": 272.834,
-        "end_capacity_mw": 282.885,
-        "average_capacity_mw": 277.8595,
+        "start_capacity_mw": 272.844,
+        "end_capacity_mw": 282.895,
+        "average_capacity_mw": 277.8695,
         "days": 31
       },
       {
         "month": "2024-06",
-        "start_capacity_mw": 282.885,
-        "end_capacity_mw": 287.767,
-        "average_capacity_mw": 285.326,
+        "start_capacity_mw": 282.895,
+        "end_capacity_mw": 287.777,
+        "average_capacity_mw": 285.336,
         "days": 30
       },
       {
         "month": "2024-07",
-        "start_capacity_mw": 287.767,
-        "end_capacity_mw": 293.466,
-        "average_capacity_mw": 290.6165,
+        "start_capacity_mw": 287.777,
+        "end_capacity_mw": 293.476,
+        "average_capacity_mw": 290.6265,
         "days": 31
       },
       {
         "month": "2024-08",
-        "start_capacity_mw": 293.466,
-        "end_capacity_mw": 298.313,
-        "average_capacity_mw": 295.8895,
+        "start_capacity_mw": 293.476,
+        "end_capacity_mw": 298.323,
+        "average_capacity_mw": 295.8995,
         "days": 31
       },
       {
         "month": "2024-09",
-        "start_capacity_mw": 298.313,
-        "end_capacity_mw": 303.921,
-        "average_capacity_mw": 301.117,
+        "start_capacity_mw": 298.323,
+        "end_capacity_mw": 303.931,
+        "average_capacity_mw": 301.127,
         "days": 30
       },
       {
         "month": "2024-10",
-        "start_capacity_mw": 303.921,
-        "end_capacity_mw": 310.479,
-        "average_capacity_mw": 307.2,
+        "start_capacity_mw": 303.931,
+        "end_capacity_mw": 310.489,
+        "average_capacity_mw": 307.21,
         "days": 31
       },
       {
         "month": "2024-11",
-        "start_capacity_mw": 310.479,
-        "end_capacity_mw": 316.796,
-        "average_capacity_mw": 313.6375,
+        "start_capacity_mw": 310.489,
+        "end_capacity_mw": 316.806,
+        "average_capacity_mw": 313.6475,
         "days": 30
       },
       {
         "month": "2024-12",
-        "start_capacity_mw": 316.796,
-        "end_capacity_mw": 322.133,
-        "average_capacity_mw": 319.4645,
+        "start_capacity_mw": 316.806,
+        "end_capacity_mw": 322.143,
+        "average_capacity_mw": 319.4745,
         "days": 31
       }
     ]
@@ -96,23 +96,23 @@
     "low": {
       "specific_yield_kwh_per_kwp_year": 1000.0,
       "retained_behind_meter_fraction": 0.4,
-      "gross_residential_pv_generation_mwh": 286133.484,
-      "retained_behind_meter_pv_mwh": 114453.393,
-      "estimated_grid_export_mwh": 171680.09
+      "gross_residential_pv_generation_mwh": 286143.272,
+      "retained_behind_meter_pv_mwh": 114457.309,
+      "estimated_grid_export_mwh": 171685.963
     },
     "central": {
       "specific_yield_kwh_per_kwp_year": 1150.0,
       "retained_behind_meter_fraction": 0.5,
-      "gross_residential_pv_generation_mwh": 329053.506,
-      "retained_behind_meter_pv_mwh": 164526.753,
-      "estimated_grid_export_mwh": 164526.753
+      "gross_residential_pv_generation_mwh": 329064.763,
+      "retained_behind_meter_pv_mwh": 164532.381,
+      "estimated_grid_export_mwh": 164532.381
     },
     "high": {
       "specific_yield_kwh_per_kwp_year": 1250.0,
       "retained_behind_meter_fraction": 0.6,
-      "gross_residential_pv_generation_mwh": 357666.855,
-      "retained_behind_meter_pv_mwh": 214600.113,
-      "estimated_grid_export_mwh": 143066.742
+      "gross_residential_pv_generation_mwh": 357679.09,
+      "retained_behind_meter_pv_mwh": 214607.454,
+      "estimated_grid_export_mwh": 143071.636
     }
   },
   "accounting": {
