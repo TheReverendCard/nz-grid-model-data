@@ -90,9 +90,9 @@
       "mwh_per_mm3": 255.484
     }
   },
-  "complete_daily_observations": 16437,
+  "complete_daily_observations": 16802,
   "first_complete_date": "1980-01-01",
-  "last_complete_date": "2024-12-31",
+  "last_complete_date": "2025-12-31",
   "historical_min": {
     "date": "1992-06-11",
     "energy_equivalent_gwh": 775.667
@@ -371,6 +371,12 @@
       "min_gwh": 1138.111,
       "max_gwh": 3841.928,
       "mean_gwh": 2603.681
+    },
+    "2025": {
+      "days": 365,
+      "min_gwh": 1712.566,
+      "max_gwh": 4209.714,
+      "mean_gwh": 2820.532
     }
   },
   "important_limitations": [

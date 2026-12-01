@@ -1,722 +1,750 @@
 {
   "source": "New Zealand Electricity Authority EMI Azure Blob Storage",
   "prefix": "Datasets/Environment/HydrologicalModellingDataset/",
-  "blob_count": 118,
+  "blob_count": 123,
   "components": {
     "1_InfrastructureAndHydroConstraintAttributes": [
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/20241231_InfrastructureAndHydroConstraintAttributes.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:50:54 GMT",
-        "content_length": "72963",
-        "etag": "0x8DE180F2A03AAE3"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/1 HMD Report 1 - Infrastructure And Hydro Constraint Attributes.pdf",
+        "last_modified": "Mon, 30 Nov 2026 06:41:21 GMT",
+        "content_length": "376799",
+        "etag": "0x8DF4EACF22A49BC"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/DerivedSeriesForStorageCapacityAndSpecificEnergy",
-        "last_modified": "Thu, 30 Oct 2025 23:50:58 GMT",
-        "content_length": "0",
-        "etag": "0x8DE180F2CC71FCB"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/20251231_InfrastructureAndHydroConstraintAttributes.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "72964",
+        "etag": "0x8DF4EAC351DA1F8"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/DerivedSeriesForStorageCapacityAndSpecificEnergy/20231231_EnergyStorageCapacity(DerivedForScheme).csv",
-        "last_modified": "Fri, 13 Dec 2024 03:29:06 GMT",
-        "content_length": "19168565",
-        "etag": "0x8DD1B264C8E223D"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/4 HMD Report 4 - Hydro-power Schemes Background and Descriptions.pdf",
+        "last_modified": "Mon, 30 Nov 2026 06:41:33 GMT",
+        "content_length": "3275472",
+        "etag": "0x8DF4EACF943D814"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/DerivedSeriesForStorageCapacityAndSpecificEnergy/20241231_EnergyStorageCapacity(DerivedForScheme).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:50:59 GMT",
-        "content_length": "19168565",
-        "etag": "0x8DE180F2D042001"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/HMD Report 1 - Infrastructure And Hydro Constraint Attributes.pdf",
-        "last_modified": "Thu, 30 Oct 2025 23:54:47 GMT",
-        "content_length": "350251",
-        "etag": "0x8DE180FB5210432"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/HMD Report 4 - Hydro-power Schemes Background and Descriptions.pdf",
-        "last_modified": "Thu, 30 Oct 2025 23:54:49 GMT",
-        "content_length": "3223067",
-        "etag": "0x8DE180FB63977B8"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes/DerivedSeriesForStorageCapacityAndSpecificEnergy/20251231_EnergyStorageCapacity(DerivedForScheme).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
+        "content_length": "32530410",
+        "etag": "0x8DF4EAC35957D8E"
       }
     ],
-    "2_Flows_20241231": [
+    "2_Flows_20251231": [
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows",
-        "last_modified": "Thu, 30 Oct 2025 23:53:57 GMT",
-        "content_length": "0",
-        "etag": "0x8DE180F972854E6"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/2 HMD Report 2 - Flow Series Description and Methodology.pdf",
+        "last_modified": "Mon, 30 Nov 2026 06:40:42 GMT",
+        "content_length": "968861",
+        "etag": "0x8DF4EACDB105C50"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/FileIndex_DerivedTributaryFlows.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:53:57 GMT",
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/FileIndex_DerivedTributaryFlows.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
         "content_length": "4232",
-        "etag": "0x8DE180F9732177B"
+        "etag": "0x8DF4EAC3523E294"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/NI_ARA_WaikatoAtLakeAratiatia(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:35 GMT",
-        "content_length": "1024649",
-        "etag": "0x8DE180F662955BE"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/NI_ARA_WaikatoAtLakeAratiatia(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1035599",
+        "etag": "0x8DF4EAC34120C77"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/NI_ARI_WaikatoAtLakeArapuni(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:46 GMT",
-        "content_length": "1025967",
-        "etag": "0x8DE180F6CD92C0D"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/NI_ARI_WaikatoAtLakeArapuni(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1036948",
+        "etag": "0x8DF4EAC337CDBD8"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/NI_ATI_WaikatoAtLakeAtiamuri(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:38 GMT",
-        "content_length": "1028646",
-        "etag": "0x8DE180F68561ED5"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/NI_ATI_WaikatoAtLakeAtiamuri(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1039668",
+        "etag": "0x8DF4EAC3333816B"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/NI_KPO_WaikatoAtLakeKarapiro(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:47 GMT",
-        "content_length": "1054525",
-        "etag": "0x8DE180F6DD54214"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/NI_KPO_WaikatoAtLakeKarapiro(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1065781",
+        "etag": "0x8DF4EAC33CD3A17"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/NI_MTI_WaikatoAtLakeMaraetai(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:43 GMT",
-        "content_length": "1051022",
-        "etag": "0x8DE180F6AE5E13D"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/NI_MTI_WaikatoAtLakeMaraetai(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:00 GMT",
+        "content_length": "1062255",
+        "etag": "0x8DF4EAC330B8C8C"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/NI_OHK_WaikatoAtLakeOhakuri(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:36 GMT",
-        "content_length": "1057523",
-        "etag": "0x8DE180F674BDA04"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/NI_OHK_WaikatoAtLakeOhakuri(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1068818",
+        "etag": "0x8DF4EAC358AC547"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/NI_WKM_WaikatoAtLakeWhakamaru(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:40 GMT",
-        "content_length": "1043090",
-        "etag": "0x8DE180F69AA815C"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/NI_WKM_WaikatoAtLakeWhakamaru(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1054286",
+        "etag": "0x8DF4EAC334CAB23"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/NI_WPA_WaikatoAtLakeWaipapa(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:44 GMT",
-        "content_length": "1026255",
-        "etag": "0x8DE180F6BE1F751"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/NI_WPA_WaikatoAtLakeWaipapa(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1037242",
+        "etag": "0x8DF4EAC3399AE77"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/SI_AVI_WaitakiAtLakeAviemore(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:50 GMT",
-        "content_length": "1025615",
-        "etag": "0x8DE180F6F181AEE"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/SI_AVI_WaitakiAtLakeAviemore(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1036580",
+        "etag": "0x8DF4EAC33614188"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/SI_BEN_WaitakiAtLakeBenmore(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:53 GMT",
-        "content_length": "1060227",
-        "etag": "0x8DE180F71250489"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/SI_BEN_WaitakiAtLakeBenmore(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
+        "content_length": "1071570",
+        "etag": "0x8DF4EAC35B6E365"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/SI_CYD_CluthaAtClyde(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:55 GMT",
-        "content_length": "1091482",
-        "etag": "0x8DE180F7251C089"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/SI_CYD_CluthaAtClyde(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1103081",
+        "etag": "0x8DF4EAC3470725B"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/SI_ROX_CluthaAtLakeRoxburgh(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:57 GMT",
-        "content_length": "1033185",
-        "etag": "0x8DE180F735B903D"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/SI_ROX_CluthaAtLakeRoxburgh(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:00 GMT",
+        "content_length": "1044254",
+        "etag": "0x8DF4EAC330858B8"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/DerivedTributoryFlows/SI_WTK_WaitakiAtLakeWaitaki(DerivedForSingleStage)_Tribflow.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:51 GMT",
-        "content_length": "1033342",
-        "etag": "0x8DE180F701B82F5"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/DerivedTributoryFlows/SI_WTK_WaitakiAtLakeWaitaki(DerivedForSingleStage)_Tribflow.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1044412",
+        "etag": "0x8DF4EAC34EEF79F"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/FileIndex_Flows.csv",
-        "last_modified": "Thu, 30 Oct 2025 23:53:55 GMT",
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/FileIndex_Flows.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
         "content_length": "10175",
-        "etag": "0x8DE180F9637AEF6"
+        "etag": "0x8DF4EAC34CE7C55"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/HMD Report 2 - Flow Series Description and Methodology.pdf",
-        "last_modified": "Thu, 30 Oct 2025 23:56:56 GMT",
-        "content_length": "1003538",
-        "etag": "0x8DE181001B6D476"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_ARI_Actual_WaikatoAtArapuni_Tribflow_92724(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1078596",
+        "etag": "0x8DF4EAC34680F25"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/HMD Report 2a - HMD Flow Series Comparison.pdf",
-        "last_modified": "Thu, 30 Oct 2025 23:56:55 GMT",
-        "content_length": "472986",
-        "etag": "0x8DE18100176EE77"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_KPO_Actual_WaikatoAtKarapiro_Tribflow_92714(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1081580",
+        "etag": "0x8DF4EAC355F835F"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_ARI_Actual_WaikatoAtArapuni_Tribflow_92724(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:32 GMT",
-        "content_length": "1067127",
-        "etag": "0x8DE180F40BDEC44"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_MAT_Actual_LakeMatahina_Inflow_93254(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1073032",
+        "etag": "0x8DF4EAC34B07F95"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_KPO_Actual_WaikatoAtKarapiro_Tribflow_92714(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:30 GMT",
-        "content_length": "1070136",
-        "etag": "0x8DE180F3FBB208A"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_MHO_Actual_MangahaoStation_Inflow_97502(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1047663",
+        "etag": "0x8DF4EAC354B1405"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_MAT_Actual_LakeMatahina_Inflow_93254(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:39 GMT",
-        "content_length": "1061639",
-        "etag": "0x8DE180F44E6FF20"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_NA_Natural_MohakaRiverAtRaupunga_Flow_121801(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1077886",
+        "etag": "0x8DF4EAC333862C0"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_MHO_Actual_MangahaoStation_Inflow_97502(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:41 GMT",
-        "content_length": "1036601",
-        "etag": "0x8DE180F45FB0685"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_NA_Natural_NgaruroroRiverAtChesterhope_Flow_123150(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1067428",
+        "etag": "0x8DF4EAC35162955"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_NA_Natural_MohakaRiverAtRaupunga_Flow_121801(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:09 GMT",
-        "content_length": "1066513",
-        "etag": "0x8DE180F56F94BCF"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_NA_Natural_NgaruroroRiverAtKuripapango_Flow_123104(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:00 GMT",
+        "content_length": "1057327",
+        "etag": "0x8DF4EAC3321A9B4"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_NA_Natural_NgaruroroRiverAtChesterhope_Flow_123150(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:14 GMT",
-        "content_length": "1056191",
-        "etag": "0x8DE180F5A122759"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_NA_Natural_NgaruroroRiverAtWhanawhana_Flow_123103(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1067899",
+        "etag": "0x8DF4EAC338AE38F"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_NA_Natural_NgaruroroRiverAtKuripapango_Flow_123104(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:13 GMT",
-        "content_length": "1046132",
-        "etag": "0x8DE180F5908A5E6"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_RHI_Actual_RuahihiStation_Outflow_14130(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1058273",
+        "etag": "0x8DF4EAC347B4639"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_NA_Natural_NgaruroroRiverAtWhanawhana_Flow_123103(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:11 GMT",
-        "content_length": "1056580",
-        "etag": "0x8DE180F58025831"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_RPO_Actual_RangipoStationLinear_Inflow_22790(2).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1064407",
+        "etag": "0x8DF4EAC3462DFC4"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_RHI_Actual_RuahihiStation_Outflow_14130(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:10 GMT",
-        "content_length": "1047179",
-        "etag": "0x8DE180F33BCA6FB"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_RPO_Actual_RangipoStationNonLinear_Inflow_92790(2).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1068439",
+        "etag": "0x8DF4EAC33734059"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_RPO_Actual_RangipoStationLinear_Inflow_22790(2).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:15 GMT",
-        "content_length": "1053190",
-        "etag": "0x8DE180F36E07D7B"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_RTG_Actual_PateaStation_Outflow_34300(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1051845",
+        "etag": "0x8DF4EAC3516C526"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_RPO_Actual_RangipoStationNonLinear_Inflow_92790(2).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:35 GMT",
-        "content_length": "1057155",
-        "etag": "0x8DE180F42CB4ACC"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_TKU_Actual_TokaanuStationLinear_Inflow_22790(3).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
+        "content_length": "1072355",
+        "etag": "0x8DF4EAC35B02DA2"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_RTG_Actual_PateaStation_Outflow_34300(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:19 GMT",
-        "content_length": "1040657",
-        "etag": "0x8DE180F390CD149"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_TKU_Actual_TokaanuStationNonLinear_Inflow_92790(3).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1070654",
+        "etag": "0x8DF4EAC34D61C07"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_TKU_Actual_TokaanuStationLinear_Inflow_22790(3).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:17 GMT",
-        "content_length": "1061027",
-        "etag": "0x8DE180F3802B396"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_TPO_Actual_LakeTaupoInfrastructure_Inflow_72790(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1093560",
+        "etag": "0x8DF4EAC355CEBAF"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_TKU_Actual_TokaanuStationNonLinear_Inflow_92790(3).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:37 GMT",
-        "content_length": "1059358",
-        "etag": "0x8DE180F43D03919"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_TPO_Actual_LakeTaupoLinear_Inflow_22790(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:00 GMT",
+        "content_length": "1094721",
+        "etag": "0x8DF4EAC3320986F"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_TPO_Actual_LakeTaupoInfrastructure_Inflow_72790(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:24 GMT",
-        "content_length": "1082019",
-        "etag": "0x8DE180F3C4D2C6A"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_TPO_Actual_LakeTaupoNonLinear_Inflow_92790(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
+        "content_length": "1094070",
+        "etag": "0x8DF4EAC35C64A75"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_TPO_Actual_LakeTaupoLinear_Inflow_22790(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:14 GMT",
-        "content_length": "1083178",
-        "etag": "0x8DE180F35E551C7"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_TPO_Actual_LakeTaupoOperational_Inflow_42790(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1091987",
+        "etag": "0x8DF4EAC336C8A87"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_TPO_Actual_LakeTaupoNonLinear_Inflow_92790(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:34 GMT",
-        "content_length": "1082517",
-        "etag": "0x8DE180F41C83105"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_TPO_Natural_LakeTaupo_Inflow_62790(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1088662",
+        "etag": "0x8DF4EAC34861A1B"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_TPO_Actual_LakeTaupoOperational_Inflow_42790(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:21 GMT",
-        "content_length": "1080446",
-        "etag": "0x8DE180F3A21E9DB"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_WHE_Actual_WheaoStation_Outflow_15462(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1063258",
+        "etag": "0x8DF4EAC3491B129"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_TPO_Natural_LakeTaupo_Inflow_62790(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:23 GMT",
-        "content_length": "1077150",
-        "etag": "0x8DE180F3B3C31D1"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/NI_WKA_Natural_LakeWaikaremoana_Inflow_3650(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1054744",
+        "etag": "0x8DF4EAC34280231"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_WHE_Actual_WheaoStation_Outflow_15462(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:12 GMT",
-        "content_length": "1052132",
-        "etag": "0x8DE180F34C67695"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_BEN_Actual_LakeBenmoreCombined_Tribflow_98615(2).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1086973",
+        "etag": "0x8DF4EAC34E7A5B0"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/NI_WKA_Natural_LakeWaikaremoana_Inflow_3650(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:01 GMT",
-        "content_length": "1043575",
-        "etag": "0x8DE180F2E681096"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_BEN_Actual_LakeBenmore_Tribflow_98614(4).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1087083",
+        "etag": "0x8DF4EAC33507B20"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_BEN_Actual_LakeBenmoreCombined_Tribflow_98615(2).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:55 GMT",
-        "content_length": "1075515",
-        "etag": "0x8DE180F4E4CDE1C"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_BRR_Natural_WairauRiverAtDipFlat_Flow_160114(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1067974",
+        "etag": "0x8DF4EAC34ECD512"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_BEN_Actual_LakeBenmore_Tribflow_98614(4).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:51 GMT",
-        "content_length": "1075626",
-        "etag": "0x8DE180F4C32B02B"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_COB_Natural_LakeCobb_Inflow_97904(2).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1039519",
+        "etag": "0x8DF4EAC33F15181"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_BRR_Natural_WairauRiverAtDipFlat_Flow_160114(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:16 GMT",
-        "content_length": "1056710",
-        "etag": "0x8DE180F5B3A01ED"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_COL_Actual_LakeColeridge_Inflow_97904(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1066154",
+        "etag": "0x8DF4EAC352DF350"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_COB_Natural_LakeCobb_Inflow_97904(2).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:44 GMT",
-        "content_length": "1028521",
-        "etag": "0x8DE180F481708DA"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_DOB_Actual_GreyAndTaramakauAtDobson(ExclTaipo)_Flow_77106(2).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1106106",
+        "etag": "0x8DF4EAC343B123F"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_COL_Actual_LakeColeridge_Inflow_97904(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:42 GMT",
-        "content_length": "1054932",
-        "etag": "0x8DE180F471AF2E8"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_DOB_Actual_GreyAndTaramakauAtDobson(ExclTaipo)_Flow_77106(2).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:28 GMT",
-        "content_length": "1094440",
-        "etag": "0x8DE180F3EB37391"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_DOB_Actual_GreyAndTaramakauAtDobson(ExclTaipoClosed)_Flow_77106(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:26 GMT",
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_DOB_Actual_GreyAndTaramakauAtDobson(ExclTaipoClosed)_Flow_77106(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
         "content_length": "989174",
-        "etag": "0x8DE180F3D844700"
+        "etag": "0x8DF4EAC33D723B8"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_HBK_Actual_HighbankStation_Outflow_7968(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:03 GMT",
-        "content_length": "1043794",
-        "etag": "0x8DE180F2F980047"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_HBK_Actual_HighbankStation_Outflow_7968(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1054744",
+        "etag": "0x8DF4EAC341010E1"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_HWE_Natural_LakeHawea_Inflow_9170(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:06 GMT",
-        "content_length": "1062357",
-        "etag": "0x8DE180F319EA908"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_HWE_Natural_LakeHawea_Inflow_9170(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1073709",
+        "etag": "0x8DF4EAC3544FA5E"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_MAN_Actual_LakeManapouri(WithMararoaSpill)_Inflow_99551(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:05 GMT",
-        "content_length": "1074546",
-        "etag": "0x8DE180F54C3AAA2"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_MAN_Actual_LakeManapouri(WithMararoaSpill)_Inflow_99551(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1085981",
+        "etag": "0x8DF4EAC35471CEE"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_MAN_Actual_LakeManapouri(WithMararoaSpillAndMinFlowRegime)_Inflow_99552(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:07 GMT",
-        "content_length": "1071225",
-        "etag": "0x8DE180F55D19844"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_MAN_Actual_LakeManapouri(WithMararoaSpillAndMinFlowRegime)_Inflow_99552(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1082611",
+        "etag": "0x8DF4EAC35723236"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_MAN_Natural_LakeManapouri(NoMararoaSpill)_Inflow_99550(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:03 GMT",
-        "content_length": "1070937",
-        "etag": "0x8DE180F539CE14D"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_MAN_Natural_LakeManapouri(NoMararoaSpill)_Inflow_99550(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:00 GMT",
+        "content_length": "1082339",
+        "etag": "0x8DF4EAC330942ED"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_MON_Natural_MonowaiStation_Inflow_199540(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:32 GMT",
-        "content_length": "1039315",
-        "etag": "0x8DE180F64A86B5E"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_MON_Natural_MonowaiStation_Inflow_199540(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1050403",
+        "etag": "0x8DF4EAC34561079"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_NA_Natural_HurunuiRiverAtMandamus_Flow_165104(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:26 GMT",
-        "content_length": "1061510",
-        "etag": "0x8DE180F614153C8"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_NA_Natural_HurunuiRiverAtMandamus_Flow_165104(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1072861",
+        "etag": "0x8DF4EAC3338B0D6"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_NA_Natural_HurunuiRiverAtSH1Bridge_Flow_165101(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:25 GMT",
-        "content_length": "1063848",
-        "etag": "0x8DE180F6037361C"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_NA_Natural_HurunuiRiverAtSH1Bridge_Flow_165101(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1075223",
+        "etag": "0x8DF4EAC34BDEB2D"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_NA_Natural_WaiauRiverAtClarenceAtJollies_Flow_162105(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:18 GMT",
-        "content_length": "1042923",
-        "etag": "0x8DE180F5C5D9758"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_NA_Natural_WaiauRiverAtClarenceAtJollies_Flow_162105(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1054088",
+        "etag": "0x8DF4EAC3451F251"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_NA_Natural_WaiauRiverAtGlenhope_Flow_164604(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:22 GMT",
-        "content_length": "1058583",
-        "etag": "0x8DE180F5E94E600"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_NA_Natural_WaiauRiverAtGlenhope_Flow_164604(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
+        "content_length": "1069850",
+        "etag": "0x8DF4EAC35B0F0D1"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_NA_Natural_WaiauRiverAtMarblePoint_Flow_164602(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:20 GMT",
-        "content_length": "1068961",
-        "etag": "0x8DE180F5D8598FA"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_NA_Natural_WaiauRiverAtMarblePoint_Flow_164602(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1080393",
+        "etag": "0x8DF4EAC34A006F1"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_OHU_Actual_LakeOhau(ExclDiverted)_Outflow_98614(6).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:53 GMT",
-        "content_length": "1064459",
-        "etag": "0x8DE180F4D3E2D3D"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_OHU_Actual_LakeOhau(ExclDiverted)_Outflow_98614(6).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1075848",
+        "etag": "0x8DF4EAC33AD0C94"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_OHU_Natural_LakeOhau_Inflow_98614(3).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:49 GMT",
-        "content_length": "1066276",
-        "etag": "0x8DE180F4B23D836"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_OHU_Natural_LakeOhau_Inflow_98614(3).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1077687",
+        "etag": "0x8DF4EAC341F77F4"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_ONS_Actual_LakeOnslow_Inflow_175237(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:30 GMT",
-        "content_length": "1024899",
-        "etag": "0x8DE180F6379DAE6"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_ONS_Actual_LakeOnslow_Inflow_175237(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1035849",
+        "etag": "0x8DF4EAC339F7A03"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_PKI_Actual_LakePukaki_Inflow_98614(2).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:48 GMT",
-        "content_length": "1085784",
-        "etag": "0x8DE180F4A279B47"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_PKI_Actual_LakePukaki_Inflow_98614(2).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1097405",
+        "etag": "0x8DF4EAC33959065"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_PKI_Natural_LakePukaki_Inflow_98770(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:58 GMT",
-        "content_length": "1075326",
-        "etag": "0x8DE180F505311C1"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_PKI_Natural_LakePukaki_Inflow_98770(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "1086842",
+        "etag": "0x8DF4EAC3366BEFC"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_ROX_Actual_LakeRoxburgh_Tribflow_99110(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:02 GMT",
-        "content_length": "1093656",
-        "etag": "0x8DE180F527B957B"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_ROX_Actual_LakeRoxburgh_Tribflow_99110(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1105359",
+        "etag": "0x8DF4EAC341392D0"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_TAU_Natural_LakeTeAnau_Inflow_9570(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:08 GMT",
-        "content_length": "1087565",
-        "etag": "0x8DE180F32ACBDC3"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_TAU_Natural_LakeTeAnau_Inflow_9570(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:00 GMT",
+        "content_length": "1099169",
+        "etag": "0x8DF4EAC331DB2B3"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_TEK_Actual_LakeTekapo_Inflow_98614(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:46 GMT",
-        "content_length": "1066898",
-        "etag": "0x8DE180F49251D96"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_TEK_Actual_LakeTekapo_Inflow_98614(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1078308",
+        "etag": "0x8DF4EAC343E4616"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_TEK_Natural_LakeTekapo_Inflow_98770(2).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:00 GMT",
-        "content_length": "1066980",
-        "etag": "0x8DE180F5174F9B6"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_TEK_Natural_LakeTekapo_Inflow_98770(2).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "1078401",
+        "etag": "0x8DF4EAC342BAB2B"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_WAN_Natural_LakeWanaka_Outflow_9154(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:05 GMT",
-        "content_length": "1088989",
-        "etag": "0x8DE180F309D15A0"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_WAN_Natural_LakeWanaka_Outflow_9154(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1100627",
+        "etag": "0x8DF4EAC34AD246B"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_WPI_Actual_WaiporiStation_Outflow_174395(1).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:52:28 GMT",
-        "content_length": "1037156",
-        "etag": "0x8DE180F62692E5F"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_WPI_Actual_WaiporiStation_Outflow_174395(1).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "1048208",
+        "etag": "0x8DF4EAC349A6273"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231/SI_WTK_Actual_WaitakiStation_Tribflow_98714(2).csv",
-        "last_modified": "Thu, 30 Oct 2025 23:51:56 GMT",
-        "content_length": "1082420",
-        "etag": "0x8DE180F4F4CC410"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20251231/SI_WTK_Actual_WaitakiStation_Tribflow_98714(2).csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
+        "content_length": "1093978",
+        "etag": "0x8DF4EAC35ADE403"
       }
     ],
-    "3_StorageAndSpill_20241231": [
+    "3_StorageAndSpill_20251231": [
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/FileIndex_Storage.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "804",
-        "etag": "0x8DE53155C7335E3"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3 HMD Report 3 - Storage and Spill Series Descriptions.pdf",
+        "last_modified": "Mon, 30 Nov 2026 06:39:23 GMT",
+        "content_length": "1349250",
+        "etag": "0x8DF4EACAC25E6C6"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/NI_TPO_Storage_LakeTaupo.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "673777",
-        "etag": "0x8DE53155C716164"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/FileIndex_Storage.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "1907",
+        "etag": "0x8DF4EAC34FCD849"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/NI_WKA_Storage_LakeWaikaremoana.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "663436",
-        "etag": "0x8DE53155C5181F1"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_ARA_Storage_LakeAratiatia.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "655358",
+        "etag": "0x8DF4EAC33E293C1"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/SI_HWE_Storage_LakeHawea.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "678402",
-        "etag": "0x8DE53155C83AE4E"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_ARI_Storage_LakeArapuni.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:00 GMT",
+        "content_length": "653031",
+        "etag": "0x8DF4EAC3306F958"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/SI_MAN_Storage_LakeManapouri.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "673404",
-        "etag": "0x8DE53155C83AE4E"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_ATI_Storage_LakeAtiamuri.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
+        "content_length": "655370",
+        "etag": "0x8DF4EAC35A00359"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/SI_OHA_Storage_LakeOhau.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "657255",
-        "etag": "0x8DE53155C85D0D3"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_KPO_Storage_LakeKarapiro.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "638663",
+        "etag": "0x8DF4EAC3459E06E"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/SI_PKI_Storage_LakePukaki.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "687902",
-        "etag": "0x8DE53155C5EC670"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_MTI_Storage_LakeMaraetai.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "655346",
+        "etag": "0x8DF4EAC35136A4C"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/SI_TAU_Storage_LakeTeAnau.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "674238",
-        "etag": "0x8DE53155C6CA729"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_OHK_Storage_LakeOhakuri.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "665054",
+        "etag": "0x8DF4EAC35648BB8"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/SI_TKA_Storage_LakeTekapo.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "755545",
-        "etag": "0x8DE53155C6025CD"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_TPO_Storage_LakeTaupo.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "688728",
+        "etag": "0x8DF4EAC34CD1CA7"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/SI_WAN_Storage_LakeWanaka.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "674027",
-        "etag": "0x8DE53155C4FFB81"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_WKA_Storage_LakeWaikaremoana.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
+        "content_length": "678205",
+        "etag": "0x8DF4EAC3599749D"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_1_Storage/SI_WPU_Storage_LakeWakatipu.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:33:54 GMT",
-        "content_length": "674029",
-        "etag": "0x8DE53155C6D1C41"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_WKM_Storage_LakeWhakamaru.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "655425",
+        "etag": "0x8DF4EAC33ED5A75"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/FileIndex_Spill.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/NI_WPA_Storage_LakeWaipapa.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "655370",
+        "etag": "0x8DF4EAC34F7A8F0"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_AVI_Storage_LakeAviemore.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "664565",
+        "etag": "0x8DF4EAC337DED26"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_BEN_Storage_LakeBenmore.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "671567",
+        "etag": "0x8DF4EAC350D77AA"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_CYD_Storage_LakeDunstan.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "467357",
+        "etag": "0x8DF4EAC34BF3BFD"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_HWE_Storage_LakeHawea.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "693426",
+        "etag": "0x8DF4EAC335D4A7F"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_MAN_Storage_LakeManapouri.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "688342",
+        "etag": "0x8DF4EAC355D87DF"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_OHA_Storage_LakeOhau.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "671841",
+        "etag": "0x8DF4EAC34FED3D6"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_PKI_Storage_LakePukaki.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "703182",
+        "etag": "0x8DF4EAC352BA9AE"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_ROX_Storage_LakeRoxburgh.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "657735",
+        "etag": "0x8DF4EAC33357CF8"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_RTH_Storage_LakeRuataniwha.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "529777",
+        "etag": "0x8DF4EAC34955A25"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_STK_Storage_LakeWaitaki.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "656379",
+        "etag": "0x8DF4EAC34C63FDB"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_TAU_Storage_LakeTeAnau.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "689202",
+        "etag": "0x8DF4EAC3538790F"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_TKA_Storage_LakeTekapo.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "772320",
+        "etag": "0x8DF4EAC3571E41F"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_WAN_Storage_LakeWanaka.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "688978",
+        "etag": "0x8DF4EAC33E07132"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.1_Storage/SI_WPU_Storage_LakeWakatipu.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "688980",
+        "etag": "0x8DF4EAC3434D19B"
+      },
+      {
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/FileIndex_Spill.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:05 GMT",
         "content_length": "2370",
-        "etag": "0x8DE53156E84C345"
+        "etag": "0x8DF4EAC35972B08"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_ARA_Spill_LakeAratiatia.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493261",
-        "etag": "0x8DE53156EA53EEE"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_ARA_Spill_LakeAratiatia.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "504236",
+        "etag": "0x8DF4EAC34254378"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_ARI_Spill_LakeArapuni.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493551",
-        "etag": "0x8DE53156EB2D195"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_ARI_Spill_LakeArapuni.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "504522",
+        "etag": "0x8DF4EAC33C858D3"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_ATI_Spill_LakeAtiamuri.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493181",
-        "etag": "0x8DE53156EAE6558"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_ATI_Spill_LakeAtiamuri.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "504158",
+        "etag": "0x8DF4EAC3530D907"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_KPO_Spill_LakeKarapiro.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493454",
-        "etag": "0x8DE53156E7F93F0"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_KPO_Spill_LakeKarapiro.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "504452",
+        "etag": "0x8DF4EAC33B1EDE1"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_MTI_Spill_LakeMaraetai.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493240",
-        "etag": "0x8DE53156E76466C"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_MTI_Spill_LakeMaraetai.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "504209",
+        "etag": "0x8DF4EAC34835BAA"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_OHK_Spill_LakeOhakuri.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493287",
-        "etag": "0x8DE53156E990BB8"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_OHK_Spill_LakeOhakuri.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:00 GMT",
+        "content_length": "504266",
+        "etag": "0x8DF4EAC331C0541"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_PRI_Spill_WaikaretehekeRiverAtPiripaua.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "248885",
-        "etag": "0x8DE53156E45EE88"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_PRI_Spill_WaikaretehekeRiverAtPiripaua.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "259835",
+        "etag": "0x8DF4EAC33B01965"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_TPO_Spill_LakeTaupo.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "504325",
-        "etag": "0x8DE53156E71170C"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_TPO_Spill_LakeTaupo.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "515483",
+        "etag": "0x8DF4EAC354FCE3C"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_TUI_Spill_WaikaretehekeRiverAtUpstreamMangaone.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "301535",
-        "etag": "0x8DE53156E9589C4"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_TUI_Spill_WaikaretehekeRiverAtUpstreamMangaone.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "312485",
+        "etag": "0x8DF4EAC33C0B8C7"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_WKA_Spill_LakeWaikaremoanaAtOnepoto.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "286745",
-        "etag": "0x8DE53156E557CB0"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_WKA_Spill_LakeWaikaremoanaAtOnepoto.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "297695",
+        "etag": "0x8DF4EAC33842DC9"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_WKM_Spill_LakeWhakamaru.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493348",
-        "etag": "0x8DE53156E6CF8F1"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_WKM_Spill_LakeWhakamaru.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "504322",
+        "etag": "0x8DF4EAC34E3D5AB"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/NI_WPA_Spill_LakeWaipapa.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493325",
-        "etag": "0x8DE53156E41F7A9"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/NI_WPA_Spill_LakeWaipapa.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "506374",
+        "etag": "0x8DF4EAC334754BB"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_AVI_Spill_LakeAviemore.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493924",
-        "etag": "0x8DE53156E5666F0"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_AVI_Spill_LakeAviemore.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "504874",
+        "etag": "0x8DF4EAC34463436"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_BEN_Spill_LakeBenmore.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493888",
-        "etag": "0x8DE53156E927CF6"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_BEN_Spill_LakeBenmore.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "504838",
+        "etag": "0x8DF4EAC35016B7E"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_CYD_Spill_ClydeDam.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:25 GMT",
-        "content_length": "359801",
-        "etag": "0x8DE53156EC2FBDD"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_CYD_Spill_ClydeDam.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "370846",
+        "etag": "0x8DF4EAC34D8DAC7"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_HWE_Spill_LakeHawea.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "496698",
-        "etag": "0x8DE53156E646EAE"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_HWE_Spill_LakeHawea.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "507684",
+        "etag": "0x8DF4EAC344C26C2"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_MAN_Spill_LakeManapouri.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "495752",
-        "etag": "0x8DE53156E6A132B"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_MAN_Spill_LakeManapouri.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "506813",
+        "etag": "0x8DF4EAC33912453"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_OHA_Spill_LakeOhau.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493221",
-        "etag": "0x8DE53156E46D8C6"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_OHA_Spill_LakeOhau.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "504171",
+        "etag": "0x8DF4EAC34B539D0"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_PKI_Spill_LakePukaki.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:25 GMT",
-        "content_length": "493939",
-        "etag": "0x8DE53156EBEDDC0"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_PKI_Spill_LakePukaki.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:04 GMT",
+        "content_length": "504914",
+        "etag": "0x8DF4EAC358642D6"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_ROX_Spill_LakeRoxburgh.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "495248",
-        "etag": "0x8DE53156E7FBAF6"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_ROX_Spill_LakeRoxburgh.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "506299",
+        "etag": "0x8DF4EAC34696E81"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_RTH_Spill_LakeRuataniwha.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "417343",
-        "etag": "0x8DE53156E5D1CB7"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_RTH_Spill_LakeRuataniwha.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "428293",
+        "etag": "0x8DF4EAC33C524F8"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_TAU_Spill_LakeTeAnau.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:25 GMT",
-        "content_length": "509047",
-        "etag": "0x8DE53156EB8EB29"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_TAU_Spill_LakeTeAnau.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "520336",
+        "etag": "0x8DF4EAC34A7CE07"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_TKA_Spill_LakeGeorgeScottTekapoRiver.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493476",
-        "etag": "0x8DE53156EACDEF9"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_TKA_Spill_LakeGeorgeScottTekapoRiver.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:03 GMT",
+        "content_length": "504426",
+        "etag": "0x8DF4EAC347D8FD3"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_TKA_Spill_LakeTekapoGate17.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493297",
-        "etag": "0x8DE53156E410D49"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_TKA_Spill_LakeTekapoGate17.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:02 GMT",
+        "content_length": "504247",
+        "etag": "0x8DF4EAC33DB68DA"
       },
       {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/3_2_Spill/SI_WTK_Spill_LakeWaitaki.csv",
-        "last_modified": "Wed, 14 Jan 2026 02:34:24 GMT",
-        "content_length": "493731",
-        "etag": "0x8DE53156E8BC724"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/HMD Report 3 - Storage and Spill Series Descriptions.pdf",
-        "last_modified": "Thu, 30 Oct 2025 23:56:14 GMT",
-        "content_length": "1162996",
-        "etag": "0x8DE180FE905ED02"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231/HMD Report 3a - Storage and Spill Series Comparison.pdf",
-        "last_modified": "Thu, 30 Oct 2025 23:56:14 GMT",
-        "content_length": "247982",
-        "etag": "0x8DE180FE8AD797E"
-      }
-    ],
-    "_root": [
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/1_InfrastructureAndHydroConstraintAttributes",
-        "last_modified": "Thu, 30 Oct 2025 23:50:54 GMT",
-        "content_length": "0",
-        "etag": "0x8DE180F29F8D701"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/2_Flows_20241231",
-        "last_modified": "Thu, 30 Oct 2025 23:53:55 GMT",
-        "content_length": "0",
-        "etag": "0x8DE180F962C3EED"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20241231",
-        "last_modified": "Thu, 30 Oct 2025 23:52:58 GMT",
-        "content_length": "0",
-        "etag": "0x8DE180F746A683E"
-      },
-      {
-        "name": "Datasets/Environment/HydrologicalModellingDataset/HMD_Prelim_2025.zip",
-        "last_modified": "Wed, 11 Nov 2026 02:19:08 GMT",
-        "content_length": "20314889",
-        "etag": "0x8DF3F9A2A798E12"
+        "name": "Datasets/Environment/HydrologicalModellingDataset/3_StorageAndSpill_20251231/3.2_Spill/SI_WTK_Spill_LakeWaitaki.csv",
+        "last_modified": "Mon, 30 Nov 2026 06:36:01 GMT",
+        "content_length": "504681",
+        "etag": "0x8DF4EAC33A7410F"
       }
     ]
   }
