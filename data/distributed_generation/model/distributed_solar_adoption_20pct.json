@@ -1,13 +1,13 @@
 {
-  "source_latest_month": "2026-09-30",
+  "source_latest_month": "2026-10-31",
   "scope": "Projected small distributed solar below 25 kW, used as the household-solar component in generation-pipeline visualisations.",
   "saturation_pct": 20.0,
   "fit_window_months": 12,
-  "fitted_logistic_rate": 0.23266674553637295,
-  "current_small_solar_uptake_pct": 3.941005701283498,
-  "current_small_capacity_mw": 799.355103,
-  "current_small_average_kw": 8.540757353648242,
-  "estimated_current_total_icps": 2374850.6623453717,
-  "projected_total_icp_growth_per_year": 31163.39844969263,
+  "fitted_logistic_rate": 0.24054939635057024,
+  "current_small_solar_uptake_pct": 4.019438689759192,
+  "current_small_capacity_mw": 821.993989,
+  "current_small_average_kw": 8.601052527493225,
+  "estimated_current_total_icps": 2377670.301166495,
+  "projected_total_icp_growth_per_year": 31098.505004853276,
   "method": "Same fixed-saturation logistic method and recent fit window as build_distributed_solar_scenarios.py, using a 20% small-solar ICP saturation ceiling."
 }

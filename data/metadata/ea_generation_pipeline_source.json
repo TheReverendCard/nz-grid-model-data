@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-01T19:18:07.812594+00:00",
+  "checked_at_utc": "2026-12-02T12:48:08.664233+00:00",
   "source": "Electricity Authority Generation Investment Pipeline",
   "dashboard_url": "https://www.ea.govt.nz/data-and-insights/charts-and-dashboards/generation-investment-pipeline/",
   "dashboard_check": {
@@ -9,7 +9,7 @@
     "resolved_url": "https://www.ea.govt.nz/data-and-insights/charts-and-dashboards/generation-investment-pipeline/",
     "error": ""
   },
-  "ea_dashboard_page_sha256": "ffdc30d8c3d5391972147f9479dc7081c23f0d9ff37575e14bdacf69c60e8bba",
+  "ea_dashboard_page_sha256": "3281401b5489912fd7becab466337aa93edddcf89f8626caaba97e1ff2c6cd75",
   "dashboard_changed_since_previous_check": true,
   "sigma_embed": {
     "detected": true,
@@ -17,7 +17,7 @@
       "https://app.sigmacomputing.com/embed/9-6gbXQr7P2lqnkiWdBw4Ajh/tag/Production?:responsive_height=true&:menu_position=none&:show_footer=false"
     ],
     "http_status": 200,
-    "sha256": "57dfded0aa66baee7151b6e75c515970fb857932e6d9f4092401c8dfa736ebf0",
+    "sha256": "bd100eda8cfbdd6d83d252e866435d10d836ca127fe5409f30d0140845d82868",
     "content_type": "text/html"
   },
   "retained_snapshot": {
@@ -30,9 +30,9 @@
   "transpower_connection_pipeline_cross_check": {
     "metadata_available": true,
     "source_url": "https://static.transpower.co.nz/public/uncontrolled_docs/Generation%20and%20energy%20storage%20connection%20pipeline.xlsx",
-    "last_modified": "Thu, 08 Oct 2026 01:28:15 GMT",
-    "sha256": "47aa075c155e395fd879dad4f019f5e6123bb728f4caa6c2ccd88e23349e5779",
-    "rows": 154,
+    "last_modified": "Fri, 06 Nov 2026 03:00:12 GMT",
+    "sha256": "c09567e5e87b02e2dfb94da90b4b9c2c2ea18c43ea9ee5392ba4ebfe751b2f78",
+    "rows": 184,
     "note": "Freshness cross-check only. Transpower connection stages are not substituted for EA investment-pipeline statuses."
   },
   "status_policy": "Use EA Committed / Actively pursued / Other definitions for chart status. Do not infer those statuses from Transpower connection stages.",
