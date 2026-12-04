@@ -3,11 +3,11 @@
   "demand_shape_year": 2024,
   "demand_method": "Scale the observed 2024 reconciled daily demand shape to each calibrated EDGS annual underlying-demand target. This is a first replay scaffold; future BTM PV and load-shape changes will be represented separately.",
   "annual_demand_check_mwh": {
-    "Constraint": 45537911.857,
-    "Environmental": 51266028.827,
-    "Growth": 49601085.854,
-    "Innovation": 53147475.296,
-    "Reference": 47570508.741
+    "Constraint": 45537913.502,
+    "Environmental": 51266030.677,
+    "Growth": 49601087.645,
+    "Innovation": 53147477.215,
+    "Reference": 47570510.459
   },
   "hydro": {
     "headwater_inflow_source": "data/hydro/model/inflows_daily.csv",

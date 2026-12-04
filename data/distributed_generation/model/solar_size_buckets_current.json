@@ -1,85 +1,85 @@
 {
   "source_latest_month": "2026-10-31",
   "national_observed": {
-    "solar_icps": 96829,
-    "installed_capacity_mw": 1302.025
+    "solar_icps": 96867,
+    "installed_capacity_mw": 1307.225
   },
   "method": {
     "classification": "Street/market-segment groups are classified by their reported average installed kW per ICP.",
     "small_scale": "<25 kW; intended population for ICP-adoption S-curves.",
     "larger_distributed": "25 kW to <1 MW; intended for capacity-growth modelling.",
     "utility_scale": ">=1 MW; exclude from distributed-adoption model and treat with project pipeline.",
-    "privacy_suppression": "66877 rows report '3 or less'. Their combined ICP count is reconciled to the national monthly total and distributed evenly; missing capacity is reconciled to the national capacity total in proportion to reported average kW times estimated count.",
+    "privacy_suppression": "66946 rows report '3 or less'. Their combined ICP count is reconciled to the national monthly total and distributed evenly; missing capacity is reconciled to the national capacity total in proportion to reported average kW times estimated count.",
     "edge_case_note": "Because the source is street-level aggregated data, a group average can occasionally place individual installations on the other side of a threshold. This is acceptable for the working national model.",
     "history": "Each source-month snapshot is appended to solar_size_bucket_history.csv. Once enough snapshots exist, true month-to-month and year-over-year growth can replace provisional historical proxies."
   },
   "buckets": [
     {
       "bucket": "lt_25_kw",
-      "estimated_icps": 95593.2,
-      "share_of_solar_icps_pct": 98.7238,
-      "capacity_mw": 822.441517,
-      "average_system_kw": 8.6036,
-      "share_of_solar_capacity_pct": 63.1663,
-      "estimated_residential_icps": 44990.0,
-      "estimated_business_icps": 1018.2
+      "estimated_icps": 95629.0,
+      "share_of_solar_icps_pct": 98.722,
+      "capacity_mw": 812.479138,
+      "average_system_kw": 8.4962,
+      "share_of_solar_capacity_pct": 62.153,
+      "estimated_residential_icps": 45017.9,
+      "estimated_business_icps": 1005.6
     },
     {
       "bucket": "25_to_lt_100_kw",
-      "estimated_icps": 974.4,
-      "share_of_solar_icps_pct": 1.0063,
-      "capacity_mw": 93.95622,
-      "average_system_kw": 96.4285,
-      "share_of_solar_capacity_pct": 7.2162,
+      "estimated_icps": 970.0,
+      "share_of_solar_icps_pct": 1.0014,
+      "capacity_mw": 91.16097,
+      "average_system_kw": 93.9798,
+      "share_of_solar_capacity_pct": 6.9736,
       "estimated_residential_icps": 11.1,
-      "estimated_business_icps": 356.2
+      "estimated_business_icps": 353.0
     },
     {
       "bucket": "100_to_lt_250_kw",
-      "estimated_icps": 175.8,
-      "share_of_solar_icps_pct": 0.1816,
-      "capacity_mw": 57.367461,
-      "average_system_kw": 326.2302,
-      "share_of_solar_capacity_pct": 4.406,
+      "estimated_icps": 174.7,
+      "share_of_solar_icps_pct": 0.1803,
+      "capacity_mw": 55.628519,
+      "average_system_kw": 318.4546,
+      "share_of_solar_capacity_pct": 4.2555,
       "estimated_residential_icps": 0.0,
-      "estimated_business_icps": 54.1
+      "estimated_business_icps": 53.5
     },
     {
       "bucket": "250_to_lt_1000_kw",
-      "estimated_icps": 44.9,
-      "share_of_solar_icps_pct": 0.0463,
-      "capacity_mw": 48.142844,
-      "average_system_kw": 1073.3204,
-      "share_of_solar_capacity_pct": 3.6975,
+      "estimated_icps": 44.6,
+      "share_of_solar_icps_pct": 0.046,
+      "capacity_mw": 46.927133,
+      "average_system_kw": 1052.3575,
+      "share_of_solar_capacity_pct": 3.5898,
       "estimated_residential_icps": 0.0,
-      "estimated_business_icps": 6.9
+      "estimated_business_icps": 6.8
     },
     {
       "bucket": "gte_1000_kw",
-      "estimated_icps": 40.7,
-      "share_of_solar_icps_pct": 0.042,
-      "capacity_mw": 280.116958,
-      "average_system_kw": 6883.7903,
-      "share_of_solar_capacity_pct": 21.5139,
+      "estimated_icps": 48.7,
+      "share_of_solar_icps_pct": 0.0503,
+      "capacity_mw": 301.02924,
+      "average_system_kw": 6180.1047,
+      "share_of_solar_capacity_pct": 23.0281,
       "estimated_residential_icps": 0.0,
       "estimated_business_icps": 11.0
     }
   ],
   "model_groups": {
     "small_lt_25_kw": {
-      "estimated_icps": 95593.2,
-      "capacity_mw": 822.441517,
-      "average_system_kw": 8.6036
+      "estimated_icps": 95629.0,
+      "capacity_mw": 812.479138,
+      "average_system_kw": 8.4962
     },
     "larger_distributed_25_kw_to_lt_1_mw": {
-      "estimated_icps": 1195.1,
-      "capacity_mw": 199.466525,
-      "average_system_kw": 166.9085
+      "estimated_icps": 1189.3,
+      "capacity_mw": 193.716622,
+      "average_system_kw": 162.8855
     },
     "utility_gte_1_mw": {
-      "estimated_icps": 40.7,
-      "capacity_mw": 280.116958,
-      "average_system_kw": 6883.7903
+      "estimated_icps": 48.7,
+      "capacity_mw": 301.02924,
+      "average_system_kw": 6180.1047
     }
   }
 }
