@@ -23,59 +23,59 @@
     "latest_trend": {
       "residential_solar": {
         "month_end": "2026-10-31",
-        "icp_count": 88123,
-        "icp_uptake_rate_pct": 4.33749,
-        "installed_capacity_mw": 526.403,
-        "average_capacity_kw": 5.973,
-        "new_installations": 1635,
-        "average_new_install_capacity_kw": 9.221
+        "icp_count": 88149,
+        "icp_uptake_rate_pct": 4.33877,
+        "installed_capacity_mw": 526.602,
+        "average_capacity_kw": 5.974,
+        "new_installations": 1648,
+        "average_new_install_capacity_kw": 9.22
       },
       "all_solar": {
         "month_end": "2026-10-31",
-        "icp_count": 96867,
-        "icp_uptake_rate_pct": 4.074,
-        "installed_capacity_mw": 1307.225,
-        "average_capacity_kw": 13.495,
-        "new_installations": 1748,
-        "average_new_install_capacity_kw": 13.426
+        "icp_count": 96893,
+        "icp_uptake_rate_pct": 4.0751,
+        "installed_capacity_mw": 1307.424,
+        "average_capacity_kw": 13.493,
+        "new_installations": 1761,
+        "average_new_install_capacity_kw": 13.394
       },
       "solar_battery_attachment": {
         "month_end": "2026-10-31",
-        "all_solar_icps": 96867,
-        "solar_only_icps": 72046,
-        "solar_plus_battery_icps": 24821,
-        "solar_plus_battery_icps_subtraction_check": 24821,
-        "battery_attachment_share_of_solar_pct": 25.62379,
-        "all_new_solar_installations": 1748,
-        "new_solar_only_installations": 680,
-        "new_solar_plus_battery_installations": 1068,
-        "new_solar_plus_battery_installations_subtraction_check": 1068,
-        "battery_attachment_share_of_new_solar_pct": 61.0984,
-        "solar_plus_battery_registered_capacity_mw": 212.733,
+        "all_solar_icps": 96893,
+        "solar_only_icps": 72058,
+        "solar_plus_battery_icps": 24835,
+        "solar_plus_battery_icps_subtraction_check": 24835,
+        "battery_attachment_share_of_solar_pct": 25.63137,
+        "all_new_solar_installations": 1761,
+        "new_solar_only_installations": 684,
+        "new_solar_plus_battery_installations": 1077,
+        "new_solar_plus_battery_installations_subtraction_check": 1077,
+        "battery_attachment_share_of_new_solar_pct": 61.15843,
+        "solar_plus_battery_registered_capacity_mw": 212.85,
         "solar_plus_battery_average_registered_kw": 8.571,
-        "solar_plus_battery_average_new_registered_kw": 10.973,
+        "solar_plus_battery_average_new_registered_kw": 10.957,
         "category_reliability": "post_2023_11_registry_categories"
       }
     }
   },
   "current_registry_snapshot": {
     "residential": {
-      "icps": 89366,
+      "icps": 89436,
       "average_capacity_kw": 6.1,
-      "capacity_mw": 547.7336
+      "capacity_mw": 548.4331
     },
     "business": {
-      "icps": 8884,
+      "icps": 8887,
       "average_capacity_kw": 90.5,
-      "capacity_mw": 803.9176
+      "capacity_mw": 804.0236
     },
     "all": {
-      "icps": 98250,
+      "icps": 98323,
       "average_capacity_kw": 13.8,
-      "capacity_mw": 1351.6512
+      "capacity_mw": 1352.4567
     },
-    "regional_residential_capacity_mw_sum": 547.5837,
-    "regional_residential_icps_sum": 89361
+    "regional_residential_capacity_mw_sum": 548.2832,
+    "regional_residential_icps_sum": 89431
   },
   "model_use": {
     "distributed_solar_scope": "Future distributed-solar scenarios use <25 kW ICP adoption plus a separate 25 kW to <1 MW capacity component; >=1 MW is treated as utility-scale.",
