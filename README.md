@@ -676,6 +676,8 @@ The goal is to make the visual story simple without making the methodology opaqu
 - Some exploratory scripts remain because they are useful diagnostics even though they are no longer the preferred modelling path.
 - Upstream public datasets can change structure or publication practices; source-check scripts deliberately fail loudly when expected schema/source selections disappear.
 
+_If you’d like to support my work: [Patreon](https://www.patreon.com/cw/u96425721) · [Buy Me a Coffee](https://buymeacoffee.com/jessecard)._
+
 ## Licence
 
 Repository code is licensed under AGPL-3.0 unless otherwise noted.  Upstream datasets and modelling tools retain their own licences, copyright and terms of use.
