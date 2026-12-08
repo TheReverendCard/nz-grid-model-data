@@ -23,35 +23,35 @@
     "latest_trend": {
       "residential_solar": {
         "month_end": "2026-10-31",
-        "icp_count": 88151,
-        "icp_uptake_rate_pct": 4.33887,
-        "installed_capacity_mw": 526.623,
+        "icp_count": 88150,
+        "icp_uptake_rate_pct": 4.33882,
+        "installed_capacity_mw": 526.61,
         "average_capacity_kw": 5.974,
         "new_installations": 1649,
         "average_new_install_capacity_kw": 9.219
       },
       "all_solar": {
         "month_end": "2026-10-31",
-        "icp_count": 96895,
-        "icp_uptake_rate_pct": 4.07518,
-        "installed_capacity_mw": 1307.446,
+        "icp_count": 96894,
+        "icp_uptake_rate_pct": 4.07514,
+        "installed_capacity_mw": 1307.432,
         "average_capacity_kw": 13.493,
         "new_installations": 1762,
         "average_new_install_capacity_kw": 13.391
       },
       "solar_battery_attachment": {
         "month_end": "2026-10-31",
-        "all_solar_icps": 96895,
+        "all_solar_icps": 96894,
         "solar_only_icps": 72059,
-        "solar_plus_battery_icps": 24836,
-        "solar_plus_battery_icps_subtraction_check": 24836,
-        "battery_attachment_share_of_solar_pct": 25.63187,
+        "solar_plus_battery_icps": 24835,
+        "solar_plus_battery_icps_subtraction_check": 24835,
+        "battery_attachment_share_of_solar_pct": 25.6311,
         "all_new_solar_installations": 1762,
         "new_solar_only_installations": 685,
         "new_solar_plus_battery_installations": 1077,
         "new_solar_plus_battery_installations_subtraction_check": 1077,
         "battery_attachment_share_of_new_solar_pct": 61.12372,
-        "solar_plus_battery_registered_capacity_mw": 212.864,
+        "solar_plus_battery_registered_capacity_mw": 212.85,
         "solar_plus_battery_average_registered_kw": 8.571,
         "solar_plus_battery_average_new_registered_kw": 10.957,
         "category_reliability": "post_2023_11_registry_categories"
@@ -62,7 +62,7 @@
     "residential": {
       "icps": 89437,
       "average_capacity_kw": 6.1,
-      "capacity_mw": 548.4483
+      "capacity_mw": 548.4445
     },
     "business": {
       "icps": 8887,
@@ -72,9 +72,9 @@
     "all": {
       "icps": 98324,
       "average_capacity_kw": 13.8,
-      "capacity_mw": 1352.4719
+      "capacity_mw": 1352.4682
     },
-    "regional_residential_capacity_mw_sum": 548.2984,
+    "regional_residential_capacity_mw_sum": 548.2947,
     "regional_residential_icps_sum": 89432
   },
   "model_use": {
