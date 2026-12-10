@@ -10,6 +10,14 @@
     "qualification": "solar plant-year with at least 330 days of rows and 1000 MWh annual generation",
     "qualified_plant_years": [
       {
+        "site_code": "ASB",
+        "year": 2026,
+        "days_with_rows": 334,
+        "annual_generation_mwh": 78302.615,
+        "summer_nov_mar_share": 0.472446,
+        "winter_may_aug_share": 0.200691
+      },
+      {
         "site_code": "EDG",
         "year": 2025,
         "days_with_rows": 365,
@@ -32,24 +40,32 @@
         "annual_generation_mwh": 53515.479,
         "summer_nov_mar_share": 0.54517,
         "winter_may_aug_share": 0.223455
+      },
+      {
+        "site_code": "KOE",
+        "year": 2026,
+        "days_with_rows": 334,
+        "annual_generation_mwh": 58386.411,
+        "summer_nov_mar_share": 0.316213,
+        "winter_may_aug_share": 0.301041
       }
     ],
     "monthly_index_vs_annual_mean_daily": {
-      "1": 1.249,
-      "2": 1.2542,
-      "3": 1.1838,
-      "4": 0.7672,
-      "5": 0.7016,
-      "6": 0.5386,
-      "7": 0.5668,
-      "8": 0.8049,
-      "9": 1.0042,
-      "10": 1.1587,
-      "11": 1.3487,
-      "12": 1.4224
+      "1": 1.2639,
+      "2": 1.2808,
+      "3": 1.1384,
+      "4": 0.9415,
+      "5": 0.7157,
+      "6": 0.5572,
+      "7": 0.6138,
+      "8": 0.8582,
+      "9": 1.1347,
+      "10": 1.3534,
+      "11": 1.2598,
+      "12": 0.8826
     },
-    "mean_summer_nov_mar_generation_share": 0.535646,
-    "mean_winter_may_aug_generation_share": 0.220359,
+    "mean_summer_nov_mar_generation_share": 0.479119,
+    "mean_winter_may_aug_generation_share": 0.232562,
     "caution": "Current observed utility-solar history is short and dominated by tracker/bifacial plants; use this primarily for seasonal shape, not residential rooftop yield."
   },
   "hydro_sites": {
@@ -72,7 +88,7 @@
       "peak_inflow_month": 11,
       "summer_nov_mar_inflow_share": 0.451692,
       "winter_may_aug_inflow_share": 0.27698,
-      "monthly_correlation_with_observed_solar_shape": 0.711
+      "monthly_correlation_with_observed_solar_shape": 0.5517
     },
     "MAN": {
       "site": "Manapouri",
@@ -93,7 +109,7 @@
       "peak_inflow_month": 10,
       "summer_nov_mar_inflow_share": 0.388206,
       "winter_may_aug_inflow_share": 0.322892,
-      "monthly_correlation_with_observed_solar_shape": 0.1152
+      "monthly_correlation_with_observed_solar_shape": 0.3054
     },
     "OHU": {
       "site": "Ohau",
@@ -114,7 +130,7 @@
       "peak_inflow_month": 12,
       "summer_nov_mar_inflow_share": 0.529501,
       "winter_may_aug_inflow_share": 0.230674,
-      "monthly_correlation_with_observed_solar_shape": 0.8797
+      "monthly_correlation_with_observed_solar_shape": 0.6121
     },
     "PKI": {
       "site": "Pukaki",
@@ -135,7 +151,7 @@
       "peak_inflow_month": 1,
       "summer_nov_mar_inflow_share": 0.59491,
       "winter_may_aug_inflow_share": 0.202636,
-      "monthly_correlation_with_observed_solar_shape": 0.8218
+      "monthly_correlation_with_observed_solar_shape": 0.5927
     },
     "TAU": {
       "site": "Te Anau",
@@ -156,7 +172,7 @@
       "peak_inflow_month": 10,
       "summer_nov_mar_inflow_share": 0.416435,
       "winter_may_aug_inflow_share": 0.302095,
-      "monthly_correlation_with_observed_solar_shape": 0.4987
+      "monthly_correlation_with_observed_solar_shape": 0.5775
     },
     "TEK": {
       "site": "Tekapo",
@@ -177,7 +193,7 @@
       "peak_inflow_month": 12,
       "summer_nov_mar_inflow_share": 0.546427,
       "winter_may_aug_inflow_share": 0.22914,
-      "monthly_correlation_with_observed_solar_shape": 0.8625
+      "monthly_correlation_with_observed_solar_shape": 0.5968
     },
     "TPO": {
       "site": "Taupo",
@@ -198,7 +214,7 @@
       "peak_inflow_month": 8,
       "summer_nov_mar_inflow_share": 0.364161,
       "winter_may_aug_inflow_share": 0.377693,
-      "monthly_correlation_with_observed_solar_shape": -0.2847
+      "monthly_correlation_with_observed_solar_shape": -0.2617
     },
     "WKA": {
       "site": "Waikaremoana",
@@ -219,7 +235,7 @@
       "peak_inflow_month": 7,
       "summer_nov_mar_inflow_share": 0.281872,
       "winter_may_aug_inflow_share": 0.459683,
-      "monthly_correlation_with_observed_solar_shape": -0.8324
+      "monthly_correlation_with_observed_solar_shape": -0.6775
     }
   },
   "waitaki_snowfed_composite": {
@@ -242,7 +258,7 @@
       "11": 1.2815,
       "12": 1.5167
     },
-    "monthly_correlation_with_observed_solar_shape": 0.8762
+    "monthly_correlation_with_observed_solar_shape": 0.6172
   },
   "interpretation_note": "Positive monthly correlation means high-solar months tend also to be high-inflow months. That can be favourable for hydro conservation because solar can reduce turbine releases while reservoirs are naturally refilling, subject to storage capacity and spill constraints."
 }
