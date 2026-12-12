@@ -3,8 +3,8 @@
   "method": "Monthly installed residential solar capacity, linearly averaged between month-end observations, multiplied by scenario-specific annual PV yield.",
   "capacity": {
     "year_start_mw": 250.483,
-    "year_end_mw": 322.145,
-    "capacity_weighted_annual_average_mw": 286.145896,
+    "year_end_mw": 322.151,
+    "capacity_weighted_annual_average_mw": 286.14665,
     "monthly": [
       {
         "month": "2024-01",
@@ -79,15 +79,15 @@
       {
         "month": "2024-11",
         "start_capacity_mw": 310.491,
-        "end_capacity_mw": 316.809,
-        "average_capacity_mw": 313.65,
+        "end_capacity_mw": 316.815,
+        "average_capacity_mw": 313.653,
         "days": 30
       },
       {
         "month": "2024-12",
-        "start_capacity_mw": 316.809,
-        "end_capacity_mw": 322.145,
-        "average_capacity_mw": 319.477,
+        "start_capacity_mw": 316.815,
+        "end_capacity_mw": 322.151,
+        "average_capacity_mw": 319.483,
         "days": 31
       }
     ]
@@ -96,23 +96,23 @@
     "low": {
       "specific_yield_kwh_per_kwp_year": 1000.0,
       "retained_behind_meter_fraction": 0.4,
-      "gross_residential_pv_generation_mwh": 286145.896,
-      "retained_behind_meter_pv_mwh": 114458.358,
-      "estimated_grid_export_mwh": 171687.538
+      "gross_residential_pv_generation_mwh": 286146.65,
+      "retained_behind_meter_pv_mwh": 114458.66,
+      "estimated_grid_export_mwh": 171687.99
     },
     "central": {
       "specific_yield_kwh_per_kwp_year": 1150.0,
       "retained_behind_meter_fraction": 0.5,
-      "gross_residential_pv_generation_mwh": 329067.781,
-      "retained_behind_meter_pv_mwh": 164533.89,
-      "estimated_grid_export_mwh": 164533.89
+      "gross_residential_pv_generation_mwh": 329068.648,
+      "retained_behind_meter_pv_mwh": 164534.324,
+      "estimated_grid_export_mwh": 164534.324
     },
     "high": {
       "specific_yield_kwh_per_kwp_year": 1250.0,
       "retained_behind_meter_fraction": 0.6,
-      "gross_residential_pv_generation_mwh": 357682.37,
-      "retained_behind_meter_pv_mwh": 214609.422,
-      "estimated_grid_export_mwh": 143072.948
+      "gross_residential_pv_generation_mwh": 357683.313,
+      "retained_behind_meter_pv_mwh": 214609.988,
+      "estimated_grid_export_mwh": 143073.325
     }
   },
   "accounting": {

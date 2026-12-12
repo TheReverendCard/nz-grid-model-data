@@ -2,7 +2,7 @@
   "source": "MBIE Electricity Demand and Generation Scenarios 2024, calibrated to observed/modelled 2024 national underlying electricity consumption",
   "baseline": {
     "year": 2024,
-    "calibrated_underlying_consumption_twh": 41.795835,
+    "calibrated_underlying_consumption_twh": 41.795836,
     "definition": "EA reconciled offtake plus central estimate of residential PV retained behind the meter."
   },
   "method": {
@@ -20,29 +20,29 @@
           "edgs_raw_twh": 40.477,
           "growth_factor_vs_edgs_2024": 1.0,
           "growth_pct_vs_2024": 0.0,
-          "calibrated_underlying_demand_twh": 41.795835,
-          "calibrated_underlying_demand_mwh": 41795835.124
+          "calibrated_underlying_demand_twh": 41.795836,
+          "calibrated_underlying_demand_mwh": 41795835.558
         },
         "2030": {
           "edgs_raw_twh": 44.101,
           "growth_factor_vs_edgs_2024": 1.08953233,
           "growth_pct_vs_2024": 8.9532,
           "calibrated_underlying_demand_twh": 45.537914,
-          "calibrated_underlying_demand_mwh": 45537913.502
+          "calibrated_underlying_demand_mwh": 45537913.974
         },
         "2040": {
           "edgs_raw_twh": 50.466,
           "growth_factor_vs_edgs_2024": 1.24678212,
           "growth_pct_vs_2024": 24.6782,
-          "calibrated_underlying_demand_twh": 52.1103,
-          "calibrated_underlying_demand_mwh": 52110300.056
+          "calibrated_underlying_demand_twh": 52.110301,
+          "calibrated_underlying_demand_mwh": 52110300.597
         },
         "2050": {
           "edgs_raw_twh": 53.593,
           "growth_factor_vs_edgs_2024": 1.32403587,
           "growth_pct_vs_2024": 32.4036,
-          "calibrated_underlying_demand_twh": 55.339185,
-          "calibrated_underlying_demand_mwh": 55339185.014
+          "calibrated_underlying_demand_twh": 55.339186,
+          "calibrated_underlying_demand_mwh": 55339185.588
         }
       },
       "sector_demand_twh": {
@@ -103,29 +103,29 @@
           "edgs_raw_twh": 41.08,
           "growth_factor_vs_edgs_2024": 1.0,
           "growth_pct_vs_2024": 0.0,
-          "calibrated_underlying_demand_twh": 41.795835,
-          "calibrated_underlying_demand_mwh": 41795835.124
+          "calibrated_underlying_demand_twh": 41.795836,
+          "calibrated_underlying_demand_mwh": 41795835.558
         },
         "2030": {
           "edgs_raw_twh": 50.388,
           "growth_factor_vs_edgs_2024": 1.22658228,
           "growth_pct_vs_2024": 22.6582,
           "calibrated_underlying_demand_twh": 51.266031,
-          "calibrated_underlying_demand_mwh": 51266030.677
+          "calibrated_underlying_demand_mwh": 51266031.21
         },
         "2040": {
           "edgs_raw_twh": 63.381,
           "growth_factor_vs_edgs_2024": 1.54286758,
           "growth_pct_vs_2024": 54.2868,
           "calibrated_underlying_demand_twh": 64.485439,
-          "calibrated_underlying_demand_mwh": 64485438.802
+          "calibrated_underlying_demand_mwh": 64485439.472
         },
         "2050": {
           "edgs_raw_twh": 68.604,
           "growth_factor_vs_edgs_2024": 1.67000974,
           "growth_pct_vs_2024": 67.001,
           "calibrated_underlying_demand_twh": 69.799452,
-          "calibrated_underlying_demand_mwh": 69799451.627
+          "calibrated_underlying_demand_mwh": 69799452.352
         }
       },
       "sector_demand_twh": {
@@ -186,29 +186,29 @@
           "edgs_raw_twh": 40.595,
           "growth_factor_vs_edgs_2024": 1.0,
           "growth_pct_vs_2024": 0.0,
-          "calibrated_underlying_demand_twh": 41.795835,
-          "calibrated_underlying_demand_mwh": 41795835.124
+          "calibrated_underlying_demand_twh": 41.795836,
+          "calibrated_underlying_demand_mwh": 41795835.558
         },
         "2030": {
           "edgs_raw_twh": 48.176,
           "growth_factor_vs_edgs_2024": 1.18674714,
           "growth_pct_vs_2024": 18.6747,
           "calibrated_underlying_demand_twh": 49.601088,
-          "calibrated_underlying_demand_mwh": 49601087.645
+          "calibrated_underlying_demand_mwh": 49601088.16
         },
         "2040": {
           "edgs_raw_twh": 62.233,
           "growth_factor_vs_edgs_2024": 1.53302131,
           "growth_pct_vs_2024": 53.3021,
           "calibrated_underlying_demand_twh": 64.073906,
-          "calibrated_underlying_demand_mwh": 64073905.833
+          "calibrated_underlying_demand_mwh": 64073906.498
         },
         "2050": {
           "edgs_raw_twh": 71.672,
           "growth_factor_vs_edgs_2024": 1.76553763,
           "growth_pct_vs_2024": 76.5538,
           "calibrated_underlying_demand_twh": 73.79212,
-          "calibrated_underlying_demand_mwh": 73792119.596
+          "calibrated_underlying_demand_mwh": 73792120.362
         }
       },
       "sector_demand_twh": {
@@ -269,29 +269,29 @@
           "edgs_raw_twh": 41.197,
           "growth_factor_vs_edgs_2024": 1.0,
           "growth_pct_vs_2024": 0.0,
-          "calibrated_underlying_demand_twh": 41.795835,
-          "calibrated_underlying_demand_mwh": 41795835.124
+          "calibrated_underlying_demand_twh": 41.795836,
+          "calibrated_underlying_demand_mwh": 41795835.558
         },
         "2030": {
           "edgs_raw_twh": 52.386,
           "growth_factor_vs_edgs_2024": 1.27159745,
           "growth_pct_vs_2024": 27.1597,
-          "calibrated_underlying_demand_twh": 53.147477,
-          "calibrated_underlying_demand_mwh": 53147477.215
+          "calibrated_underlying_demand_twh": 53.147478,
+          "calibrated_underlying_demand_mwh": 53147477.766
         },
         "2040": {
           "edgs_raw_twh": 66.434,
           "growth_factor_vs_edgs_2024": 1.61259315,
           "growth_pct_vs_2024": 61.2593,
-          "calibrated_underlying_demand_twh": 67.399677,
-          "calibrated_underlying_demand_mwh": 67399677.419
+          "calibrated_underlying_demand_twh": 67.399678,
+          "calibrated_underlying_demand_mwh": 67399678.119
         },
         "2050": {
           "edgs_raw_twh": 72.11,
           "growth_factor_vs_edgs_2024": 1.75037017,
           "growth_pct_vs_2024": 75.037,
-          "calibrated_underlying_demand_twh": 73.158183,
-          "calibrated_underlying_demand_mwh": 73158183.139
+          "calibrated_underlying_demand_twh": 73.158184,
+          "calibrated_underlying_demand_mwh": 73158183.899
         }
       },
       "sector_demand_twh": {
@@ -352,29 +352,29 @@
           "edgs_raw_twh": 40.575,
           "growth_factor_vs_edgs_2024": 1.0,
           "growth_pct_vs_2024": 0.0,
-          "calibrated_underlying_demand_twh": 41.795835,
-          "calibrated_underlying_demand_mwh": 41795835.124
+          "calibrated_underlying_demand_twh": 41.795836,
+          "calibrated_underlying_demand_mwh": 41795835.558
         },
         "2030": {
           "edgs_raw_twh": 46.181,
           "growth_factor_vs_edgs_2024": 1.13816389,
           "growth_pct_vs_2024": 13.8164,
-          "calibrated_underlying_demand_twh": 47.57051,
-          "calibrated_underlying_demand_mwh": 47570510.459
+          "calibrated_underlying_demand_twh": 47.570511,
+          "calibrated_underlying_demand_mwh": 47570510.953
         },
         "2040": {
           "edgs_raw_twh": 55.92,
           "growth_factor_vs_edgs_2024": 1.37818854,
           "growth_pct_vs_2024": 37.8189,
-          "calibrated_underlying_demand_twh": 57.602541,
-          "calibrated_underlying_demand_mwh": 57602540.977
+          "calibrated_underlying_demand_twh": 57.602542,
+          "calibrated_underlying_demand_mwh": 57602541.575
         },
         "2050": {
           "edgs_raw_twh": 62.056,
           "growth_factor_vs_edgs_2024": 1.52941466,
           "growth_pct_vs_2024": 52.9415,
-          "calibrated_underlying_demand_twh": 63.923163,
-          "calibrated_underlying_demand_mwh": 63923163.141
+          "calibrated_underlying_demand_twh": 63.923164,
+          "calibrated_underlying_demand_mwh": 63923163.805
         }
       },
       "sector_demand_twh": {

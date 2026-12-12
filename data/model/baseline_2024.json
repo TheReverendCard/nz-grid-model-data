@@ -16,8 +16,8 @@
     "unmapped_generation_residual_mwh": 1786640.22,
     "transmission_and_reconciliation_difference_mwh": 1393604.051,
     "mapped_generation_share_of_reconciled_injection_pct": 95.8474,
-    "behind_meter_solar_self_consumption_mwh": 164533.89,
-    "underlying_consumption_mwh": 41795835.124,
+    "behind_meter_solar_self_consumption_mwh": 164534.324,
+    "underlying_consumption_mwh": 41795835.558,
     "btm_solar_share_of_underlying_consumption_pct": 0.3937
   },
   "mapped_generation_by_fuel_mwh": {
@@ -37,18 +37,18 @@
   "distributed_solar": {
     "year_end_2024_residential_solar": {
       "month_end": "2024-12-31",
-      "icp_count": 64146,
-      "icp_uptake_rate_pct": 3.23173,
-      "installed_capacity_mw": 322.145,
+      "icp_count": 64147,
+      "icp_uptake_rate_pct": 3.23178,
+      "installed_capacity_mw": 322.151,
       "average_capacity_kw": 5.022,
       "new_installations": 711,
       "average_new_install_capacity_kw": 7.713
     },
     "year_end_2024_all_solar": {
       "month_end": "2024-12-31",
-      "icp_count": 69209,
-      "icp_uptake_rate_pct": 2.97109,
-      "installed_capacity_mw": 564.451,
+      "icp_count": 69210,
+      "icp_uptake_rate_pct": 2.97113,
+      "installed_capacity_mw": 564.457,
       "average_capacity_kw": 8.156,
       "new_installations": 822,
       "average_new_install_capacity_kw": 39.01
@@ -58,8 +58,8 @@
       "method": "Monthly installed residential solar capacity, linearly averaged between month-end observations, multiplied by scenario-specific annual PV yield.",
       "capacity": {
         "year_start_mw": 250.483,
-        "year_end_mw": 322.145,
-        "capacity_weighted_annual_average_mw": 286.145896,
+        "year_end_mw": 322.151,
+        "capacity_weighted_annual_average_mw": 286.14665,
         "monthly": [
           {
             "month": "2024-01",
@@ -134,15 +134,15 @@
           {
             "month": "2024-11",
             "start_capacity_mw": 310.491,
-            "end_capacity_mw": 316.809,
-            "average_capacity_mw": 313.65,
+            "end_capacity_mw": 316.815,
+            "average_capacity_mw": 313.653,
             "days": 30
           },
           {
             "month": "2024-12",
-            "start_capacity_mw": 316.809,
-            "end_capacity_mw": 322.145,
-            "average_capacity_mw": 319.477,
+            "start_capacity_mw": 316.815,
+            "end_capacity_mw": 322.151,
+            "average_capacity_mw": 319.483,
             "days": 31
           }
         ]
@@ -151,23 +151,23 @@
         "low": {
           "specific_yield_kwh_per_kwp_year": 1000.0,
           "retained_behind_meter_fraction": 0.4,
-          "gross_residential_pv_generation_mwh": 286145.896,
-          "retained_behind_meter_pv_mwh": 114458.358,
-          "estimated_grid_export_mwh": 171687.538
+          "gross_residential_pv_generation_mwh": 286146.65,
+          "retained_behind_meter_pv_mwh": 114458.66,
+          "estimated_grid_export_mwh": 171687.99
         },
         "central": {
           "specific_yield_kwh_per_kwp_year": 1150.0,
           "retained_behind_meter_fraction": 0.5,
-          "gross_residential_pv_generation_mwh": 329067.781,
-          "retained_behind_meter_pv_mwh": 164533.89,
-          "estimated_grid_export_mwh": 164533.89
+          "gross_residential_pv_generation_mwh": 329068.648,
+          "retained_behind_meter_pv_mwh": 164534.324,
+          "estimated_grid_export_mwh": 164534.324
         },
         "high": {
           "specific_yield_kwh_per_kwp_year": 1250.0,
           "retained_behind_meter_fraction": 0.6,
-          "gross_residential_pv_generation_mwh": 357682.37,
-          "retained_behind_meter_pv_mwh": 214609.422,
-          "estimated_grid_export_mwh": 143072.948
+          "gross_residential_pv_generation_mwh": 357683.313,
+          "retained_behind_meter_pv_mwh": 214609.988,
+          "estimated_grid_export_mwh": 143073.325
         }
       },
       "accounting": {
