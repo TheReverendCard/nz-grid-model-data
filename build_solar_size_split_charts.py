@@ -462,16 +462,23 @@ def future_points(history: list[dict[str, object]]) -> tuple[list[dict[str, obje
 
     current_share = float(meta["current"]["small_solar_uptake_pct"]) / 100.0
     all_solar_uptake_pct = float(meta["current"]["all_solar_uptake_pct"])
-    latest_month_new_installations = int(meta["current"]["latest_month_new_installations"])
+    all_solar_rows = {row["month_end"]: row for row in read_csv(MONTHLY)}
     battery_rows = {row["month_end"]: row for row in read_csv(BATTERY_MONTHLY)}
+    all_solar_row = all_solar_rows.get(latest_observed.isoformat())
     battery_row = battery_rows.get(latest_observed.isoformat())
-    if battery_row is None:
-        raise RuntimeError(f"No EA solar-with-battery monthly row for {latest_observed}")
+    if all_solar_row is None or battery_row is None:
+        raise RuntimeError(f"No matching EA all-solar and solar-with-battery rows for {latest_observed}")
+    latest_month_new_installations = int(float(all_solar_row["new_installations"]))
     latest_month_battery_installations = int(float(battery_row["new_installations"]))
+    if not 0 <= latest_month_battery_installations <= latest_month_new_installations:
+        raise RuntimeError(f"EA new solar and battery registration counts do not reconcile for {latest_observed}")
     latest_month_battery_attachment_pct = (
         100.0 * latest_month_battery_installations / latest_month_new_installations
-        if latest_month_new_installations
-        else 0.0
+        if latest_month_new_installations else None
+    )
+    average_source = all_solar_row.get("average_new_install_capacity_kw")
+    latest_month_average_new_install_capacity_kw = (
+        float(average_source) if latest_month_new_installations and average_source else None
     )
     small_avg_kw = float(meta["current"]["small_fleet_average_kw"])
     larger_avg_kw = float(meta["current"]["larger_distributed_average_kw"])
@@ -554,6 +561,8 @@ def future_points(history: list[dict[str, object]]) -> tuple[list[dict[str, obje
         "current_small_solar_uptake_pct": current_share * 100.0,
         "current_all_solar_uptake_pct": all_solar_uptake_pct,
         "latest_month_new_installations": latest_month_new_installations,
+        "latest_month_average_new_install_capacity_kw": latest_month_average_new_install_capacity_kw,
+        "latest_month_registration_scope": "all_solar_capacity_bands",
         "latest_month_battery_installations": latest_month_battery_installations,
         "latest_month_battery_attachment_pct": latest_month_battery_attachment_pct,
         "mid_20pct_growth_rate_per_year": mid_rate,
@@ -607,7 +616,8 @@ def render(
     current_all_solar_uptake_pct: float,
     latest_month_new_installations: int,
     latest_month_battery_installations: int,
-    latest_month_battery_attachment_pct: float,
+    latest_month_battery_attachment_pct: float | None,
+    latest_month_average_new_install_capacity_kw: float | None,
 ) -> None:
     months = [datetime.strptime(str(point["month"]), "%Y-%m-%d").date() for point in points]
     x = np.arange(len(points))
@@ -692,15 +702,19 @@ def render(
         ax.scatter([current_idx], [small[current_idx]], s=34, zorder=8)
         annotation = (
             f"{current_month}: <25 kW = {current_small_uptake_pct:.3f}% of ICPs\n"
-            f"all solar = {current_all_solar_uptake_pct:.3f}% · {latest_month_new_installations:,} installs this month"
+            f"All solar = {current_all_solar_uptake_pct:.3f}% of ICPs\n"
+            f"New, all sizes: {latest_month_new_installations:,} installations"
         )
+        if latest_month_average_new_install_capacity_kw is not None:
+            annotation += f" · {latest_month_average_new_install_capacity_kw:.1f} kW average"
+        if latest_month_battery_attachment_pct is not None:
+            annotation += (
+                f"\nNew, all sizes: {latest_month_battery_installations:,} with batteries "
+                f"({latest_month_battery_attachment_pct:.1f}%)"
+            )
+        annotation += "\nNew <25 kW size and battery share: not available in chart inputs"
         if points[current_idx].get("national_total_source") == "derived_ea_solar_without_plus_with_battery":
             annotation += "\nNational totals derived from two EA solar reports"
-        if metric == "icps":
-            annotation += (
-                f"\n{latest_month_battery_installations:,} included a battery "
-                f"({latest_month_battery_attachment_pct:.1f}% of this month's installs)"
-            )
         ax.annotate(
             annotation,
             xy=(current_idx, small[current_idx]),
@@ -778,22 +792,31 @@ def main() -> None:
     future, future_notes = future_points(history)
     points = history + future
 
-    save_plot_data(points)
     explicit_start = str(history_notes["explicit_split_start_month"])
     current_small_uptake_pct = float(future_notes["current_small_solar_uptake_pct"])
     current_all_solar_uptake_pct = float(future_notes["current_all_solar_uptake_pct"])
     latest_month_new_installations = int(future_notes["latest_month_new_installations"])
     latest_month_battery_installations = int(future_notes["latest_month_battery_installations"])
-    latest_month_battery_attachment_pct = float(future_notes["latest_month_battery_attachment_pct"])
+    latest_month_battery_attachment_pct = future_notes["latest_month_battery_attachment_pct"]
+    latest_month_average_new_install_capacity_kw = future_notes["latest_month_average_new_install_capacity_kw"]
+    history[-1].update({
+        "new_installations_all_sizes": latest_month_new_installations,
+        "average_new_install_capacity_kw_all_sizes": latest_month_average_new_install_capacity_kw,
+        "new_with_battery_all_sizes": latest_month_battery_installations,
+        "new_with_battery_pct_all_sizes": latest_month_battery_attachment_pct,
+    })
+    save_plot_data(points)
     render(
         points, "mw", OUT_CAPACITY, explicit_start,
         current_small_uptake_pct, current_all_solar_uptake_pct, latest_month_new_installations,
         latest_month_battery_installations, latest_month_battery_attachment_pct,
+        latest_month_average_new_install_capacity_kw,
     )
     render(
         points, "icps", OUT_INSTALLS, explicit_start,
         current_small_uptake_pct, current_all_solar_uptake_pct, latest_month_new_installations,
         latest_month_battery_installations, latest_month_battery_attachment_pct,
+        latest_month_average_new_install_capacity_kw,
     )
 
     source_month = str(history_notes["latest_observed_split_month"])
@@ -813,6 +836,8 @@ def main() -> None:
         "current_small_solar_uptake_pct": current_small_uptake_pct,
         "current_all_solar_uptake_pct": current_all_solar_uptake_pct,
         "latest_month_new_installations": latest_month_new_installations,
+        "latest_month_average_new_install_capacity_kw": latest_month_average_new_install_capacity_kw,
+        "latest_month_registration_scope": "all_solar_capacity_bands",
         "latest_month_battery_installations": latest_month_battery_installations,
         "latest_month_battery_attachment_pct": latest_month_battery_attachment_pct,
         "model_notes": {"history": history_notes, "future": future_notes},

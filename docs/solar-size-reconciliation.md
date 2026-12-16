@@ -54,3 +54,12 @@ charts, normalize the current source files, rebuild the current buckets and
 adoption scenarios, apply the larger-system growth guardrail, and run
 `python build_solar_size_split_charts.py --force`. Both plots and their source
 CSV record the same model month; they identify when national totals are derived.
+
+Both charts annotate the newest month’s average capacity and battery share
+for **new national solar registrations of all sizes**. The average is the
+EA monthly new-installation figure (weighted by registrations when derived
+from the two component reports). Battery share is same-month new registrations
+with batteries divided by all same-month new solar registrations. The street
+snapshot shows existing capacity and connections, not the size or battery
+status of that month’s new under-25 kW cohort. Do not use residential,
+existing-fleet averages, or month-over-month stock changes as substitutes.
