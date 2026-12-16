@@ -1,15 +1,19 @@
 from __future__ import annotations
 
+import csv
 import hashlib
+import io
 import json
 import os
 import time
+from datetime import datetime
 from pathlib import Path
 
 import requests
 
 DATA_DIR = Path("data/distributed_generation")
 META_PATH = Path("data/metadata/distributed_generation_sources.json")
+CHART_STATE_PATH = Path("data/metadata/solar_size_split_chart_state.json")
 
 DG_TRENDS_URL = "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT"
 DG_TRENDS_BASE_PARAMS = {
@@ -58,6 +62,24 @@ def previous_dataset(metadata: dict[str, object], key: str) -> dict[str, object]
     return record if isinstance(record, dict) else {}
 
 
+def cached_result(
+    url: str, path: Path | None, previous: dict[str, object], status: str
+) -> tuple[bytes, dict[str, str], bool] | None:
+    if path is None or not path.is_file():
+        return None
+    content = path.read_bytes()
+    recorded_hash = previous.get("sha256")
+    if not recorded_hash or sha256_bytes(content) != recorded_hash:
+        return None
+    return content, {
+        "url": str(previous.get("request_url") or url),
+        "etag": str(previous.get("etag") or ""),
+        "last_modified": str(previous.get("last_modified") or ""),
+        "content_length": str(len(content)),
+        "source_status": status,
+    }, True
+
+
 def fetch(
     url: str,
     *,
@@ -93,19 +115,10 @@ def fetch(
             )
         except (requests.Timeout, requests.ConnectionError) as exc:
             if attempt == max_attempts:
-                if existing_path is not None and existing_path.exists():
-                    content = existing_path.read_bytes()
-                    print(
-                        f"WARNING: fetch failed after {max_attempts} attempts for {url}: {exc}. "
-                        f"Using last validated local copy {existing_path}; no source change will be inferred."
-                    )
-                    return content, {
-                        "url": str(previous.get("request_url") or url),
-                        "etag": str(previous.get("etag") or ""),
-                        "last_modified": str(previous.get("last_modified") or ""),
-                        "content_type": str(previous.get("content_type") or ""),
-                        "content_length": str(len(content)),
-                    }, True
+                fallback = cached_result(url, existing_path, previous, "stale_transport")
+                if fallback is not None:
+                    print(f"::warning:: {url}: {exc}; keeping validated cached copy (stale).")
+                    return fallback
                 raise
             delay = 5 * (2 ** (attempt - 1))
             print(
@@ -131,16 +144,17 @@ def fetch(
 
     if response is None:
         raise RuntimeError(f"No response received from {url}")
-    if response.status_code == 304 and existing_path is not None and existing_path.exists():
-        content = existing_path.read_bytes()
+    if response.status_code == 304:
+        cached = cached_result(response.url or url, existing_path, previous, "not_modified")
+        if cached is None:
+            raise RuntimeError(f"HTTP 304 without a verified cached copy for {url}")
         print(f"Unchanged {existing_path} (HTTP 304)")
-        return content, {
-            "url": str(previous.get("request_url") or response.url or url),
-            "etag": str(previous.get("etag") or ""),
-            "last_modified": str(previous.get("last_modified") or ""),
-            "content_type": str(previous.get("content_type") or ""),
-            "content_length": str(len(content)),
-        }, True
+        return cached
+    if response.status_code in retryable_statuses:
+        fallback = cached_result(response.url or url, existing_path, previous, "stale_http")
+        if fallback is not None:
+            print(f"::warning:: {url}: HTTP {response.status_code} after retries; keeping validated cached copy (stale).")
+            return fallback
 
     response.raise_for_status()
     if not response.content:
@@ -149,7 +163,7 @@ def fetch(
         "url": response.url,
         "etag": response.headers.get("ETag", ""),
         "last_modified": response.headers.get("Last-Modified", ""),
-        "content_type": response.headers.get("Content-Type", ""),
+        "source_status": "downloaded",
         "content_length": response.headers.get("Content-Length", str(len(response.content))),
     }, False
 
@@ -160,10 +174,11 @@ def validate_guehmt(content: bytes, label: str) -> None:
         raise RuntimeError(f"{label} GUEHMT download does not look like the expected CSV report")
 
 
-def validate_csv(content: bytes, label: str) -> None:
-    sample = content[:4096]
-    if b"," not in sample or b"\n" not in sample:
-        raise RuntimeError(f"{label} download does not look like CSV")
+def validate_csv(content: bytes, label: str, area_key: str) -> None:
+    rows = csv.DictReader(io.StringIO(content.decode("utf-8-sig")))
+    required = {area_key, "MarketSegment", "ICPs", "GenerationCapacityKilowattsAvg", "GenerationCapacityKilowattsSum"}
+    if not required.issubset(rows.fieldnames or ()) or next(rows, None) is None:
+        raise RuntimeError(f"{label} download does not look like the expected nonempty CSV")
 
 
 def canonicalize_guehmt(content: bytes) -> bytes:
@@ -196,7 +211,7 @@ def write_if_changed(path: Path, content: bytes, *, semantic_guehmt: bool = Fals
 
 def metadata_record(description: str, path: Path, headers: dict[str, str]) -> dict[str, str]:
     content = path.read_bytes()
-    return {
+    record = {
         "description": description,
         "local_file": str(path),
         "request_url": headers["url"],
@@ -205,6 +220,19 @@ def metadata_record(description: str, path: Path, headers: dict[str, str]) -> di
         "last_modified": headers["last_modified"],
         "content_length": str(len(content)),
     }
+    if headers["source_status"].startswith("stale_"):
+        record["source_status"] = headers["source_status"]
+    return record
+
+
+def latest_guehmt_month(content: bytes) -> str:
+    rows = csv.reader(io.StringIO(content.decode("utf-8-sig")))
+    months = []
+    for row in rows:
+        if len(row) < 6 or row[1] != "NZ":
+            continue
+        months.append(datetime.strptime(row[0], "%d/%m/%Y").date().isoformat())
+    return max(months, default="")
 
 
 def write_github_outputs(values: dict[str, bool]) -> None:
@@ -220,6 +248,22 @@ def main() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     META_PATH.parent.mkdir(parents=True, exist_ok=True)
     previous_meta = load_previous_metadata()
+
+    region_content, region_headers, region_not_modified = fetch(
+        SOLAR_REGION_URL,
+        previous=previous_dataset(previous_meta, "solar_installations_by_region"),
+        existing_path=SOLAR_REGION_PATH,
+    )
+    validate_csv(region_content, "SolarInstallationsByRegion", "RegionCode")
+    region_changed = False if region_not_modified else write_if_changed(SOLAR_REGION_PATH, region_content)
+
+    street_content, street_headers, street_not_modified = fetch(
+        SOLAR_STREET_URL,
+        previous=previous_dataset(previous_meta, "solar_installations_by_street"),
+        existing_path=SOLAR_STREET_PATH,
+    )
+    validate_csv(street_content, "SolarInstallationsByStreet", "StatisticalArea2Code")
+    street_changed = False if street_not_modified else write_if_changed(SOLAR_STREET_PATH, street_content)
 
     trends_content, trends_headers, _ = fetch(
         DG_TRENDS_URL,
@@ -273,22 +317,6 @@ def main() -> None:
         semantic_guehmt=True,
     )
 
-    region_content, region_headers, region_not_modified = fetch(
-        SOLAR_REGION_URL,
-        previous=previous_dataset(previous_meta, "solar_installations_by_region"),
-        existing_path=SOLAR_REGION_PATH,
-    )
-    validate_csv(region_content, "SolarInstallationsByRegion")
-    region_changed = False if region_not_modified else write_if_changed(SOLAR_REGION_PATH, region_content)
-
-    street_content, street_headers, street_not_modified = fetch(
-        SOLAR_STREET_URL,
-        previous=previous_dataset(previous_meta, "solar_installations_by_street"),
-        existing_path=SOLAR_STREET_PATH,
-    )
-    validate_csv(street_content, "SolarInstallationsByStreet")
-    street_changed = False if street_not_modified else write_if_changed(SOLAR_STREET_PATH, street_content)
-
     metadata = {
         "source": "New Zealand Electricity Authority EMI",
         "datasets": {
@@ -327,7 +355,32 @@ def main() -> None:
     encoded = (json.dumps(metadata, indent=2, sort_keys=True) + "\n").encode("utf-8")
     metadata_changed = write_if_changed(META_PATH, encoded)
 
-    solar_model_inputs_changed = trends_changed or street_changed
+    # Street/region snapshots can arrive ahead of the national monthly reports.
+    # Publish the snapshots independently, but never replace the last chart with a
+    # different month's snapshot reconciled to old or mismatched national totals.
+    national_month = latest_guehmt_month(trends_content)
+    battery_month = latest_guehmt_month(solar_battery_content)
+    try:
+        published_month = json.loads(CHART_STATE_PATH.read_text(encoding="utf-8")).get("source_month")
+    except FileNotFoundError:
+        published_month = None
+    solar_size_inputs_ready = (
+        bool(national_month)
+        and national_month == battery_month
+        and not any(
+            headers["source_status"].startswith("stale_")
+            for headers in (trends_headers, solar_battery_headers, street_headers)
+        )
+    )
+    solar_size_inputs_changed = solar_size_inputs_ready and (
+        trends_changed or national_month != published_month
+    )
+    solar_size_charts_changed = solar_size_inputs_changed or (
+        solar_size_inputs_ready and solar_battery_changed
+    )
+    if not solar_size_inputs_ready:
+        print(f"::warning:: Keeping last solar size-split charts; national months {national_month!r} / {battery_month!r} or street snapshot are not ready.")
+    solar_model_inputs_changed = solar_size_inputs_changed
     battery_model_inputs_changed = trends_changed or solar_only_changed or solar_battery_changed
     distributed_generation_changed = (
         trends_changed
@@ -343,6 +396,8 @@ def main() -> None:
             "battery_model_inputs_changed": battery_model_inputs_changed,
             "distributed_generation_changed": distributed_generation_changed,
             "metadata_changed": metadata_changed,
+            "solar_size_inputs_ready": solar_size_inputs_ready,
+            "solar_size_charts_changed": solar_size_charts_changed,
         }
     )
     print(
@@ -352,7 +407,7 @@ def main() -> None:
         f"distributed_generation_changed={distributed_generation_changed}, "
         f"metadata_changed={metadata_changed}"
     )
-    print("Distributed generation update completed successfully.")
+    print("Distributed generation update completed; see warnings for stale sources.")
 
 
 if __name__ == "__main__":

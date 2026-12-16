@@ -123,6 +123,8 @@ jobs:
       changed: ${{ steps.detect.outputs.changed }}
       substantive_changed: ${{ steps.dg.outputs.distributed_generation_changed }}
       solar_model_inputs_changed: ${{ steps.dg.outputs.solar_model_inputs_changed }}
+      solar_size_inputs_ready: ${{ steps.dg.outputs.solar_size_inputs_ready }}
+      solar_size_charts_changed: ${{ steps.dg.outputs.solar_size_charts_changed }}
       battery_model_inputs_changed: ${{ steps.dg.outputs.battery_model_inputs_changed }}
       metadata_changed: ${{ steps.dg.outputs.metadata_changed }}
     steps:
@@ -131,6 +133,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests
+      - name: Test distributed generation import
+        run: python -m unittest -q test_update_distributed_generation
       - name: Check EA Distributed Generation Data
         id: dg
         run: python update_distributed_generation.py
@@ -202,13 +206,13 @@ jobs:
           done
 
       - name: Set up Python
-        if: (inputs.force_rebuild == true || github.event_name == 'push') || needs.check-hmd.outputs.substantive_changed == 'true' || needs.check-wholesale.outputs.substantive_changed == 'true' || needs.check-reconciliation.outputs.substantive_changed == 'true' || needs.check-distributed-generation.outputs.substantive_changed == 'true' || needs.check-prices.outputs.changed == 'true'
+        if: (inputs.force_rebuild == true || github.event_name == 'push') || needs.check-hmd.outputs.substantive_changed == 'true' || needs.check-wholesale.outputs.substantive_changed == 'true' || needs.check-reconciliation.outputs.substantive_changed == 'true' || needs.check-distributed-generation.outputs.substantive_changed == 'true' || needs.check-prices.outputs.changed == 'true' || needs.check-distributed-generation.outputs.solar_size_charts_changed == 'true'
         uses: actions/setup-python@v5.3.0
         with:
           python-version: '3.12'
 
       - name: Install Model Dependencies
-        if: (inputs.force_rebuild == true || github.event_name == 'push') || needs.check-hmd.outputs.substantive_changed == 'true' || needs.check-wholesale.outputs.substantive_changed == 'true' || needs.check-reconciliation.outputs.substantive_changed == 'true' || needs.check-distributed-generation.outputs.substantive_changed == 'true'
+        if: (inputs.force_rebuild == true || github.event_name == 'push') || needs.check-hmd.outputs.substantive_changed == 'true' || needs.check-wholesale.outputs.substantive_changed == 'true' || needs.check-reconciliation.outputs.substantive_changed == 'true' || needs.check-distributed-generation.outputs.substantive_changed == 'true' || needs.check-distributed-generation.outputs.solar_size_charts_changed == 'true'
         run: pip install requests openpyxl matplotlib scipy pandas beautifulsoup4
 
       - name: Normalize Hydro Data
@@ -236,20 +240,20 @@ jobs:
         run: python normalize_distributed_generation.py
 
       - name: Classify Current Solar Installations by Size
-        if: (inputs.force_rebuild == true || github.event_name == 'push') || needs.check-distributed-generation.outputs.solar_model_inputs_changed == 'true'
+        if: needs.check-distributed-generation.outputs.solar_size_inputs_ready == 'true' && (inputs.force_rebuild == true || needs.check-distributed-generation.outputs.solar_model_inputs_changed == 'true')
         run: python build_solar_size_buckets.py
 
       - name: Build Distributed Solar Adoption Scenarios
-        if: (inputs.force_rebuild == true || github.event_name == 'push') || needs.check-distributed-generation.outputs.solar_model_inputs_changed == 'true'
+        if: needs.check-distributed-generation.outputs.solar_size_inputs_ready == 'true' && (inputs.force_rebuild == true || needs.check-distributed-generation.outputs.solar_model_inputs_changed == 'true')
         run: python build_distributed_solar_scenarios.py
 
       - name: Apply Larger Distributed Solar Growth Guardrail
-        if: (inputs.force_rebuild == true || github.event_name == 'push') || needs.check-distributed-generation.outputs.solar_model_inputs_changed == 'true'
+        if: needs.check-distributed-generation.outputs.solar_size_inputs_ready == 'true' && (inputs.force_rebuild == true || needs.check-distributed-generation.outputs.solar_model_inputs_changed == 'true')
         run: python cap_larger_distributed_solar_growth.py
 
       - name: Render Solar Size-Split Charts
         id: render-solar-size-split
-        if: (inputs.force_rebuild == true || github.event_name == 'push') || needs.check-distributed-generation.outputs.solar_model_inputs_changed == 'true' || hashFiles('data/visuals/distributed_solar_size_split_capacity.png', 'data/visuals/distributed_solar_size_split_installs.png', 'data/visuals/distributed_solar_size_split_plot_data.csv') == ''
+        if: needs.check-distributed-generation.outputs.solar_size_inputs_ready == 'true' && (inputs.force_rebuild == true || needs.check-distributed-generation.outputs.solar_size_charts_changed == 'true' || hashFiles('data/visuals/distributed_solar_size_split_capacity.png', 'data/visuals/distributed_solar_size_split_installs.png', 'data/visuals/distributed_solar_size_split_plot_data.csv') == '')
         shell: bash
         run: |
           python build_solar_size_split_charts.py --force
@@ -332,6 +336,8 @@ jobs:
             echo "| Wholesale prices | ${{ needs.check-prices.outputs.changed }} | public-view only |"
             echo ""
             echo "Solar model inputs changed: ${{ needs.check-distributed-generation.outputs.solar_model_inputs_changed }}"
+            echo ""
+            echo "Matching solar, battery and street inputs ready: ${{ needs.check-distributed-generation.outputs.solar_size_inputs_ready }}"
             echo ""
             echo "Solar size-split charts rendered in this run: ${{ steps.render-solar-size-split.outputs.rendered || 'false' }}"
             echo ""
