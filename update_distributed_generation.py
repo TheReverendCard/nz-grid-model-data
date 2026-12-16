@@ -11,6 +11,8 @@ from pathlib import Path
 
 import requests
 
+from normalize_distributed_generation import OUT_ALL_PROVENANCE, load_trend, plan_national_solar, read_optional_json
+
 DATA_DIR = Path("data/distributed_generation")
 META_PATH = Path("data/metadata/distributed_generation_sources.json")
 CHART_STATE_PATH = Path("data/metadata/solar_size_split_chart_state.json")
@@ -86,6 +88,7 @@ def fetch(
     params: dict[str, str] | None = None,
     previous: dict[str, object] | None = None,
     existing_path: Path | None = None,
+    allow_unavailable: bool = False,
 ) -> tuple[bytes, dict[str, str], bool]:
     headers: dict[str, str] = {}
     previous = previous or {}
@@ -150,10 +153,12 @@ def fetch(
             raise RuntimeError(f"HTTP 304 without a verified cached copy for {url}")
         print(f"Unchanged {existing_path} (HTTP 304)")
         return cached
-    if response.status_code in retryable_statuses:
-        fallback = cached_result(response.url or url, existing_path, previous, "stale_http")
+    unavailable = allow_unavailable and response.status_code in {404, 410}
+    if response.status_code in retryable_statuses or unavailable:
+        status = "stale_unavailable" if unavailable else "stale_http"
+        fallback = cached_result(response.url or url, existing_path, previous, status)
         if fallback is not None:
-            print(f"::warning:: {url}: HTTP {response.status_code} after retries; keeping validated cached copy (stale).")
+            print(f"::warning:: {url}: HTTP {response.status_code}; keeping validated cached copy (stale).")
             return fallback
 
     response.raise_for_status()
@@ -270,6 +275,7 @@ def main() -> None:
         params=DG_TRENDS_BASE_PARAMS,
         previous=previous_dataset(previous_meta, "installed_distributed_generation_trends_solar_all"),
         existing_path=DG_TRENDS_PATH,
+        allow_unavailable=True,
     )
     validate_guehmt(trends_content, "All-solar")
     trends_changed = write_if_changed(DG_TRENDS_PATH, trends_content, semantic_guehmt=True)
@@ -358,7 +364,18 @@ def main() -> None:
     # Street/region snapshots can arrive ahead of the national monthly reports.
     # Publish the snapshots independently, but never replace the last chart with a
     # different month's snapshot reconciled to old or mismatched national totals.
-    national_month = latest_guehmt_month(trends_content)
+    previous_provenance = read_optional_json(OUT_ALL_PROVENANCE)
+    _, provenance = plan_national_solar(
+        load_trend(DG_TRENDS_PATH), DG_SOLAR_ONLY_TRENDS_PATH, DG_SOLAR_BATTERY_TRENDS_PATH,
+        SOLAR_REGION_PATH, metadata, previous_provenance,
+    )
+    national_month = provenance["latest_month"]
+    national_derived = provenance["latest_source"] != "direct_ea_solar_all"
+    national_provenance_changed = provenance != previous_provenance and (
+        national_derived or bool(previous_provenance)
+    )
+    if national_derived:
+        print(f"::notice:: Using reconciled EA component reports for national Solar (all), {national_month}.")
     battery_month = latest_guehmt_month(solar_battery_content)
     try:
         published_month = json.loads(CHART_STATE_PATH.read_text(encoding="utf-8")).get("source_month")
@@ -369,11 +386,12 @@ def main() -> None:
         and national_month == battery_month
         and not any(
             headers["source_status"].startswith("stale_")
-            for headers in (trends_headers, solar_battery_headers, street_headers)
+            for headers in (solar_battery_headers, street_headers)
         )
+        and (national_derived or not trends_headers["source_status"].startswith("stale_"))
     )
     solar_size_inputs_changed = solar_size_inputs_ready and (
-        trends_changed or national_month != published_month
+        trends_changed or national_provenance_changed or national_month != published_month
     )
     solar_size_charts_changed = solar_size_inputs_changed or (
         solar_size_inputs_ready and solar_battery_changed
@@ -381,7 +399,7 @@ def main() -> None:
     if not solar_size_inputs_ready:
         print(f"::warning:: Keeping last solar size-split charts; national months {national_month!r} / {battery_month!r} or street snapshot are not ready.")
     solar_model_inputs_changed = solar_size_inputs_changed
-    battery_model_inputs_changed = trends_changed or solar_only_changed or solar_battery_changed
+    battery_model_inputs_changed = trends_changed or solar_only_changed or solar_battery_changed or national_provenance_changed
     distributed_generation_changed = (
         trends_changed
         or solar_only_changed
@@ -389,6 +407,7 @@ def main() -> None:
         or residential_changed
         or region_changed
         or street_changed
+        or national_provenance_changed
     )
     write_github_outputs(
         {
@@ -397,6 +416,7 @@ def main() -> None:
             "distributed_generation_changed": distributed_generation_changed,
             "metadata_changed": metadata_changed,
             "solar_size_inputs_ready": solar_size_inputs_ready,
+            "national_all_solar_derived": national_derived,
             "solar_size_charts_changed": solar_size_charts_changed,
         }
     )

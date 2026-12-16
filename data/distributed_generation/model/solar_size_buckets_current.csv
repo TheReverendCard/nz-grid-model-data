@@ -1,6 +1,6 @@
-bucket,estimated_icps,share_of_solar_icps_pct,capacity_mw,average_system_kw,share_of_solar_capacity_pct,estimated_residential_icps,estimated_business_icps
-lt_25_kw,95740.2,98.744,813.160603,8.4934,62.1602,45086.6,959.7
-25_to_lt_100_kw,954.6,0.9846,90.293617,94.5863,6.9023,10.1,343.8
-100_to_lt_250_kw,171.0,0.1763,55.056358,322.0336,4.2087,0.0,51.3
-250_to_lt_1000_kw,43.7,0.0451,46.350882,1061.0606,3.5432,0.0,6.2
-gte_1000_kw,48.6,0.0501,303.30754,6245.6815,23.1857,0.0,10.9
+bucket,estimated_icps,share_of_solar_icps_pct,capacity_mw,average_system_kw,share_of_solar_capacity_pct
+lt_25_kw,96084.3,97.4051,774.386898,8.0595,57.1014
+25_to_lt_100_kw,1992.2,2.0196,118.686707,59.575,8.7517
+100_to_lt_250_kw,409.7,0.4154,78.841503,192.4184,5.8136
+250_to_lt_1000_kw,97.1,0.0985,62.488993,643.4143,4.6078
+gte_1000_kw,60.7,0.0615,321.7559,5304.0859,23.7255

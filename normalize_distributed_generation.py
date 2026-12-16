@@ -1,10 +1,14 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
 import json
+import math
 from datetime import datetime
+from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 DATA_DIR = Path("data/distributed_generation")
 MODEL_DIR = DATA_DIR / "model"
@@ -13,6 +17,8 @@ SOLAR_ONLY_TREND = DATA_DIR / "installed_dg_trends_solar_only.csv"
 SOLAR_BATTERY_TREND = DATA_DIR / "installed_dg_trends_solar_with_battery.csv"
 RES_TREND = DATA_DIR / "installed_dg_trends_solar_residential.csv"
 REGION = DATA_DIR / "solar_installations_by_region.csv"
+SOURCE_METADATA = Path("data/metadata/distributed_generation_sources.json")
+OUT_ALL_PROVENANCE = MODEL_DIR / "national_solar_all_monthly_provenance.json"
 OUT_ALL_TREND = MODEL_DIR / "national_solar_all_monthly.csv"
 OUT_SOLAR_ONLY_TREND = MODEL_DIR / "national_solar_only_monthly.csv"
 OUT_SOLAR_BATTERY_TREND = MODEL_DIR / "national_solar_with_battery_monthly.csv"
@@ -48,30 +54,189 @@ def integer(value: str | None, default: int = 0) -> int:
     return int(numeric(value, float(default)))
 
 
-def normalize_trend(path: Path, output: Path) -> list[dict[str, object]]:
-    rows = []
-    for row in read_guehmt(path):
-        if not row.get("Month end"):
-            continue
-        date = datetime.strptime(row["Month end"], "%d/%m/%Y").date().isoformat()
-        rows.append(
-            {
-                "month_end": date,
-                "icp_count": integer(row.get("ICP count")),
-                "icp_uptake_rate_pct": numeric(row.get("ICP uptake rate (%)")),
-                "installed_capacity_mw": numeric(row.get("Total capacity installed (MW)")),
-                "average_capacity_kw": numeric(row.get("Avg. capacity installed (kW)")),
-                "new_installations": integer(row.get("ICP count - new installations")),
-                "average_new_install_capacity_kw": numeric(row.get("Avg. capacity - new installations (kW)")),
-            }
-        )
+def trend_row(row: dict[str, str]) -> dict[str, object]:
+    return {
+        "month_end": datetime.strptime(row["Month end"], "%d/%m/%Y").date().isoformat(),
+        "icp_count": integer(row.get("ICP count")),
+        "icp_uptake_rate_pct": numeric(row.get("ICP uptake rate (%)")),
+        "installed_capacity_mw": numeric(row.get("Total capacity installed (MW)")),
+        "average_capacity_kw": numeric(row.get("Avg. capacity installed (kW)")),
+        "new_installations": integer(row.get("ICP count - new installations")),
+        "average_new_install_capacity_kw": numeric(row.get("Avg. capacity - new installations (kW)")),
+    }
+
+
+def load_trend(path: Path) -> list[dict[str, object]]:
+    return [trend_row(row) for row in read_guehmt(path) if row.get("Month end")]
+
+
+def write_trend(rows: list[dict[str, object]], output: Path) -> None:
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0].keys()))
         writer.writeheader()
         writer.writerows(rows)
     print(f"Wrote {output} ({len(rows)} rows)")
+
+
+def normalize_trend(path: Path, output: Path) -> list[dict[str, object]]:
+    rows = load_trend(path)
+    write_trend(rows, output)
     return rows
+
+
+def read_optional_json(path: Path) -> dict[str, object]:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def component_report(path: Path, expected: str) -> tuple[str, dict[str, object]] | None:
+    """Require unambiguous national category and a recorded GUEHMT export date."""
+    lines = path.read_text(encoding="utf-8-sig").splitlines()
+    run = next((line[8:].strip() for line in lines if line.startswith("Run at: ")), "")
+    try:
+        day = datetime.strptime(run, "%Y%m%d%H%M%S").date().isoformat()
+    except ValueError:
+        return None
+    if not {"Region type,New Zealand", "Market segment,All ICPs",
+            "Capacity,All combined", f"Fuel type,{expected}"}.issubset(lines):
+        return None
+    rows = read_guehmt(path)
+    expected_row_types = {expected, "Solar"} if expected == "Solar (without battery)" else {expected}
+    if not rows or any(
+        row.get("Region ID") != "NZ" or row.get("Capacity") != "All combined"
+        or row.get("Fuel type") not in expected_row_types
+        for row in rows
+    ):
+        return None
+    latest = max(rows, key=lambda row: datetime.strptime(row["Month end"], "%d/%m/%Y"))
+    if sum(row["Month end"] == latest["Month end"] for row in rows) != 1:
+        return None
+    required = ("ICP count", "ICP uptake rate (%)", "Total capacity installed (MW)",
+                "ICP count - new installations")
+    if any(not latest.get(key, "").strip() for key in required):
+        return None
+    if integer(latest["ICP count - new installations"]) and not latest.get(
+        "Avg. capacity - new installations (kW)", ""
+    ).strip():
+        return None
+    result = trend_row(latest)
+    if any(not math.isfinite(float(value)) or float(value) < 0 for key, value in result.items() if key != "month_end"):
+        return None
+    return day, result
+
+
+def plan_national_solar(
+    direct_rows: list[dict[str, object]],
+    solar_only_path: Path,
+    battery_path: Path,
+    region_path: Path,
+    metadata: dict[str, object],
+    previous: dict[str, object],
+) -> tuple[list[dict[str, object]], dict[str, object]]:
+    """Preserve verified derived rows across rolling snapshots; prefer direct rows."""
+    direct = {str(row["month_end"]): row for row in direct_rows}
+    if not direct:
+        raise RuntimeError("National all-solar export has no monthly data")
+    datasets = metadata.get("datasets", {})
+    direct_key = "installed_distributed_generation_trends_solar_all"
+    only_key = "installed_distributed_generation_trends_solar_only"
+    battery_key = "installed_distributed_generation_trends_solar_with_battery"
+    region_key = "solar_installations_by_region"
+    past = dict(previous.get("derived_months", {}))
+    reconciliations = dict(previous.get("official_reconciliations", {}))
+    rows = {**{month: entry["row"] for month, entry in past.items()}, **direct}
+    for month in sorted(direct.keys() & past.keys()):
+        source_row = direct[month]
+        derived_row = past[month]["row"]
+        if reconciliations.get(month, {}).get("direct_row") == source_row:
+            continue
+        reconciliations[month] = {
+            "direct_source": datasets.get(direct_key, {}).get("request_url"),
+            "direct_sha256": datasets.get(direct_key, {}).get("sha256"),
+            "direct_row": source_row,
+            "official_minus_derived": {
+                "icp_count": int(source_row["icp_count"]) - int(derived_row["icp_count"]),
+                "installed_capacity_mw": round(float(source_row["installed_capacity_mw"]) - float(derived_row["installed_capacity_mw"]), 6),
+                "new_installations": int(source_row["new_installations"]) - int(derived_row["new_installations"]),
+            },
+        }
+
+    def source(key, path):
+        item = datasets.get(key, {})
+        if not item.get("sha256") or str(item.get("source_status", "")).startswith("stale_"):
+            return None
+        if hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]:
+            return None
+        return {"url": item.get("request_url"), "sha256": item["sha256"],
+                "last_modified": item.get("last_modified")}
+
+    only_source = source(only_key, solar_only_path)
+    battery_source = source(battery_key, battery_path)
+    region_source = source(region_key, region_path)
+    if only_source and battery_source and region_source:
+        only_report = component_report(solar_only_path, "Solar (without battery)")
+        battery_report = component_report(battery_path, "Solar (with battery)")
+        if only_report and battery_report:
+            day, only = only_report
+            battery_day, battery = battery_report
+            month = str(only["month_end"])
+            count = int(only["icp_count"]) + int(battery["icp_count"])
+            mw = round(float(only["installed_capacity_mw"]) + float(battery["installed_capacity_mw"]), 6)
+            regional = []
+            try:
+                # The remote snapshot timestamp corroborates release vintage, not
+                # an observation date. Exact connections and rounded MW also must match.
+                snapshot_day = parsedate_to_datetime(region_source["last_modified"]).astimezone(
+                    ZoneInfo("Pacific/Auckland")
+                ).date().isoformat()
+            except (TypeError, ValueError, AttributeError):
+                snapshot_day = None
+            if (
+                month == battery["month_end"] and month > max(direct)
+                and month >= max(rows) and month >= BATTERY_CATEGORY_RELIABLE_FROM
+                and day == battery_day == snapshot_day and count > 0 and mw >= 0
+            ):
+                with region_path.open("r", encoding="utf-8-sig", newline="") as handle:
+                    regional = [row for row in csv.DictReader(handle)
+                                if row.get("RegionType") == "NZ" and row.get("RegionCode") == "NZ"
+                                and row.get("MarketSegment") == "All"]
+            if (len(regional) == 1 and count == int(regional[0]["ICPs"])
+                and abs(mw - float(regional[0]["GenerationCapacityKilowattsSum"]) / 1000) <= 0.00105):
+                new_only = int(only["new_installations"])
+                new_battery = int(battery["new_installations"])
+                new = new_only + new_battery
+                row = {
+                    "month_end": month,
+                    "icp_count": count,
+                    "icp_uptake_rate_pct": round(float(only["icp_uptake_rate_pct"]) + float(battery["icp_uptake_rate_pct"]), 5),
+                    "installed_capacity_mw": mw,
+                    "average_capacity_kw": round(mw * 1000 / count, 3),
+                    "new_installations": new,
+                    "average_new_install_capacity_kw": round((new_only * float(only["average_new_install_capacity_kw"]) + new_battery * float(battery["average_new_install_capacity_kw"])) / new, 3) if new else 0.0,
+                }
+                past[month] = {
+                    "method": "derived_ea_solar_without_plus_with_battery",
+                    "release_day_nz": day,
+                    "solar_without_battery": only_source,
+                    "solar_with_battery": battery_source,
+                    "corroborating_regional_snapshot": region_source,
+                    "regional_total_icps": count,
+                    "regional_total_capacity_mw": float(regional[0]["GenerationCapacityKilowattsSum"]) / 1000,
+                    "row": row,
+                }
+                rows[month] = row
+
+    latest = max(rows)
+    return [rows[month] for month in sorted(rows)], {
+        "latest_month": latest,
+        "latest_source": "direct_ea_solar_all" if latest in direct else "derived_ea_solar_without_plus_with_battery",
+        "direct_latest_month": max(direct),
+        "derived_months": past,
+        "official_reconciliations": reconciliations,
+    }
 
 
 def build_battery_attachment(
@@ -166,7 +331,13 @@ def latest_on_or_before(rows: list[dict[str, object]], date: str) -> dict[str, o
 
 
 def main() -> None:
-    all_rows = normalize_trend(ALL_TREND, OUT_ALL_TREND)
+    all_rows, all_provenance = plan_national_solar(
+        load_trend(ALL_TREND), SOLAR_ONLY_TREND, SOLAR_BATTERY_TREND, REGION,
+        read_optional_json(SOURCE_METADATA), read_optional_json(OUT_ALL_PROVENANCE),
+    )
+    write_trend(all_rows, OUT_ALL_TREND)
+    OUT_ALL_PROVENANCE.write_text(json.dumps(all_provenance, indent=2) + "\n", encoding="utf-8")
+    print(f"National all-solar {all_provenance['latest_month']}: {all_provenance['latest_source']}")
     solar_only_rows = normalize_trend(SOLAR_ONLY_TREND, OUT_SOLAR_ONLY_TREND)
     explicit_battery_rows = normalize_trend(SOLAR_BATTERY_TREND, OUT_SOLAR_BATTERY_TREND)
     battery_rows = build_battery_attachment(all_rows, solar_only_rows, explicit_battery_rows)
@@ -188,6 +359,7 @@ def main() -> None:
             "latest_trend": {
                 "residential_solar": latest_res,
                 "all_solar": latest_all,
+                "all_solar_source": all_provenance["latest_source"],
                 "solar_battery_attachment": latest_battery,
             },
         },

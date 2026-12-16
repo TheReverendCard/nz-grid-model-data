@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 import requests
 import update_distributed_generation as dg
+import normalize_distributed_generation as norm
 
 
 def monthly(month):
@@ -56,6 +57,8 @@ class SolarImportTest(unittest.TestCase):
             raise value
         r = requests.Response()
         r.url = url
+        if url == dg.SOLAR_REGION_URL:
+            r.headers["Last-Modified"] = "Tue, 15 Dec 2026 19:07:05 GMT"
         r.status_code = value if isinstance(value, int) else 200
         r._content = b"" if isinstance(value, int) else value
         r._content_consumed = True
@@ -110,6 +113,82 @@ class SolarImportTest(unittest.TestCase):
         self.assertEqual(result["distributed_generation_changed"], "false")
         self.assertEqual(result["solar_size_inputs_ready"], "true")
         self.assertNotIn('"source_status"', dg.META_PATH.read_text())
+
+    def setup_reconciled_inputs(self, region_count=98644, battery_run="20261216132058"):
+        def component(label, run, count, uptake, mw, new, new_kw):
+            return (
+                f"Run at: {run}\nRegion type,New Zealand\nMarket segment,All ICPs\n"
+                f"Capacity,All combined\nFuel type,{label}\n"
+                "Month end,Region ID,Region name,Capacity,Fuel type,ICP count,ICP uptake rate (%),"
+                "Total capacity installed (MW),Avg. capacity installed (kW),ICP count - new installations,"
+                "Avg. capacity - new installations (kW)\n"
+                f"31/10/2026,NZ,New Zealand,All combined,{label},1,0.1,0.01,10,0,\n"
+                f"30/11/2026,NZ,New Zealand,All combined,{label},{count},{uptake},{mw},5,{new},{new_kw}\n"
+            ).encode()
+
+        self.series["solar"] = component(
+            "Solar (without battery)", "20261216132024", 72827, 3.05985, 1131.846, 825, 43.114
+        )
+        self.series["solarplusbattery"] = component(
+            "Solar (with battery)", battery_run, 25817, 1.08471, 224.314, 839, 11.715
+        )
+        self.region = (
+            "RegionType,RegionCode,Region,MarketSegment,ICPs,GenerationCapacityKilowattsAvg,GenerationCapacityKilowattsSum\n"
+            f"NZ,NZ,New Zealand,All,{region_count},13.7,1356160.3\n"
+            "REG_COUNCIL,1,Northland,Res,100,5.7,570\n"
+        ).encode()
+
+    def test_fallback_publishes_unchanged_inputs_and_reconciles_when_official_returns(self):
+        self.setup_reconciled_inputs()
+        self.run_import()  # Pretend the raw sources (but not derived data) were already on main.
+        self.reply["solar_all"] = [requests.Timeout(), requests.Timeout(), 502]
+        result = self.run_import()
+        self.assertEqual(result["national_all_solar_derived"], "true")
+        self.assertEqual(result["distributed_generation_changed"], "true")
+        self.assertEqual(result["solar_model_inputs_changed"], "true")
+        self.assertEqual(result["solar_size_charts_changed"], "true")
+        self.assertEqual(dg.DG_TRENDS_PATH.read_bytes(), self.old)
+        norm.main()
+        prov = json.loads(norm.OUT_ALL_PROVENANCE.read_text())
+        self.assertEqual(prov["latest_source"], "derived_ea_solar_without_plus_with_battery")
+        new = prov["derived_months"]["2026-11-30"]["row"]
+        self.assertEqual(new["icp_count"], 98644)
+        self.assertEqual(new["installed_capacity_mw"], 1356.16)
+        self.assertEqual(new["new_installations"], 1664)
+        self.assertIn("2026-10-31,12,", norm.OUT_ALL_TREND.read_text())
+
+        # Same-month source mismatch does not overwrite the documented fallback.
+        self.setup_reconciled_inputs(region_count=98645)
+        self.run_import()
+        norm.main()
+        self.assertEqual(json.loads(norm.OUT_ALL_PROVENANCE.read_text())["derived_months"],
+                         prov["derived_months"])
+
+        # Once available, the direct row takes precedence and any difference is auditable.
+        self.series["solar_all"] = self.new
+        result = self.run_import()
+        self.assertEqual(result["national_all_solar_derived"], "false")
+        norm.main()
+        official = json.loads(norm.OUT_ALL_PROVENANCE.read_text())
+        self.assertEqual(official["latest_source"], "direct_ea_solar_all")
+        self.assertEqual(official["official_reconciliations"]["2026-11-30"]["direct_row"]["icp_count"], 12)
+
+    def test_unavailable_direct_export_can_use_reconciled_components(self):
+        self.setup_reconciled_inputs()
+        self.run_import()
+        self.reply["solar_all"] = [410]
+        result = self.run_import()
+        self.assertEqual(result["national_all_solar_derived"], "true")
+        self.assertIn('"source_status": "stale_unavailable"', dg.META_PATH.read_text())
+        self.assertEqual(dg.DG_TRENDS_PATH.read_bytes(), self.old)
+
+    def test_fallback_refuses_mixed_release_or_region_disagreement(self):
+        for region_count, run in [(98644, "20261217132058"), (98645, "20261216132058")]:
+            with self.subTest(region_count=region_count, battery_run=run):
+                self.setup_reconciled_inputs(region_count=region_count, battery_run=run)
+                result = self.run_import()
+                self.assertEqual(result["national_all_solar_derived"], "false")
+                self.assertEqual(result["solar_size_inputs_ready"], "false")
 
 
 if __name__ == "__main__":

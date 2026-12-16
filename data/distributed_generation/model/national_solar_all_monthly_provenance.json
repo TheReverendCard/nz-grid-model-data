@@ -1,0 +1,38 @@
+{
+  "latest_month": "2026-11-30",
+  "latest_source": "derived_ea_solar_without_plus_with_battery",
+  "direct_latest_month": "2026-10-31",
+  "derived_months": {
+    "2026-11-30": {
+      "method": "derived_ea_solar_without_plus_with_battery",
+      "release_day_nz": "2026-12-16",
+      "solar_without_battery": {
+        "url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
+        "sha256": "729ff858d0aa76bf7d6912d5289df49ddc270a05616503c9df4d9606cea02234",
+        "last_modified": ""
+      },
+      "solar_with_battery": {
+        "url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solarplusbattery&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
+        "sha256": "7cad8c9b585f9675bf68e765c2a059a4b54853b836aeaa897e79bf9566b662c2",
+        "last_modified": ""
+      },
+      "corroborating_regional_snapshot": {
+        "url": "https://emidatasets.blob.core.windows.net/publicdata/Datasets/Retail/SolarInstallations/SolarInstallationsByRegion.csv",
+        "sha256": "8ffbfba708abc3d07860c693b58160f45338f8bb6117091caa6858d237c25c1b",
+        "last_modified": "Tue, 15 Dec 2026 19:07:05 GMT"
+      },
+      "regional_total_icps": 98644,
+      "regional_total_capacity_mw": 1356.1603,
+      "row": {
+        "month_end": "2026-11-30",
+        "icp_count": 98644,
+        "icp_uptake_rate_pct": 4.14456,
+        "installed_capacity_mw": 1356.16,
+        "average_capacity_kw": 13.748,
+        "new_installations": 1664,
+        "average_new_install_capacity_kw": 27.282
+      }
+    }
+  },
+  "official_reconciliations": {}
+}

@@ -16,6 +16,7 @@ from scipy.optimize import minimize_scalar
 
 HISTORY = Path("data/distributed_generation/model/solar_size_bucket_history.csv")
 MONTHLY = Path("data/distributed_generation/model/national_solar_all_monthly.csv")
+ALL_SOLAR_PROVENANCE = MONTHLY.with_name("national_solar_all_monthly_provenance.json")
 BATTERY_MONTHLY = Path("data/distributed_generation/model/national_solar_with_battery_monthly.csv")
 SCENARIO_CSV = Path("data/distributed_generation/model/distributed_solar_adoption_scenarios.csv")
 SCENARIO_JSON = Path("data/distributed_generation/model/distributed_solar_adoption_scenarios.json")
@@ -120,6 +121,8 @@ def complete_observed_snapshots() -> dict[str, dict[str, dict[str, float]]]:
         group = row["group"]
         if group not in GROUPS:
             continue
+        if row.get("method") != "ea_street_all_v1" or not row.get("street_sha256"):
+            raise RuntimeError(f"Size-split history needs a verified All-only replay for {row['source_month']}")
         grouped.setdefault(row["source_month"], {})[group] = {
             "icps": float(row["estimated_icps"]),
             "mw": float(row["capacity_mw"]),
@@ -266,6 +269,11 @@ def history_points() -> tuple[list[dict[str, object]], dict[str, object]]:
         anchor[GROUPS[2]]["mw"],
     )
 
+    source_details = (
+        json.loads(ALL_SOLAR_PROVENANCE.read_text(encoding="utf-8"))
+        if ALL_SOLAR_PROVENANCE.exists() else {}
+    )
+    derived_months = set(source_details.get("derived_months", {})) - set(source_details.get("official_reconciliations", {}))
     points: list[dict[str, object]] = []
     for row in monthly_rows:
         d = datetime.strptime(row["month_end"], "%Y-%m-%d").date()
@@ -280,7 +288,7 @@ def history_points() -> tuple[list[dict[str, object]], dict[str, object]]:
             point = make_point(
                 month=row["month_end"],
                 kind="observed",
-                provenance="Observed size buckets from EA street-level Registry data",
+                provenance="Estimated size buckets from EA street All rows only (ea_street_all_v1)",
                 small_icps=snapshot[GROUPS[0]]["icps"],
                 larger_icps=snapshot[GROUPS[1]]["icps"],
                 utility_icps=snapshot[GROUPS[2]]["icps"],
@@ -289,6 +297,9 @@ def history_points() -> tuple[list[dict[str, object]], dict[str, object]]:
                 utility_mw=snapshot[GROUPS[2]]["mw"],
                 official_total_icps=official_icps,
                 official_total_mw=official_mw,
+            )
+            point["national_total_source"] = (
+                "derived_ea_solar_without_plus_with_battery" if row["month_end"] in derived_months else "direct_ea_solar_all"
             )
             point["utility_observed_baseline_mw"] = snapshot[GROUPS[2]]["mw"]
             point["utility_pipeline_provisional_mw"] = 0.0
@@ -340,6 +351,8 @@ def history_points() -> tuple[list[dict[str, object]], dict[str, object]]:
         "chart_history_start": chart_start.isoformat(),
         "explicit_split_start_month": first_observed.isoformat(),
         "latest_observed_split_month": latest_observed.isoformat(),
+        "size_split_method": "ea_street_all_v1",
+        "national_total_source": points[-1].get("national_total_source"),
         "historical_small_count_method": (
             "Before the explicit street-level split, <25 kW ICPs use the existing distributed-solar "
             "history proxy: official EA all-solar ICP totals multiplied by the <25 kW share measured "
@@ -681,6 +694,8 @@ def render(
             f"{current_month}: <25 kW = {current_small_uptake_pct:.3f}% of ICPs\n"
             f"all solar = {current_all_solar_uptake_pct:.3f}% · {latest_month_new_installations:,} installs this month"
         )
+        if points[current_idx].get("national_total_source") == "derived_ea_solar_without_plus_with_battery":
+            annotation += "\nNational totals derived from two EA solar reports"
         if metric == "icps":
             annotation += (
                 f"\n{latest_month_battery_installations:,} included a battery "
@@ -695,6 +710,7 @@ def render(
             va="bottom",
             fontsize=8.5,
             arrowprops={"arrowstyle": "-", "linewidth": 0.8},
+            bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.88, "pad": 2},
         )
 
     tick_step = 6
@@ -728,7 +744,7 @@ def render(
     fig.suptitle(f"New Zealand solar by installation size: {title_metric}", fontsize=15)
     ax.set_title(
         f"{HISTORY_MONTHS // 12}-year history + {FORECAST_MONTHS // 12}-year outlook; "
-        f"pre-{explicit_label} size split modeled, EA Registry size split observed from {explicit_label}",
+        f"pre-{explicit_label} size split modeled, size bands estimated from EA street averages from {explicit_label}",
         fontsize=10,
     )
     ax.legend(ncol=2, fontsize=8)
@@ -788,6 +804,8 @@ def main() -> None:
         "last_render_date": date.today().isoformat(),
         "last_render_iso_week": f"{now.year}-W{now.week:02d}",
         "source_month": source_month,
+        "national_total_source": history_notes["national_total_source"],
+        "size_split_method": history_notes["size_split_method"],
         "archive_month": source_month[:7],
         "history_months": HISTORY_MONTHS,
         "forecast_months": FORECAST_MONTHS,

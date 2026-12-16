@@ -304,6 +304,8 @@ The point is to establish a transparent observed/calibrated starting point befor
 
 ### Distributed solar and batteries
 
+See [EA source reconciliation and the December 2026 size-split correction](docs/solar-size-reconciliation.md).
+
 The distributed-generation scenario chain includes:
 
 - `build_solar_size_buckets.py`
