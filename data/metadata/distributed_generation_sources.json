@@ -7,7 +7,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_all.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar_all&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "99969f01fd1d06bb5d9be9e812dd02376de24363aa69fa0ab3e8ea6dc31c5ed3"
+      "sha256": "e41908a46eaefde6ef392894cf6f3d4255819d83fe31ca0868a126ddcc8c32e7"
     },
     "installed_distributed_generation_trends_solar_only": {
       "content_length": "13903",
@@ -16,7 +16,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_only.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "0f39ca40566e03630ad19501922b22c71b4ff8c1343a50cc460dee2d648c7f4c"
+      "sha256": "e27b6a5082e732cb24df21ef117dcab80331fed581a745c97b73c22239955556"
     },
     "installed_distributed_generation_trends_solar_residential": {
       "content_length": "14800",
@@ -25,7 +25,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_residential.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar_all&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4&MarketSegment=Res",
-      "sha256": "3d7b01850dda7b05782b31e07eaaa3a8e5cecf94b8ea93eb77a67e63892fd644"
+      "sha256": "ffa54cd46fc7e5897a297b97a63feb9c97dbbc1cd202c3b8caa403f3a5748372"
     },
     "installed_distributed_generation_trends_solar_with_battery": {
       "content_length": "14725",
@@ -34,7 +34,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_with_battery.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solarplusbattery&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "186d7f55083123e72166b1859dfb3bdb14d0e19926b617450e4db74b23f0da49"
+      "sha256": "a1256a93b5fdeb3ec1c47e2e6c9a2b08236851cc96a4c230bb98cf7f2b996eed"
     },
     "solar_installations_by_region": {
       "content_length": "11290",
