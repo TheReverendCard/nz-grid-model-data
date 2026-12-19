@@ -448,7 +448,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 102600,Puketotara,FLAX GROVE,Res,3 or less,10.0,
 102600,Puketotara,MANAKO PLACE,Res,4,7.0,28.1
 102600,Puketotara,MANGAKARETU ROAD,Res,3 or less,3.8,
-102600,Puketotara,MONTROSE ROAD,Res,4,6.3,25.0
+102600,Puketotara,MONTROSE ROAD,Res,5,7.0,35.0
 102600,Puketotara,POPLAR LANE,Res,3 or less,6.4,
 102600,Puketotara,PUKETOTARA ROAD,Res,15,4.6,69.6
 102600,Puketotara,SPRINGBANK ROAD,Res,3 or less,6.7,
@@ -479,7 +479,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 102800,Riverview,BLUE MARLIN DRIVE,Res,5,5.6,27.9
 102800,Riverview,BLUE PENGUIN DRIVE,Res,7,7.0,49.3
 102800,Riverview,COCHRANE DRIVE,Res,3 or less,5.6,
-102800,Riverview,COTTLE WAY,Res,3 or less,7.3,
+102800,Riverview,COTTLE WAY,Res,3 or less,8.3,
 102800,Riverview,EDKINS ROAD,Res,11,4.5,49.6
 102800,Riverview,JAMES KEMP PLACE,Res,3 or less,5.0,
 102800,Riverview,KARAKA DRIVE,Res,9,4.6,41.0
@@ -1726,7 +1726,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 108700,Marsden Bay,WAI PLACE,Res,4,4.9,19.5
 108700,Marsden Bay,WAITEMATA DRIVE,Res,3 or less,6.2,
 108800,Ruakaka,ATA-MAHINA WAY,Res,3 or less,4.2,
-108800,Ruakaka,BREAM BAY DRIVE,Res,11,6.2,68.5
+108800,Ruakaka,BREAM BAY DRIVE,Res,12,6.5,78.5
 108800,Ruakaka,CAMELLIA AVENUE,Res,3 or less,3.7,
 108800,Ruakaka,DUNE LAKE PLACE,Res,3 or less,3.7,
 108800,Ruakaka,FLAX STREET,Res,3 or less,2.3,
@@ -2177,6 +2177,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 109900,Mangawhai Heads,FINDLAY STREET,Res,3 or less,10.0,
 109900,Mangawhai Heads,GREENVIEW DRIVE,Res,3 or less,10.0,
 109900,Mangawhai Heads,GROVE ROAD,Res,3 or less,9.2,
+109900,Mangawhai Heads,HAUMAKO LANE,Res,3 or less,7.2,
 109900,Mangawhai Heads,HILLSIDE AVENUE,Res,3 or less,6.0,
 109900,Mangawhai Heads,JACK BOYD DRIVE,Res,13,7.5,98.0
 109900,Mangawhai Heads,JORDAN STREET,Res,3 or less,4.3,
@@ -2565,6 +2566,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 111500,Tawharanui Peninsula,OMAHA DRIVE,Res,6,8.5,51.2
 111500,Tawharanui Peninsula,OMAHA FLATS ROAD,Res,8,14.7,117.5
 111500,Tawharanui Peninsula,PARAOA CRESCENT,Res,3 or less,6.1,
+111500,Tawharanui Peninsula,PARRY COURT,Res,3 or less,8.0,
 111500,Tawharanui Peninsula,PATIKI PLACE,Res,3 or less,5.0,
 111500,Tawharanui Peninsula,PIONEER CRESCENT,Res,4,4.9,19.6
 111500,Tawharanui Peninsula,POINT WELLS ROAD,Res,20,8.5,169.2
@@ -2678,7 +2680,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 111900,Algies Bay-Scotts Landing,KOHATU ROA WAY,Res,3 or less,10.0,
 111900,Algies Bay-Scotts Landing,MAHURANGI EAST ROAD,Res,5,7.3,36.3
 111900,Algies Bay-Scotts Landing,MARTINS BAY ROAD,Res,5,5.8,29.0
-111900,Algies Bay-Scotts Landing,MERA ROAD,Res,6,5.0,30.3
+111900,Algies Bay-Scotts Landing,MERA ROAD,Res,6,6.3,38.0
 111900,Algies Bay-Scotts Landing,MILLER WAY,Res,3 or less,4.8,
 111900,Algies Bay-Scotts Landing,RIDGE ROAD,Res,12,6.2,74.0
 111900,Algies Bay-Scotts Landing,SOPHIA ROAD,Res,3 or less,5.0,
@@ -2730,7 +2732,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 112300,Helensville Rural,MANUKA GROVE,Res,3 or less,5.0,
 112300,Helensville Rural,MINERVA AVENUE,Res,3 or less,4.8,
 112300,Helensville Rural,POROKAIWHIRI AVENUE,Res,3 or less,5.0,
-112300,Helensville Rural,RIMMER ROAD,Res,3 or less,3.0,
+112300,Helensville Rural,RIMMER ROAD,Res,3 or less,4.5,
 112300,Helensville Rural,SHEFFIELD ROAD,Res,3 or less,5.8,
 112300,Helensville Rural,STATE HIGHWAY 16,Res,3 or less,3.8,
 112300,Helensville Rural,TARRANT ROAD,Res,3 or less,3.0,
@@ -3199,7 +3201,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 114900,Whangaparaoa Central,TIROHANGA CRESCENT,Res,3 or less,4.6,
 114900,Whangaparaoa Central,WADE RIVER ROAD,Res,11,6.6,72.5
 114900,Whangaparaoa Central,WHANGAPARAOA ROAD,Res,3 or less,2.9,
-114900,Whangaparaoa Central,WOODRIDGE DRIVE,Res,5,5.1,25.3
+114900,Whangaparaoa Central,WOODRIDGE DRIVE,Res,6,5.9,35.3
 115000,Kumeu-Huapai, STATE HIGHWAY 16,Res,3 or less,5.0,
 115000,Kumeu-Huapai,APORO DRIVE,Res,3 or less,4.6,
 115000,Kumeu-Huapai,ARA KAKARA AVENUE,Res,3 or less,4.0,
@@ -3742,7 +3744,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 118000,Waitakere,NORTHFIELD ROAD,Res,3 or less,8.0,
 118000,Waitakere,STEAM HAULER TRACK,Res,3 or less,5.0,
 118000,Waitakere,STEED ROAD,Res,3 or less,4.2,
-118000,Waitakere,SUNNYVALE ROAD,Res,3 or less,5.6,
+118000,Waitakere,SUNNYVALE ROAD,Res,4,6.7,26.9
 118000,Waitakere,SWANSON ROAD,Res,3 or less,5.0,
 118000,Waitakere,TE HENGA ROAD,Res,3 or less,4.9,
 118000,Waitakere,TOWNSHIP ROAD,Res,4,3.9,15.5
@@ -3785,7 +3787,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 118300,Browns Bay Central,CLIFTON ROAD,Res,3 or less,8.2,
 118300,Browns Bay Central,GLENCOE ROAD,Res,5,5.6,28.0
 118300,Browns Bay Central,OBAN ROAD,Res,3 or less,4.8,
-118300,Browns Bay Central,ORCHARD ROAD,Res,3 or less,5.8,
+118300,Browns Bay Central,ORCHARD ROAD,Res,3 or less,7.2,
 118300,Browns Bay Central,PATERSON MEWS,Res,3 or less,8.0,
 118300,Browns Bay Central,STAPLEFORD CRESCENT,Res,3 or less,3.3,
 118300,Browns Bay Central,VALLEY ROAD,Res,3 or less,5.0,
@@ -3914,7 +3916,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 119400,Greenhithe South,SHELTER DRIVE,Res,3 or less,4.7,
 119400,Greenhithe South,TAIMANA PLACE,Res,3 or less,8.0,
 119400,Greenhithe South,TE KAWAU PASS,Res,3 or less,10.5,
-119400,Greenhithe South,UPPER HARBOUR DRIVE,Res,17,4.2,71.2
+119400,Greenhithe South,UPPER HARBOUR DRIVE,Res,17,4.5,77.1
 119400,Greenhithe South,VIRIDIAN LANE,Res,3 or less,5.0,
 119500,Murrays Bay West,AOTEAROA TERRACE,Res,3 or less,7.5,
 119500,Murrays Bay West,BELLBIRD RISE,Res,3 or less,6.0,
@@ -4264,7 +4266,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 121900,Totara Vale South,LAMBROWN DRIVE,Res,3 or less,5.0,
 121900,Totara Vale South,SUNSET ROAD,Res,3 or less,6.6,
 121900,Totara Vale South,TENBLESS COURT,Res,3 or less,3.0,
-121900,Totara Vale South,WOODALL PLACE,Res,3 or less,4.6,
+121900,Totara Vale South,WOODALL PLACE,Res,3 or less,5.3,
 122000,Swanson,ARTHUR ROLFE LANE,Res,3 or less,4.8,
 122000,Swanson,BLEWITT COURT,Res,3 or less,2.0,
 122000,Swanson,BRADNOR MEADOWS DRIVE,Res,4,5.2,20.6
@@ -4326,7 +4328,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 122400,Beach Haven East,FAIRCLOUGH ROAD,Res,3 or less,3.5,
 122400,Beach Haven East,FORDHAM STREET,Res,4,5.3,21.1
 122400,Beach Haven East,HAYMAN PLACE,Res,3 or less,4.5,
-122400,Beach Haven East,JAPONICA DRIVE,Res,3 or less,4.6,
+122400,Beach Haven East,JAPONICA DRIVE,Res,3 or less,7.3,
 122400,Beach Haven East,LANCASTER ROAD,Res,3 or less,4.5,
 122400,Beach Haven East,MARIE COSTELLO WAY,Res,3 or less,3.8,
 122400,Beach Haven East,PARAGON AVENUE,Res,3 or less,6.7,
@@ -4812,7 +4814,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 126200,Hillcrest East (Auckland),EBAN AVENUE,Res,3 or less,2.8,
 126200,Hillcrest East (Auckland),HILLCREST AVENUE,Res,3 or less,6.0,
 126200,Hillcrest East (Auckland),HUME DRIVE,Res,3 or less,6.0,
-126200,Hillcrest East (Auckland),LYNDEN AVENUE,Res,4,4.9,19.5
+126200,Hillcrest East (Auckland),LYNDEN AVENUE,Res,5,5.9,29.5
 126200,Hillcrest East (Auckland),MOORE STREET,Res,3 or less,7.5,
 126200,Hillcrest East (Auckland),MOUNTBATTEN AVENUE,Res,3 or less,5.5,
 126200,Hillcrest East (Auckland),MUNSTEAD PLACE,Res,3 or less,7.0,
@@ -4925,7 +4927,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 127000,Te Atatu South-Central,COVIL AVENUE,Res,3 or less,5.0,
 127000,Te Atatu South-Central,FLANSHAW ROAD,Res,3 or less,3.8,
 127000,Te Atatu South-Central,HIGHLIGHT PARADE,Res,3 or less,6.8,
-127000,Te Atatu South-Central,JAEMONT AVENUE,Res,3 or less,5.7,
+127000,Te Atatu South-Central,JAEMONT AVENUE,Res,4,6.3,25.2
 127000,Te Atatu South-Central,MAREWA STREET,Res,3 or less,2.0,
 127000,Te Atatu South-Central,MARLENE AVENUE,Res,3 or less,10.0,
 127000,Te Atatu South-Central,MERCHANT AVENUE,Res,3 or less,3.8,
@@ -4966,6 +4968,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 127400,Birkenhead South,TIZARD ROAD,Res,3 or less,4.0,
 127500,Henderson Central,AMOKURA STREET,Res,3 or less,10.0,
 127600,Waiatarua,BENDALLS LANE,Res,3 or less,10.0,
+127600,Waiatarua,BRABANT ROAD,Res,3 or less,10.0,
 127600,Waiatarua,BUSH ROAD,Res,3 or less,8.0,
 127600,Waiatarua,CASCADE AVENUE,Res,3 or less,9.0,
 127600,Waiatarua,FOREST HILL ROAD,Res,14,6.3,88.2
@@ -5319,7 +5322,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 130300,Westmere South-Western Springs,RICHMOND ROAD,Res,3 or less,10.0,
 130300,Westmere South-Western Springs,WARNOCK STREET,Res,3 or less,3.0,
 130300,Westmere South-Western Springs,WARWICK AVENUE,Res,4,6.5,26.0
-130300,Westmere South-Western Springs,WEBBER STREET,Res,6,6.9,41.1
+130300,Westmere South-Western Springs,WEBBER STREET,Res,7,6.6,46.1
 130300,Westmere South-Western Springs,WELLPARK AVENUE,Res,4,7.4,29.5
 130400,Ponsonby West,ALBANY ROAD,Res,3 or less,10.0,
 130400,Ponsonby West,ARDMORE ROAD,Res,4,5.1,20.3
@@ -5555,7 +5558,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 132300,New Lynn North,CASPIAN CLOSE,Res,3 or less,3.0,
 132300,New Lynn North,COPLEY STREET,Res,3 or less,2.0,
 132300,New Lynn North,KELSTON STREET,Res,3 or less,5.7,
-132300,New Lynn North,KOROMIKO STREET,Res,3 or less,5.3,
+132300,New Lynn North,KOROMIKO STREET,Res,4,5.1,20.4
 132300,New Lynn North,KUAKA PLACE,Res,3 or less,3.8,
 132300,New Lynn North,LYNWOOD ROAD,Res,3 or less,4.3,
 132300,New Lynn North,MIRO STREET,Res,3 or less,4.6,
@@ -5739,7 +5742,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 134700,Kaurilands,NORMAN ROAD,Res,3 or less,4.9,
 134700,Kaurilands,SUNRAY AVENUE,Res,3 or less,4.6,
 134700,Kaurilands,TITIRANGI ROAD,Res,7,7.4,52.0
-134700,Kaurilands,WOODFERN CRESCENT,Res,5,4.9,24.6
+134700,Kaurilands,WOODFERN CRESCENT,Res,6,5.4,32.6
 134900,New Lynn Seabrook,GARDNER AVENUE,Res,3 or less,4.6,
 134900,New Lynn Seabrook,HUTCHINSON AVENUE,Res,5,4.4,22.2
 134900,New Lynn Seabrook,PARKER AVENUE,Res,3 or less,4.1,
@@ -5974,10 +5977,10 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 137500,Laingholm,TANE ROAD,Res,6,4.7,28.0
 137500,Laingholm,VICTORY ROAD,Res,9,6.5,58.5
 137500,Laingholm,WARNER PARK AVENUE,Res,3 or less,10.0,
-137500,Laingholm,WESTERN ROAD,Res,3 or less,3.7,
+137500,Laingholm,WESTERN ROAD,Res,4,4.1,16.2
 137600,Sandringham West,EDEN VIEW ROAD,Res,3 or less,6.0,
 137600,Sandringham West,EUSTON ROAD,Res,5,4.8,24.0
-137600,Sandringham West,FOWLDS AVENUE,Res,3 or less,7.0,
+137600,Sandringham West,FOWLDS AVENUE,Res,3 or less,8.0,
 137600,Sandringham West,HAVERSTOCK ROAD,Res,3 or less,4.2,
 137600,Sandringham West,HAZELMERE ROAD,Res,3 or less,5.5,
 137600,Sandringham West,MARNE ROAD,Res,3 or less,6.0,
@@ -6162,7 +6165,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 139500,Blockhouse Bay East,FRANCIS CURTIS AVENUE,Res,3 or less,6.7,
 139500,Blockhouse Bay East,LETTERKENNY PLACE,Res,3 or less,4.6,
 139500,Blockhouse Bay East,LEWIS STREET,Res,3 or less,8.2,
-139500,Blockhouse Bay East,LYNBROOKE AVENUE,Res,5,5.6,28.1
+139500,Blockhouse Bay East,LYNBROOKE AVENUE,Res,6,6.4,38.1
 139500,Blockhouse Bay East,MCFADZEAN DRIVE,Res,3 or less,2.4,
 139500,Blockhouse Bay East,SHIPTON PLACE,Res,3 or less,4.6,
 139500,Blockhouse Bay East,WHITNEY STREET,Res,3 or less,3.7,
@@ -9111,7 +9114,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 162900,Clevedon,MCNICOL ROAD,Res,6,6.0,36.0
 162900,Clevedon,MONUMENT ROAD,Res,8,6.7,53.5
 162900,Clevedon,MUNROS ROAD,Res,3 or less,10.0,
-162900,Clevedon,NAVIGATION DRIVE,Res,3 or less,2.2,
+162900,Clevedon,NAVIGATION DRIVE,Res,4,2.2,8.8
 162900,Clevedon,NORTH ROAD,Res,3 or less,5.0,
 162900,Clevedon,NUKUAO LANE,Res,3 or less,5.0,
 162900,Clevedon,OKAUANGA ROAD,Res,12,2.2,26.4
@@ -10280,6 +10283,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 169000,Hauraki Plains South,OHINEWAI ROAD,Res,3 or less,6.0,
 169000,Hauraki Plains South,OTANE ROAD,Res,3 or less,3.2,
 169000,Hauraki Plains South,RAKINO DRIVE,Res,3 or less,3.0,
+169000,Hauraki Plains South,RATA STREET,Res,3 or less,8.0,
 169000,Hauraki Plains South,RESERVOIR CANAL ROAD,Res,3 or less,4.6,
 169000,Hauraki Plains South,STATE HIGHWAY 2,Res,3 or less,6.5,
 169000,Hauraki Plains South,STATE HIGHWAY 27,Res,3 or less,6.7,
@@ -11595,7 +11599,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 174600,Waharoa-Peria,MILLS STREET,Res,3 or less,4.6,
 174600,Waharoa-Peria,MORGAN ROAD,Res,3 or less,19.5,
 174600,Waharoa-Peria,MOWBRAY ROAD,Res,3 or less,2.2,
-174600,Waharoa-Peria,PERIA ROAD,Res,3 or less,8.5,
+174600,Waharoa-Peria,PERIA ROAD,Res,3 or less,11.0,
 174600,Waharoa-Peria,PITT STREET,Res,3 or less,3.7,
 174600,Waharoa-Peria,STATE HIGHWAY 27,Res,3 or less,6.0,
 174600,Waharoa-Peria,STATION ROAD,Res,3 or less,6.0,
@@ -12527,7 +12531,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 179600,Peachgrove,TE AROHA STREET,Res,3 or less,9.0,
 179600,Peachgrove,YOUNG STREET,Res,3 or less,5.5,
 179700,Hamilton East Village,ALBERT STREET,Res,9,6.2,56.0
-179700,Hamilton East Village,BEALE STREET,Res,3 or less,4.0,
+179700,Hamilton East Village,BEALE STREET,Res,3 or less,11.0,
 179700,Hamilton East Village,CLYDE STREET,Res,3 or less,8.0,
 179700,Hamilton East Village,COOK STREET,Res,3 or less,5.0,
 179700,Hamilton East Village,DAWSON STREET,Res,3 or less,9.0,
@@ -12650,7 +12654,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 180800,Silverdale (Hamilton City),SILVERDALE ROAD,Res,4,4.3,17.0
 180800,Silverdale (Hamilton City),SOUTHSEA CRESCENT,Res,3 or less,4.7,
 180900,Glenview,BRUCE AVENUE,Res,3 or less,7.0,
-180900,Glenview,GRETA STREET,Res,4,4.3,17.0
+180900,Glenview,GRETA STREET,Res,3 or less,4.3,
 180900,Glenview,HOMESTEAD PLACE,Res,3 or less,10.0,
 180900,Glenview,KEITHA PLACE,Res,3 or less,5.0,
 180900,Glenview,LEWIS STREET,Res,3 or less,10.0,
@@ -12699,7 +12703,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 181200,Riverlea,BERKLEY AVENUE,Res,3 or less,10.5,
 181200,Riverlea,BEVERLEY CRESCENT,Res,3 or less,5.5,
 181200,Riverlea,CALLARD PLACE,Res,4,8.3,33.0
-181200,Riverlea,CHESTERMAN ROAD,Res,3 or less,6.0,
+181200,Riverlea,CHESTERMAN ROAD,Res,3 or less,7.3,
 181200,Riverlea,COBHAM DRIVE,Res,3 or less,5.0,
 181200,Riverlea,COTEBROOK LANE,Res,3 or less,3.0,
 181200,Riverlea,CRANWELL PLACE,Res,3 or less,5.0,
@@ -12908,6 +12912,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 182500,Karapiro,RIVERSIDE LANE,Res,3 or less,9.0,
 182500,Karapiro,SHW 1,Res,3 or less,15.0,
 182500,Karapiro,SMART ROAD,Res,3 or less,8.0,
+182500,Karapiro,TAOTAOROA ROAD,Res,3 or less,15.0,
 182500,Karapiro,TE MIRO ROAD,Res,12,9.5,114.2
 182500,Karapiro,THORNTON ROAD,Res,3 or less,6.0,
 182500,Karapiro,TIRAU ROAD,Res,3 or less,15.0,
@@ -12919,7 +12924,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 182600,Cambridge North,CARNATION COURT,Res,3 or less,9.0,
 182600,Cambridge North,CLEMENTS LANE,Res,3 or less,6.0,
 182600,Cambridge North,COOPER CRESCENT,Res,4,9.4,37.7
-182600,Cambridge North,COTTER PLACE,Res,3 or less,8.0,
+182600,Cambridge North,COTTER PLACE,Res,3 or less,9.0,
 182600,Cambridge North,HARRISON CLOSE,Res,3 or less,10.0,
 182600,Cambridge North,HOMESTEAD LANE,Res,3 or less,3.3,
 182600,Cambridge North,HONISS PLACE,Res,3 or less,8.3,
@@ -12969,7 +12974,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 182800,Cambridge East,BOWEN STREET,Res,3 or less,3.5,
 182800,Cambridge East,BUCKLAND PLACE,Res,3 or less,5.0,
 182800,Cambridge East,CORRIELEA CRESCENT,Res,3 or less,3.0,
-182800,Cambridge East,GROSVENOR STREET,Res,4,9.9,39.4
+182800,Cambridge East,GROSVENOR STREET,Res,5,10.3,51.4
 182800,Cambridge East,KING STREET,Res,5,7.4,36.9
 182800,Cambridge East,MACLEAN STREET,Res,3 or less,3.6,
 182800,Cambridge East,PRINCES STREET,Res,8,8.3,66.6
@@ -13913,7 +13918,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 189400,Wharewaka,MANGA STREET,Res,3 or less,5.6,
 189400,Wharewaka,MARU TERRACE,Res,3 or less,10.0,
 189400,Wharewaka,MAUNGANAMU DRIVE,Res,4,7.0,28.0
-189400,Wharewaka,NEINEI PLACE,Res,3 or less,10.0,
+189400,Wharewaka,NEINEI PLACE,Res,3 or less,12.5,
 189400,Wharewaka,NGARU CRESCENT,Res,4,6.6,26.3
 189400,Wharewaka,POKAKA CRESCENT,Res,3 or less,6.0,
 189400,Wharewaka,PUKA PLACE,Res,3 or less,5.0,
@@ -14036,7 +14041,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 190400,Athenree,ISLAND VISTA,Res,3 or less,3.7,
 190400,Athenree,KOUTUNUI ROAD,Res,7,5.4,37.6
 190400,Athenree,MARINA WAY,Res,3 or less,5.3,
-190400,Athenree,POHUTUKAWA DRIVE,Res,3 or less,8.0,
+190400,Athenree,POHUTUKAWA DRIVE,Res,3 or less,7.0,
 190400,Athenree,RORETANA DRIVE,Res,4,8.2,32.9
 190400,Athenree,SANDLEIGH DRIVE,Res,3 or less,6.0,
 190400,Athenree,SEA VISTA,Res,4,7.7,31.0
@@ -14046,7 +14051,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 190500,Aongatete,ARRAN DRIVE,Res,6,6.4,38.3
 190500,Aongatete,BALLANTYNE WAY,Res,11,5.7,62.9
 190500,Aongatete,BANKS DRIVE,Res,3 or less,8.0,
-190500,Aongatete,BUSBY ROAD,Res,7,5.5,38.7
+190500,Aongatete,BUSBY ROAD,Res,8,6.1,48.7
 190500,Aongatete,CARNOUSTIE PLACE,Res,3 or less,5.0,
 190500,Aongatete,CHARD ROAD,Res,3 or less,6.0,
 190500,Aongatete,ELMWOOD ROAD,Res,3 or less,5.6,
@@ -14200,7 +14205,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 191000,Omokoroa,JOSEPHINE PLACE,Res,3 or less,5.0,
 191000,Omokoroa,KAYELENE PLACE,Res,9,9.2,82.5
 191000,Omokoroa,LAKESIDE TERRACE,Res,8,6.1,48.4
-191000,Omokoroa,LINKS VIEW DRIVE,Res,3 or less,5.5,
+191000,Omokoroa,LINKS VIEW DRIVE,Res,3 or less,10.3,
 191000,Omokoroa,LYNLEY PARK DRIVE,Res,12,7.4,89.1
 191000,Omokoroa,MADELEINE PLACE,Res,3 or less,7.5,
 191000,Omokoroa,MARGARET DRIVE,Res,6,7.8,46.7
@@ -15167,7 +15172,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 195400,Pyes Pa North,TEAL PLACE,Res,3 or less,6.7,
 195400,Pyes Pa North,TUPARE HEIGHTS,Res,3 or less,4.6,
 195400,Pyes Pa North,WATERSIDE DRIVE,Res,15,5.3,78.9
-195500,Arataki South,CARYSFORT STREET,Res,3 or less,6.1,
+195500,Arataki South,CARYSFORT STREET,Res,4,5.8,23.3
 195500,Arataki South,CONCORD AVENUE,Res,5,5.8,29.0
 195500,Arataki South,CRANE STREET,Res,3 or less,5.3,
 195500,Arataki South,DOVER PLACE,Res,3 or less,5.0,
@@ -15601,7 +15606,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 197300,Doncaster,ALICE LANE,Res,3 or less,6.0,
 197300,Doncaster,BELRAY PLACE,Res,3 or less,5.0,
 197300,Doncaster,BLANCHE ROAD,Res,5,6.7,33.5
-197300,Doncaster,CARRINGTON DRIVE,Res,10,5.5,55.0
+197300,Doncaster,CARRINGTON DRIVE,Res,11,5.5,61.0
 197300,Doncaster,DONCASTER DRIVE,Res,7,5.7,40.0
 197300,Doncaster,DRABBLE CRESCENT,Res,6,7.6,45.5
 197300,Doncaster,EVELYN PLACE,Res,3 or less,6.0,
@@ -15625,7 +15630,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 197300,Doncaster,TREMOUGH BOULEVARD,Res,3 or less,7.0,
 197300,Doncaster,TWIN OAK AVENUE,Res,6,6.2,37.0
 197300,Doncaster,WHALEY AVENUE,Res,3 or less,1.8,
-197400,Papamoa Beach South,BLAKE BOULEVARD,Res,8,5.9,46.9
+197400,Papamoa Beach South,BLAKE BOULEVARD,Res,8,6.5,51.9
 197400,Papamoa Beach South,BUTTERWORTH CRESCENT,Res,4,5.7,22.9
 197400,Papamoa Beach South,COUTTS STREET,Res,3 or less,3.8,
 197400,Papamoa Beach South,DALTON DRIVE,Res,3 or less,5.0,
@@ -15715,6 +15720,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 197600,Wairakei,MARION CRESCENT,Res,3 or less,5.3,
 197600,Wairakei,MOLLISIA LANE,Res,3 or less,3.7,
 197600,Wairakei,MONARO PLACE,Res,3 or less,8.0,
+197600,Wairakei,MONILIA WAY,Res,3 or less,9.0,
 197600,Wairakei,MONTIA CLOSE,Res,3 or less,7.5,
 197600,Wairakei,MONTIICOLA DRIVE,Res,8,7.5,59.7
 197600,Wairakei,NGATAIERUA LANE,Res,8,3.0,24.0
@@ -16227,7 +16233,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 201700,Kaingaroa-Whakarewarewa,GAVIN ROAD,Res,3 or less,3.7,
 201700,Kaingaroa-Whakarewarewa,GROOME STREET,Res,3 or less,5.0,
 201700,Kaingaroa-Whakarewarewa,HIGHLANDS ROAD,Res,3 or less,12.0,
-201700,Kaingaroa-Whakarewarewa,MANAWA ROAD,Res,3 or less,6.0,
+201700,Kaingaroa-Whakarewarewa,MANAWA ROAD,Res,3 or less,13.0,
 201700,Kaingaroa-Whakarewarewa,MILLAR ROAD,Res,5,4.7,23.7
 201700,Kaingaroa-Whakarewarewa,OKAREKA LOOP ROAD,Res,3 or less,10.0,
 201700,Kaingaroa-Whakarewarewa,PETES WAY,Res,3 or less,9.6,
@@ -16255,7 +16261,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 201800,Golden Springs,VAILE ROAD,Res,3 or less,30.0,
 201800,Golden Springs,WAIKITE VALLEY ROAD,Res,3 or less,5.0,
 201900,Manawahe,AWANUIARANGI ROAD,Res,4,7.7,31.0
-201900,Manawahe,BRAEMAR ROAD,Res,6,6.4,38.7
+201900,Manawahe,BRAEMAR ROAD,Res,7,6.9,48.0
 201900,Manawahe,HEREPURU ROAD,Res,3 or less,9.6,
 201900,Manawahe,KOKAKO HEIGHTS,Res,3 or less,6.9,
 201900,Manawahe,MANAWAHE ROAD,Res,4,6.5,25.8
@@ -17252,7 +17258,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 209400,Frimley,LARDON PLACE,Res,3 or less,3.0,
 209400,Frimley,LOWRY PLACE,Res,3 or less,5.9,
 209400,Frimley,LYNDHURST ROAD,Res,4,10.0,40.0
-209400,Frimley,MATARIKI AVENUE,Res,19,3.9,74.9
+209400,Frimley,MATARIKI AVENUE,Res,20,4.0,79.1
 209400,Frimley,MCKAY CLOSE,Res,3 or less,4.7,
 209400,Frimley,MEECH WAY,Res,3 or less,6.0,
 209400,Frimley,NOTTINGLEY ROAD,Res,5,7.8,38.8
@@ -17280,7 +17286,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 209600,Clive,LAWN ROAD,Res,3 or less,10.0,
 209600,Clive,MAIN ROAD,Res,7,8.6,60.4
 209600,Clive,MILL ROAD,Res,5,5.0,25.0
-209600,Clive,OLD FERRY ROAD,Res,3 or less,5.0,
+209600,Clive,OLD FERRY ROAD,Res,3 or less,3.3,
 209600,Clive,PITT STREET,Res,3 or less,5.7,
 209600,Clive,PLUMTREE LANE,Res,3 or less,10.0,
 209600,Clive,READ CRESCENT,Res,3 or less,6.0,
@@ -17420,7 +17426,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 210400,Karamu,BOWDEN PLACE,Res,3 or less,5.0,
 210400,Karamu,BUCKINGHAM STREET,Res,5,5.1,25.3
 210400,Karamu,ESSEX CRESCENT,Res,4,4.3,17.0
-210400,Karamu,FARMLET ROAD,Res,5,7.4,37.0
+210400,Karamu,FARMLET ROAD,Res,5,9.0,45.0
 210400,Karamu,HOWARD STREET,Res,3 or less,10.0,
 210400,Karamu,MAIN ROAD,Res,3 or less,9.4,
 210400,Karamu,NGARURORO AVENUE,Res,3 or less,5.0,
@@ -17571,7 +17577,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 211300,Haumoana-Te Awanga,REDWOOD PLACE,Res,3 or less,7.0,
 211300,Haumoana-Te Awanga,ROCKWOOD PLACE,Res,3 or less,10.0,
 211300,Haumoana-Te Awanga,SHRIMPTON ROAD,Res,4,4.5,18.0
-211300,Haumoana-Te Awanga,TE AWANGA TERRACE,Res,3 or less,5.7,
+211300,Haumoana-Te Awanga,TE AWANGA TERRACE,Res,4,9.3,37.0
 211300,Haumoana-Te Awanga,TIRIMOANA PLACE,Res,3 or less,5.0,
 211300,Haumoana-Te Awanga,UNAHI LANE,Res,3 or less,6.5,
 211300,Haumoana-Te Awanga,WELLWOOD TERRACE,Res,3 or less,4.5,
@@ -17585,7 +17591,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 211400,Lucknow,UPHAM STREET,Res,3 or less,4.4,
 211500,Karanema-St Hill,BALE PLACE,Res,3 or less,5.0,
 211500,Karanema-St Hill,BROOKVALE ROAD,Res,4,4.7,18.6
-211500,Karanema-St Hill,EDEN LANE,Res,3 or less,8.0,
+211500,Karanema-St Hill,EDEN LANE,Res,3 or less,9.0,
 211500,Karanema-St Hill,GODDARD LANE,Res,3 or less,7.0,
 211500,Karanema-St Hill,GUTHRIE ROAD,Res,9,6.2,55.7
 211500,Karanema-St Hill,KARANEMA DRIVE,Res,3 or less,4.0,
@@ -17870,7 +17876,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 213000,Taradale West,NICHOLAS STREET,Res,3 or less,3.8,
 213000,Taradale West,OUTLOOK TERRACE,Res,3 or less,5.0,
 213000,Taradale West,PUKEKURA PLACE,Res,4,6.8,27.0
-213000,Taradale West,PUKETAPU ROAD,Res,3 or less,5.0,
+213000,Taradale West,PUKETAPU ROAD,Res,3 or less,6.7,
 213000,Taradale West,RHODES PLACE,Res,3 or less,8.3,
 213000,Taradale West,SURREY STREET,Res,5,5.5,27.3
 213000,Taradale West,TIRONUI DRIVE,Res,4,7.7,30.9
@@ -18068,7 +18074,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 214000,Greenmeadows Central,BOWLING ROAD,Res,3 or less,5.5,
 214000,Greenmeadows Central,GLOUCESTER STREET,Res,3 or less,6.2,
 214000,Greenmeadows Central,LAURENT PLACE,Res,4,4.6,18.3
-214000,Greenmeadows Central,OSIER ROAD,Res,3 or less,5.0,
+214000,Greenmeadows Central,OSIER ROAD,Res,3 or less,6.0,
 214000,Greenmeadows Central,PARK LANE,Res,3 or less,4.8,
 214000,Greenmeadows Central,PARK ROAD,Res,4,5.3,21.0
 214000,Greenmeadows Central,ROSS PLACE,Res,3 or less,3.5,
@@ -18168,6 +18174,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 214800,Onekawa East,SCULLY CRESCENT,Res,3 or less,4.6,
 214800,Onekawa East,WYATT AVENUE,Res,3 or less,1.5,
 214800,Onekawa East,WYCLIFFE STREET,Res,5,4.7,23.3
+214900,Tareha Reserve,ADDINGTON PLACE,Res,3 or less,6.0,
 214900,Tareha Reserve,AINTREE PLACE,Res,4,6.3,25.2
 214900,Tareha Reserve,ASCOT AVENUE,Res,5,5.3,26.7
 214900,Tareha Reserve,CAULFIELD PLACE,Res,4,3.8,15.0
@@ -18659,7 +18666,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 216900,Kawaroa,STANDISH STREET,Res,3 or less,10.0,
 216900,Kawaroa,STOKE STREET,Res,3 or less,1.0,
 216900,Kawaroa,VIVIAN STREET,Res,3 or less,5.8,
-216900,Kawaroa,WALLACE PLACE,Res,3 or less,3.0,
+216900,Kawaroa,WALLACE PLACE,Res,3 or less,5.5,
 216900,Kawaroa,YOUNG STREET,Res,3 or less,5.0,
 217000,New Plymouth Central,AUBREY STREET,Res,3 or less,5.9,
 217000,New Plymouth Central,COURTENAY STREET,Res,3 or less,11.0,
@@ -18816,7 +18823,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 217600,Bell Block East,JOSHUA PLACE,Res,3 or less,5.0,
 217600,Bell Block East,JULES CRESCENT,Res,10,6.5,64.7
 217600,Bell Block East,KEENE DRIVE,Res,5,6.2,31.1
-217600,Bell Block East,LONGSTAFF DRIVE,Res,3 or less,7.5,
+217600,Bell Block East,LONGSTAFF DRIVE,Res,3 or less,10.0,
 217600,Bell Block East,MANGATI ROAD,Res,4,5.2,20.6
 217600,Bell Block East,MARALYN PLACE,Res,3 or less,6.0,
 217600,Bell Block East,MEADE PLACE,Res,3 or less,6.0,
@@ -19078,7 +19085,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 218900,Waitara East,IHAIA STREET,Res,3 or less,3.7,
 218900,Waitara East,IWA ITI STREET,Res,3 or less,4.2,
 218900,Waitara East,IWANUI CLOSE,Res,3 or less,5.0,
-218900,Waitara East,KING STREET,Res,4,7.1,28.3
+218900,Waitara East,KING STREET,Res,5,6.6,32.8
 218900,Waitara East,LEON PLACE,Res,3 or less,3.0,
 218900,Waitara East,LESLIE STREET,Res,3 or less,10.0,
 218900,Waitara East,MACE STREET,Res,3 or less,4.8,
@@ -19377,6 +19384,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 220500,Cape Egmont,PUNGAREHU ROAD,Res,3 or less,4.3,
 220500,Cape Egmont,PUNIHO ROAD,Res,3 or less,9.0,
 220500,Cape Egmont,SOUTH ROAD,Res,10,7.1,70.9
+220500,Cape Egmont,STENT ROAD,Res,3 or less,10.0,
 220500,Cape Egmont,UPPER NEWALL ROAD,Res,3 or less,6.5,
 220500,Cape Egmont,UPPER PUNIHO ROAD,Res,3 or less,6.0,
 220500,Cape Egmont,WAREA ROAD,Res,3 or less,3.0,
@@ -19469,6 +19477,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 221200,Te Roti-Moeroa,TE ROTI ROAD,Res,3 or less,3.7,
 221200,Te Roti-Moeroa,TIROMOANA ROAD,Res,3 or less,9.9,
 221300,Egmont Showgrounds,COUNTY DRIVE,Res,5,6.2,31.0
+221300,Egmont Showgrounds,EDNA WILLS PLACE,Res,3 or less,6.0,
 221300,Egmont Showgrounds,FITZGERALD ROAD,Res,3 or less,5.0,
 221300,Egmont Showgrounds,GLOVER ROAD,Res,5,6.2,31.1
 221300,Egmont Showgrounds,GOODSON ROAD,Res,3 or less,5.0,
@@ -21103,7 +21112,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 232500,Pihauatua,SHERE LANE,Res,3 or less,4.9,
 232500,Pihauatua,TENNENT DRIVE,Res,3 or less,10.0,
 232500,Pihauatua,TURITEA ROAD,Res,3 or less,11.0,
-232500,Pihauatua,WHITMORE ROAD,Res,3 or less,4.8,
+232500,Pihauatua,WHITMORE ROAD,Res,3 or less,6.5,
 232600,Aokautere Rural,CASTLEBRIDGE LANE,Res,3 or less,9.9,
 232600,Aokautere Rural,CHATFIELD LANE,Res,3 or less,7.8,
 232600,Aokautere Rural,COUNTY HEIGHTS DRIVE,Res,3 or less,6.7,
@@ -21411,9 +21420,10 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 234400,Waitarere,TRUEBRIDGE DRIVE,Res,3 or less,6.9,
 234400,Waitarere,TWIN PEAKS GRVE,Res,3 or less,10.0,
 234400,Waitarere,WAITARERE BEACH ROAD,Res,7,5.1,36.0
-234400,Waitarere,WAITARERE RISE AVENUE,Res,3 or less,5.0,
+234400,Waitarere,WAITARERE RISE AVENUE,Res,3 or less,7.5,
 234400,Waitarere,WAKA TETE PLACE,Res,4,8.3,33.0
 234500,Waikawa (Horowhenua District),ARAWHATA ROAD,Res,3 or less,3.0,
+234500,Waikawa (Horowhenua District),DRAKE STREET,Res,3 or less,6.0,
 234500,Waikawa (Horowhenua District),EMMA DRIVE,Res,3 or less,4.0,
 234500,Waikawa (Horowhenua District),HOKIO SAND ROAD,Res,5,9.5,47.4
 234500,Waikawa (Horowhenua District),KRISTIN PLACE,Res,3 or less,5.0,
@@ -21691,7 +21701,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 236300,Otaki Beach,SEAGRASS PLACE,Res,5,5.6,28.0
 236300,Otaki Beach,TASMAN ROAD,Res,3 or less,4.2,
 236300,Otaki Beach,THE AVENUE,Res,3 or less,2.0,
-236300,Otaki Beach,TOI STREET,Res,3 or less,3.2,
+236300,Otaki Beach,TOI STREET,Res,4,4.4,17.7
 236400,Forest Lakes (Kapiti Coast District),FOREST LAKES ROAD,Res,3 or less,11.1,
 236400,Forest Lakes (Kapiti Coast District),GREENWOOD BOULEVARD,Res,3 or less,8.3,
 236400,Forest Lakes (Kapiti Coast District),OLD COACH RD NORTH,Res,3 or less,3.7,
@@ -22188,7 +22198,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 238100,Waikanae East,KAREAREA AVENUE,Res,3 or less,5.0,
 238100,Waikanae East,KEA STREET,Res,3 or less,8.8,
 238100,Waikanae East,KERERU STREET,Res,3 or less,3.7,
-238100,Waikanae East,KOTARE STREET,Res,13,5.0,64.7
+238100,Waikanae East,KOTARE STREET,Res,13,5.4,69.7
 238100,Waikanae East,MATATA PLACE,Res,3 or less,7.6,
 238100,Waikanae East,MATENGA STREET,Res,6,4.6,27.3
 238100,Waikanae East,MATUHI STREET,Res,4,5.3,21.0
@@ -22410,7 +22420,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 239600,Camborne,PENSILVA CLOSE,Res,3 or less,8.3,
 239600,Camborne,POPE STREET,Res,6,5.5,32.7
 239600,Camborne,ST AUSTELL CLOSE,Res,3 or less,5.9,
-239600,Camborne,ST IVES DRIVE,Res,3 or less,3.8,
+239600,Camborne,ST IVES DRIVE,Res,4,5.4,21.4
 239600,Camborne,SUNFLOWER CLOSE,Res,3 or less,2.2,
 239600,Camborne,TAUPO CRESCENT,Res,3 or less,8.0,
 239600,Camborne,TREGEAR PLACE,Res,3 or less,2.7,
@@ -22641,7 +22651,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 241000,Cannons Creek East,PEREMA LEASI LANE,Res,7,5.0,35.0
 241000,Cannons Creek East,WARSPITE AVENUE,Res,3 or less,4.8,
 241100,Cannons Creek South,NORTHUMBERLAND STREET,Res,3 or less,5.0,
-241100,Cannons Creek South,SIEVERS GROVE,Res,5,5.0,25.0
+241100,Cannons Creek South,SIEVERS GROVE,Res,4,5.0,20.0
 241100,Cannons Creek South,SWANSEA STREET,Res,3 or less,5.0,
 241200,Akatarawa,AKATARAWA ROAD,Res,3 or less,5.0,
 241200,Akatarawa,BULLS RUN ROAD,Res,3 or less,6.5,
@@ -23007,6 +23017,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 243500,Normandale,EASTVIEW GROVE,Res,3 or less,9.0,
 243500,Normandale,HARBOUR VIEW ROAD,Res,5,5.5,27.7
 243500,Normandale,NORMANDALE ROAD,Res,11,5.9,65.3
+243500,Normandale,PAE ARIKI PLACE,Res,3 or less,10.0,
 243500,Normandale,PANORAMA GROVE,Res,3 or less,6.8,
 243500,Normandale,PEKANGA ROAD,Res,3 or less,4.0,
 243500,Normandale,POKOHIWI ROAD,Res,3 or less,6.6,
@@ -23146,6 +23157,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 244700,Petone East,WILLIAM STREET,Res,3 or less,4.6,
 244800,Hutt Central South,CHILTON GROVE,Res,3 or less,7.7,
 244800,Hutt Central South,COLIN GROVE,Res,3 or less,8.2,
+244800,Hutt Central South,CORNWALL STREET,Res,3 or less,5.0,
 244800,Hutt Central South,EPUNI STREET,Res,3 or less,5.0,
 244800,Hutt Central South,HAUTANA SQUARE,Res,3 or less,10.0,
 244800,Hutt Central South,HAUTANA STREET,Res,3 or less,6.8,
@@ -23955,7 +23967,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 250300,Wadestown,WELD STREET,Res,3 or less,3.5,
 250400,Karori South,BAXTER WAY,Res,3 or less,3.7,
 250400,Karori South,BEATTY AVENUE,Res,3 or less,5.0,
-250400,Karori South,BEAUCHAMP STREET,Res,3 or less,7.0,
+250400,Karori South,BEAUCHAMP STREET,Res,4,7.3,29.0
 250400,Karori South,BECKER WAY,Res,3 or less,5.0,
 250400,Karori South,BURROWS AVENUE,Res,3 or less,3.8,
 250400,Karori South,CAMPBELL STREET,Res,3 or less,2.6,
@@ -24341,7 +24353,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 254100,Miramar North,DARLINGTON ROAD,Res,3 or less,6.3,
 254100,Miramar North,MIRAMAR NORTH ROAD,Res,3 or less,5.3,
 254100,Miramar North,REVANS STREET,Res,3 or less,9.5,
-254200,Kilbirnie East,COUTTS STREET,Res,3 or less,5.0,
+254200,Kilbirnie East,COUTTS STREET,Res,3 or less,5.5,
 254200,Kilbirnie East,KEMP STREET,Res,3 or less,6.0,
 254200,Kilbirnie East,LONSDALE CRESCENT,Res,3 or less,6.3,
 254200,Kilbirnie East,ROSS STREET,Res,3 or less,6.0,
@@ -24921,7 +24933,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 257500,Featherston,WAITE STREET,Res,3 or less,4.0,
 257500,Featherston,WAKEFIELD STREET,Res,4,8.1,32.4
 257500,Featherston,WALLACE STREET,Res,3 or less,6.0,
-257500,Featherston,WATT STREET,Res,8,5.7,45.5
+257500,Featherston,WATT STREET,Res,9,5.7,51.5
 257500,Featherston,WILLIAM BENTON STREET,Res,3 or less,4.0,
 257500,Featherston,WOODWARD STREET EAST,Res,3 or less,5.8,
 257700,Greytown,AWHINA DRIVE,Res,3 or less,4.6,
@@ -25041,7 +25053,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 258200,Oceanic Northland Region,ROCKINGHAM ROAD,Res,3 or less,5.5,
 300300,Golden Bay/Mohua,AORERE VALLEY ROAD,Res,3 or less,2.8,
 300300,Golden Bay/Mohua,BEACH ROAD,Res,3 or less,4.8,
-300300,Golden Bay/Mohua,BISHOP ROAD,Res,3 or less,6.4,
+300300,Golden Bay/Mohua,BISHOP ROAD,Res,3 or less,7.6,
 300300,Golden Bay/Mohua,COLLINGWOOD-BAINHAM MAIN ROAD,Res,5,5.5,27.3
 300300,Golden Bay/Mohua,COLLINGWOOD-PUPONGA MAIN ROAD,Res,4,9.2,36.9
 300300,Golden Bay/Mohua,COLLINSON STREET,Res,3 or less,10.0,
@@ -25055,7 +25067,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 300300,Golden Bay/Mohua,HARWOOD PLACE,Res,3 or less,10.0,
 300300,Golden Bay/Mohua,KAIHOKA LAKES ROAD,Res,3 or less,5.0,
 300300,Golden Bay/Mohua,LONG PLAIN ROAD,Res,3 or less,7.4,
-300300,Golden Bay/Mohua,LOOKOUT ROAD,Res,3 or less,5.0,
+300300,Golden Bay/Mohua,LOOKOUT ROAD,Res,3 or less,7.5,
 300300,Golden Bay/Mohua,MAORI ROAD,Res,3 or less,5.0,
 300300,Golden Bay/Mohua,MCCULLUM ROAD,Res,3 or less,5.0,
 300300,Golden Bay/Mohua,MCDONALD PLACE,Res,3 or less,5.3,
@@ -25211,7 +25223,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 300900,Upper Moutere,SUPPLEJACK VALLEY ROAD,Res,3 or less,5.0,
 300900,Upper Moutere,THORN ROAD,Res,3 or less,5.0,
 300900,Upper Moutere,THORPE-ORINOCO ROAD,Res,3 or less,8.0,
-300900,Upper Moutere,WAIWHERO ROAD,Res,10,6.6,66.0
+300900,Upper Moutere,WAIWHERO ROAD,Res,11,6.4,70.5
 300900,Upper Moutere,WILLS ROAD,Res,5,10.4,52.0
 300900,Upper Moutere,WIN VALLEY ROAD,Res,3 or less,3.0,
 301000,Lower Moutere,BATCHELOR FORD ROAD,Res,3 or less,10.0,
@@ -25533,7 +25545,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 302400,Richmond West (Tasman District),AYRSHIRE STREET,Res,3 or less,4.6,
 302400,Richmond West (Tasman District),BEDFONT STREET,Res,3 or less,5.0,
 302400,Richmond West (Tasman District),BERRYFIELD DRIVE,Res,7,6.1,42.6
-302400,Richmond West (Tasman District),BORCK AVENUE,Res,3 or less,6.7,
+302400,Richmond West (Tasman District),BORCK AVENUE,Res,4,7.0,28.0
 302400,Richmond West (Tasman District),CAMBERLEY ROAD,Res,3 or less,4.8,
 302400,Richmond West (Tasman District),CARMINE CRESCENT,Res,3 or less,4.9,
 302400,Richmond West (Tasman District),CENTRAL PARK LANE,Res,3 or less,10.0,
@@ -25577,7 +25589,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 302500,Wakefield Rural,HOULT VALLEY ROAD WEST,Res,3 or less,14.0,
 302500,Wakefield Rural,IRVINE ROAD,Res,3 or less,6.8,
 302500,Wakefield Rural,LEE VALLEY ROAD,Res,3 or less,5.0,
-302500,Wakefield Rural,LORD RUTHERFORD ROAD SOUTH,Res,3 or less,5.6,
+302500,Wakefield Rural,LORD RUTHERFORD ROAD SOUTH,Res,3 or less,9.5,
 302500,Wakefield Rural,MAIN ROAD SPRING GROVE,Res,4,10.5,42.0
 302500,Wakefield Rural,MOORE ROAD,Res,3 or less,29.6,
 302500,Wakefield Rural,MOUNT HESLINGTON ROAD,Res,10,10.1,101.1
@@ -25587,6 +25599,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 302500,Wakefield Rural,TRASS VALLEY ROAD,Res,3 or less,10.0,
 302500,Wakefield Rural,WAIROA GORGE ROAD,Res,5,11.0,55.0
 302500,Wakefield Rural,WAKEFIELD-KOHATU HIGHWAY,Res,4,10.8,43.3
+302500,Wakefield Rural,WATKINS LANE,Res,3 or less,6.0,
 302600,Brightwater,ARA O WAONUI,Res,3 or less,8.0,
 302600,Brightwater,BEN NEVIS CRESCENT,Res,3 or less,4.6,
 302600,Brightwater,BRYANT ROAD,Res,3 or less,2.2,
@@ -25758,7 +25771,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 303300,Easby Park,WARREN KELLY STREET,Res,3 or less,4.1,
 303300,Easby Park,WARWICK STREET,Res,3 or less,6.0,
 303300,Easby Park,WILKES STREET,Res,3 or less,3.7,
-303300,Easby Park,WILLIAM STREET,Res,5,7.0,35.1
+303300,Easby Park,WILLIAM STREET,Res,6,7.2,43.1
 303400,Fairose,BRAMLEY STREET,Res,3 or less,6.0,
 303400,Fairose,BRENDA LAWSON WAY,Res,3 or less,3.8,
 303400,Fairose,BROADVIEW WAY,Res,3 or less,5.0,
@@ -25912,7 +25925,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 304300,Atawhai,STRATHAVEN PLACE,Res,3 or less,11.3,
 304300,Atawhai,SUNSET PLACE,Res,3 or less,7.7,
 304300,Atawhai,TUI GLEN ROAD,Res,5,6.1,30.5
-304300,Atawhai,WERNETH RIDGE,Res,6,7.1,42.3
+304300,Atawhai,WERNETH RIDGE,Res,7,7.5,52.3
 304300,Atawhai,WERNETH STREET,Res,3 or less,3.8,
 304300,Atawhai,WHITEHEAD PLACE,Res,3 or less,8.0,
 304300,Atawhai,YOUNG WAY,Res,3 or less,8.3,
@@ -25961,7 +25974,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 304600,Tahuna Hills,BELLEVUE HEIGHTS,Res,3 or less,6.0,
 304600,Tahuna Hills,BISLEY AVENUE,Res,4,8.1,32.5
 304600,Tahuna Hills,BUCKINGHAM COURT,Res,3 or less,5.6,
-304600,Tahuna Hills,CHAMBERLAIN STREET,Res,14,5.8,80.8
+304600,Tahuna Hills,CHAMBERLAIN STREET,Res,15,6.2,92.8
 304600,Tahuna Hills,CHAMPION TERRACE,Res,3 or less,11.0,
 304600,Tahuna Hills,CLARENCE DRIVE,Res,3 or less,10.0,
 304600,Tahuna Hills,COMMODORE PLACE,Res,8,4.4,35.6
@@ -26568,7 +26581,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 307200,Lower Wairau,STEAM WHARF ROAD,Res,3 or less,5.0,
 307200,Lower Wairau,WAIRAU BAR ROAD,Res,3 or less,8.5,
 307200,Lower Wairau,WRATTS ROAD,Res,3 or less,18.7,
-307300,Woodbourne,AERODROME ROAD,Res,3 or less,7.5,
+307300,Woodbourne,AERODROME ROAD,Res,3 or less,7.7,
 307300,Woodbourne,ALBERT GROVE,Res,3 or less,4.2,
 307300,Woodbourne,ARLINGTON CLOSE,Res,3 or less,6.0,
 307300,Woodbourne,AVIGNON PLACE,Res,3 or less,5.0,
@@ -26870,7 +26883,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 308600,Witherlea East,ALANA PLACE,Res,3 or less,5.0,
 308600,Witherlea East,CARLYLE CRESCENT,Res,3 or less,4.8,
 308600,Witherlea East,ELISHA DRIVE,Res,5,6.2,30.9
-308600,Witherlea East,FYFFE STREET,Res,5,4.7,23.7
+308600,Witherlea East,FYFFE STREET,Res,5,6.3,31.7
 308600,Witherlea East,GLENDALE PLACE,Res,3 or less,3.7,
 308600,Witherlea East,GLENHILL DRIVE,Res,3 or less,3.3,
 308600,Witherlea East,GRANT PLACE,Res,3 or less,7.5,
@@ -27078,7 +27091,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 310800,Greymouth Rural,HAYDENS ROAD,Res,3 or less,10.0,
 310800,Greymouth Rural,MAORI CREEK ROAD,Res,3 or less,10.0,
 310800,Greymouth Rural,MARSDEN ROAD,Res,3 or less,8.0,
-310800,Greymouth Rural,RUTHERGLEN ROAD,Res,5,9.0,45.0
+310800,Greymouth Rural,RUTHERGLEN ROAD,Res,6,8.5,51.0
 310800,Greymouth Rural,STATE HIGHWAY 7,Res,3 or less,7.5,
 310800,Greymouth Rural,SUTTON ROAD,Res,3 or less,4.0,
 310800,Greymouth Rural,WELSHMANS ROAD,Res,3 or less,6.7,
@@ -27163,6 +27176,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 311700,Hokitika Rural,RUATAPU-ROSS ROAD,Res,3 or less,10.0,
 311700,Hokitika Rural,RUSSELL ROAD,Res,3 or less,2.5,
 311700,Hokitika Rural,SOUTHERNWOOD ROAD,Res,3 or less,10.0,
+311700,Hokitika Rural,TAKUTAI TERRACE,Res,3 or less,10.0,
 311700,Hokitika Rural,WOODSTOCK-RIMU ROAD,Res,3 or less,8.0,
 311800,Waitaha,GAY STREET,Res,3 or less,5.0,
 311800,Waitaha,MOORHOUSE STREET,Res,3 or less,7.0,
@@ -27237,7 +27251,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 312400,Upper Hurunui,MEDBURY ROAD,Res,3 or less,4.1,
 312400,Upper Hurunui,MOORE STREET,Res,3 or less,5.0,
 312400,Upper Hurunui,O'CARROLLS ROAD,Res,3 or less,4.0,
-312400,Upper Hurunui,OXFORD STREET,Res,3 or less,5.5,
+312400,Upper Hurunui,OXFORD STREET,Res,3 or less,5.6,
 312400,Upper Hurunui,POWERS ROAD,Res,3 or less,1.5,
 312400,Upper Hurunui,PRINCES STREET,Res,4,4.8,19.0
 312400,Upper Hurunui,SEYMOUR STREET,Res,3 or less,6.0,
@@ -27462,7 +27476,6 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 313200,Oxford,WEKA STREET,Res,5,6.7,33.3
 313200,Oxford,WELD STREET,Res,3 or less,5.8,
 313200,Oxford,WOODSIDE ROAD,Res,5,4.9,24.6
-313300,Starvation Hill-Cust,ASHLEY GORGE ROAD,Res,3 or less,5.0,
 313300,Starvation Hill-Cust,ASHLEY ROAD,Res,3 or less,5.0,
 313300,Starvation Hill-Cust,AVIATION AVENUE,Res,3 or less,14.0,
 313300,Starvation Hill-Cust,BAYLEY ROAD,Res,3 or less,7.0,
@@ -27516,7 +27529,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 313400,Loburn,FLETCHERS ROAD,Res,3 or less,5.0,
 313400,Loburn,FORESTRY ROAD,Res,3 or less,6.5,
 313400,Loburn,GLENBRAE PLACE,Res,3 or less,5.8,
-313400,Loburn,HENRYS FORD ROAD,Res,3 or less,7.5,
+313400,Loburn,HENRYS FORD ROAD,Res,3 or less,10.0,
 313400,Loburn,HODGSONS ROAD,Res,3 or less,8.0,
 313400,Loburn,LEITH DRIVE,Res,3 or less,5.7,
 313400,Loburn,LOBURN KOWAI ROAD,Res,12,5.2,62.8
@@ -27875,7 +27888,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 314800,Mandeville-Ohoka,MANDEVILLE ROAD,Res,5,8.4,42.1
 314800,Mandeville-Ohoka,MCHUGHS ROAD,Res,4,7.2,28.8
 314800,Mandeville-Ohoka,MCROBERTS ROAD,Res,3 or less,9.3,
-314800,Mandeville-Ohoka,MILL ROAD,Res,12,9.2,110.0
+314800,Mandeville-Ohoka,MILL ROAD,Res,13,10.0,130.0
 314800,Mandeville-Ohoka,MILLL ROAD,Res,3 or less,12.0,
 314800,Mandeville-Ohoka,MODENA PLACE,Res,3 or less,4.6,
 314800,Mandeville-Ohoka,NO 10 ROAD,Res,5,11.0,55.0
@@ -28114,7 +28127,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 315600,Pegasus Bay,EVERGREEN DRIVE,Res,4,10.0,40.0
 315600,Pegasus Bay,FEATHERSTONE AVENUE,Res,3 or less,5.0,
 315600,Pegasus Bay,FERRY ROAD,Res,3 or less,6.0,
-315600,Pegasus Bay,FULLERS ROAD,Res,3 or less,7.5,
+315600,Pegasus Bay,FULLERS ROAD,Res,3 or less,9.0,
 315600,Pegasus Bay,GLADSTONE ROAD,Res,3 or less,6.1,
 315600,Pegasus Bay,KAIN STREET,Res,3 or less,7.5,
 315600,Pegasus Bay,LINTOTT STREET,Res,3 or less,5.0,
@@ -28416,7 +28429,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 317400,Northwood,HENLEY GREEN,Res,3 or less,8.0,
 317400,Northwood,HUSSEY ROAD,Res,3 or less,10.0,
 317400,Northwood,JANAL PLACE,Res,3 or less,5.0,
-317400,Northwood,JASPER PLACE,Res,3 or less,3.0,
+317400,Northwood,JASPER PLACE,Res,3 or less,5.5,
 317400,Northwood,MAHLET STREET,Res,3 or less,4.0,
 317400,Northwood,MARBLE COURT,Res,3 or less,6.4,
 317400,Northwood,MILLSTREAM DRIVE,Res,3 or less,6.0,
@@ -28783,7 +28796,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 319500,Avonhead East,OAKDALE STREET,Res,3 or less,5.0,
 319500,Avonhead East,RAVENNA STREET,Res,3 or less,5.0,
 319500,Avonhead East,SHAFTESBURY STREET,Res,3 or less,7.0,
-319500,Avonhead East,STAVELEY STREET,Res,4,5.3,21.0
+319500,Avonhead East,STAVELEY STREET,Res,5,5.4,27.0
 319500,Avonhead East,TINTERN AVENUE,Res,3 or less,5.0,
 319600,Redwood East,CHERRYWOOD PLACE,Res,3 or less,6.5,
 319600,Redwood East,CHIPPING LANE,Res,3 or less,5.0,
@@ -28816,7 +28829,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 319700,Avonhead South,TOORAK AVENUE,Res,3 or less,5.0,
 319700,Avonhead South,WITHELLS ROAD,Res,3 or less,5.0,
 319700,Avonhead South,WOODBURY STREET,Res,3 or less,5.0,
-319700,Avonhead South,YARDLEY STREET,Res,3 or less,4.3,
+319700,Avonhead South,YARDLEY STREET,Res,3 or less,4.7,
 319800,Riccarton Racecourse,BUCHANANS ROAD,Res,3 or less,5.0,
 319800,Riccarton Racecourse,CICADA PLACE,Res,3 or less,4.0,
 319800,Riccarton Racecourse,FIONA PLACE,Res,3 or less,2.0,
@@ -29042,7 +29055,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 321300,Prestons,HENRIETTA STREET,Res,3 or less,7.5,
 321300,Prestons,HINEAARI STREET,Res,3 or less,6.0,
 321300,Prestons,KARERE AVENUE,Res,6,6.0,36.1
-321300,Prestons,KATRINE DRIVE,Res,3 or less,6.0,
+321300,Prestons,KATRINE DRIVE,Res,3 or less,7.0,
 321300,Prestons,KAWHARU STREET,Res,3 or less,4.5,
 321300,Prestons,KOHUNGA CRESCENT,Res,4,5.5,22.0
 321300,Prestons,KOROWAI STREET,Res,3 or less,6.0,
@@ -29171,7 +29184,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 321800,Bush Inn,HANRAHAN STREET,Res,3 or less,4.0,
 321800,Bush Inn,ILAM ROAD,Res,3 or less,10.0,
 321800,Bush Inn,NEWNHAM TERRACE,Res,3 or less,5.0,
-321800,Bush Inn,WAIMAIRI ROAD,Res,5,5.9,29.7
+321800,Bush Inn,WAIMAIRI ROAD,Res,6,6.3,37.7
 321900,Awatea North,AWATEA GARDENS,Res,4,5.7,22.7
 321900,Awatea North,AWATEA ROAD,Res,3 or less,4.3,
 321900,Awatea North,CAUDRON ROAD,Res,3 or less,5.0,
@@ -29960,7 +29973,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 327300,Halswell North,EL PATRON LANE,Res,3 or less,5.0,
 327300,Halswell North,ELMSLIE GROVE,Res,3 or less,10.0,
 327300,Halswell North,ENFORCE LANE,Res,3 or less,6.1,
-327300,Halswell North,ERNEST GRAY PLACE,Res,3 or less,5.3,
+327300,Halswell North,ERNEST GRAY PLACE,Res,4,6.5,26.0
 327300,Halswell North,FRANCO ROAD,Res,3 or less,5.0,
 327300,Halswell North,GARFORTH GREEN,Res,3 or less,4.5,
 327300,Halswell North,GISELE CRESCENT,Res,4,7.9,31.5
@@ -30262,7 +30275,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 329000,Kennedys Bush,THE RIDGE,Res,3 or less,10.0,
 329000,Kennedys Bush,THE ROCKS,Res,3 or less,10.0,
 329000,Kennedys Bush,THOMAS RICKERBY ROAD,Res,3 or less,5.0,
-329000,Kennedys Bush,WATERFORD FARM ROAD,Res,3 or less,7.0,
+329000,Kennedys Bush,WATERFORD FARM ROAD,Res,3 or less,9.3,
 329000,Kennedys Bush,WATLINGS PLACE,Res,4,6.0,24.0
 329000,Kennedys Bush,WELSH ROAD,Res,3 or less,4.0,
 329000,Kennedys Bush,WHITES TRAMWAY ROAD,Res,3 or less,5.0,
@@ -30535,7 +30548,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 330500,Ensors,MACKENZIE AVENUE,Res,8,4.7,37.7
 330500,Ensors,RICHARDSON TERRACE,Res,3 or less,3.0,
 330500,Ensors,SEAFORTH PLACE,Res,3 or less,6.0,
-330500,Ensors,SILVESTER STREET,Res,3 or less,5.0,
+330500,Ensors,SILVESTER STREET,Res,3 or less,5.5,
 330500,Ensors,SULLIVAN AVENUE,Res,4,5.0,20.0
 330500,Ensors,TABART STREET,Res,3 or less,3.0,
 330500,Ensors,VINTNERS LANE,Res,3 or less,5.0,
@@ -30745,6 +30758,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 331700,South New Brighton,ROCKING HORSE ROAD,Res,19,5.9,112.6
 331700,South New Brighton,SANDRA STREET,Res,3 or less,2.6,
 331700,South New Brighton,SEAFIELD PLACE,Res,3 or less,5.0,
+331700,South New Brighton,TERN STREET,Res,3 or less,8.0,
 331800,Brookhaven-Ferrymead,CHARLESWORTH STREET,Res,3 or less,4.9,
 331800,Brookhaven-Ferrymead,DELTA WAY,Res,3 or less,5.3,
 331800,Brookhaven-Ferrymead,FERRY ROAD,Res,3 or less,2.0,
@@ -30758,7 +30772,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 331900,Heathcote Valley,ARDTREA LANE,Res,3 or less,8.4,
 331900,Heathcote Valley,AVOCA VALLEY ROAD,Res,3 or less,8.0,
 331900,Heathcote Valley,BRIDLE PATH,Res,3 or less,5.5,
-331900,Heathcote Valley,BRIDLE PATH ROAD,Res,4,4.0,15.9
+331900,Heathcote Valley,BRIDLE PATH ROAD,Res,5,6.2,30.9
 331900,Heathcote Valley,CARINYA LANE,Res,3 or less,8.9,
 331900,Heathcote Valley,CASTLEVIEW LANE,Res,3 or less,3.5,
 331900,Heathcote Valley,COOKS LANE,Res,3 or less,10.0,
@@ -30795,7 +30809,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 332000,Mount Pleasant,CHALLIS PLACE,Res,3 or less,5.0,
 332000,Mount Pleasant,CRAIGIEBURN LANE,Res,3 or less,5.0,
 332000,Mount Pleasant,DRAYTON DRIVE,Res,3 or less,4.8,
-332000,Mount Pleasant,HATHERLY LANE,Res,3 or less,4.5,
+332000,Mount Pleasant,HATHERLY LANE,Res,3 or less,4.7,
 332000,Mount Pleasant,HILLTOP LANE,Res,4,6.5,26.0
 332000,Mount Pleasant,JANICE PLACE,Res,3 or less,9.0,
 332000,Mount Pleasant,LA COSTA LANE,Res,3 or less,8.3,
@@ -31903,7 +31917,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 336100,Lincoln East,ELLERSLIE LANE,Res,3 or less,5.0,
 336100,Lincoln East,FARMVIEW LANE,Res,3 or less,5.0,
 336100,Lincoln East,FAULKS DRIVE,Res,7,7.1,49.6
-336100,Lincoln East,FIFE TUSCAN WAY,Res,3 or less,7.9,
+336100,Lincoln East,FIFE TUSCAN WAY,Res,3 or less,8.3,
 336100,Lincoln East,FLORENCE DRIVE,Res,6,6.6,39.8
 336100,Lincoln East,FOXBRIDGE LANE,Res,3 or less,5.0,
 336100,Lincoln East,FRANK CHITTOCK STREET,Res,3 or less,7.5,
@@ -32110,6 +32124,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 337200,Chertsey,CHERTSEY LINE ROAD,Res,3 or less,3.5,
 337200,Chertsey,CHERTSEY ROAD,Res,3 or less,5.0,
 337200,Chertsey,DOBSONS FERRY ROAD,Res,3 or less,8.2,
+337200,Chertsey,DROMORE METHVEN ROAD,Res,3 or less,8.0,
 337200,Chertsey,KYLE ROAD,Res,3 or less,50.0,
 337200,Chertsey,LONGS ROAD,Res,3 or less,10.0,
 337200,Chertsey,MALDON STREET,Res,3 or less,4.6,
@@ -32137,7 +32152,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 337400,Allenton North,ARGYLE PLACE,Res,3 or less,4.1,
 337400,Allenton North,BALMORAL PLACE,Res,3 or less,2.0,
 337400,Allenton North,BATHURST STREET,Res,3 or less,3.0,
-337400,Allenton North,BEAUVAIS PLACE,Res,3 or less,7.7,
+337400,Allenton North,BEAUVAIS PLACE,Res,4,10.8,43.0
 337400,Allenton North,BELT ROAD,Res,3 or less,3.0,
 337400,Allenton North,BENNETT PLACE,Res,3 or less,6.3,
 337400,Allenton North,CARTERS ROAD,Res,3 or less,13.0,
@@ -32257,7 +32272,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 338100,Ashburton West,WILLS STREET,Res,5,6.1,30.4
 338100,Ashburton West,WINTER STREET,Res,3 or less,2.6,
 338200,Tinwald South,AGNES STREET,Res,3 or less,6.5,
-338200,Tinwald South,ASHBURY DRIVE,Res,3 or less,6.7,
+338200,Tinwald South,ASHBURY DRIVE,Res,5,8.2,41.0
 338200,Tinwald South,CARTERS TERRACE,Res,5,6.8,33.9
 338200,Tinwald South,CATHERINE STREET,Res,4,7.0,28.0
 338200,Tinwald South,ELMWOOD GROVE,Res,3 or less,5.0,
@@ -32476,6 +32491,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 339300,Temuka West,ST LEONARDS ROAD,Res,3 or less,5.0,
 339300,Temuka West,STUDHOLME STREET,Res,3 or less,5.9,
 339300,Temuka West,WALLINGFORD ROAD,Res,3 or less,7.2,
+339300,Temuka West,WILKIN STREET,Res,3 or less,8.0,
 339300,Temuka West,WOOD STREET,Res,3 or less,5.0,
 339400,Hadlow,BARTON ROAD,Res,3 or less,10.0,
 339400,Hadlow,BASSETT ROAD,Res,3 or less,10.0,
@@ -33041,7 +33057,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 343500,Lower Waitaki,MACS RIDGE ROAD,Res,3 or less,5.0,
 343500,Lower Waitaki,OLD MILL ROAD,Res,3 or less,10.0,
 343500,Lower Waitaki,ORBELL ROAD,Res,3 or less,5.0,
-343500,Lower Waitaki,PARSONS ROAD,Res,3 or less,7.0,
+343500,Lower Waitaki,PARSONS ROAD,Res,4,7.8,31.0
 343500,Lower Waitaki,REDCASTLE ROAD,Res,3 or less,5.0,
 343500,Lower Waitaki,SIMPSON ROAD,Res,3 or less,3.1,
 343600,Waihemo, HERBERT-HAMPDEN ROAD,Res,3 or less,6.2,
@@ -33743,7 +33759,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 346400,Cardrona,ATKINS ROAD,Res,3 or less,8.8,
 346400,Cardrona,BALLANTYNE ROAD,Res,10,6.9,69.2
 346400,Cardrona,BLACK PEAK ROAD,Res,3 or less,4.0,
-346400,Cardrona,BUCHANAN RISE,Res,3 or less,5.0,
+346400,Cardrona,BUCHANAN RISE,Res,3 or less,7.5,
 346400,Cardrona,CARDRONA VALLEY ROAD,Res,5,6.2,31.1
 346400,Cardrona,FAULKS ROAD,Res,5,5.2,26.0
 346400,Cardrona,GOLDEN RIVER LANE,Res,3 or less,5.0,
@@ -35887,7 +35903,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 360700,Donovan Park,VOGEL PLACE,Res,3 or less,3.3,
 360800,Myross Bush,AERODROME ROAD,Res,3 or less,10.0,
 360800,Myross Bush,BAINFIELD ROAD,Res,6,7.3,44.0
-360800,Myross Bush,DRYSDALE ROAD,Res,3 or less,5.3,
+360800,Myross Bush,DRYSDALE ROAD,Res,4,6.5,26.0
 360800,Myross Bush,FAIRWEATHER ROAD,Res,3 or less,7.5,
 360800,Myross Bush,FOX ROAD,Res,3 or less,2.0,
 360800,Myross Bush,HIGHLAND RISE,Res,3 or less,7.5,
@@ -36047,7 +36063,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 362400,Newfield,CENTRE STREET,Res,3 or less,4.6,
 362400,Newfield,DOME STREET,Res,4,4.7,18.8
 362400,Newfield,FORFAR CRESCENT,Res,3 or less,9.5,
-362400,Newfield,JACK STREET,Res,3 or less,7.5,
+362400,Newfield,JACK STREET,Res,3 or less,5.0,
 362400,Newfield,KINMONT CRESCENT,Res,3 or less,6.0,
 362400,Newfield,LIME STREET,Res,3 or less,5.6,
 362400,Newfield,NORWOOD STREET,Res,3 or less,3.2,
@@ -36594,6 +36610,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 109300,Dargaville,VICTORIA STREET,Bus,5,14.4,71.9
 109400,Ruawai-Matakohe,ARARUA ROAD,Bus,3 or less,29.9,
 109400,Ruawai-Matakohe,CHURCH ROAD,Bus,3 or less,10.0,
+109400,Ruawai-Matakohe,DUNN ROAD,Bus,3 or less,10.0,
 109400,Ruawai-Matakohe,GREENHILL ROAD,Bus,3 or less,10.0,
 109400,Ruawai-Matakohe,NEEMS ROAD,Bus,3 or less,10.0,
 109400,Ruawai-Matakohe,PORTER ROAD,Bus,3 or less,26.6,
@@ -37814,7 +37831,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 162900,Clevedon,KUMEKUME WAY,Bus,7,2.2,15.4
 162900,Clevedon,MCNICOL ROAD,Bus,3 or less,29.9,
 162900,Clevedon,MONUMENT ROAD,Bus,3 or less,3.8,
-162900,Clevedon,NAVIGATION DRIVE,Bus,14,2.2,30.8
+162900,Clevedon,NAVIGATION DRIVE,Bus,13,2.2,28.6
 162900,Clevedon,OKAUANGA ROAD,Bus,16,2.2,35.2
 162900,Clevedon,PUREIREI DRIVE,Bus,3 or less,9.0,
 162900,Clevedon,STEAMSHIP HIRERE LANE,Bus,3 or less,2.2,
@@ -38161,6 +38178,8 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 171900,Taupiri-Lake Kainui,LAKE ROAD,Bus,3 or less,15.0,
 171900,Taupiri-Lake Kainui,MURPHY LANE,Bus,3 or less,5.0,
 171900,Taupiri-Lake Kainui,TARAHEKE DRIVE,Bus,3 or less,5.0,
+171900,Taupiri-Lake Kainui,TE ARA MARIE,Bus,10,3.0,30.0
+171900,Taupiri-Lake Kainui,TE ARA TUPU,Bus,20,3.0,60.0
 172000,Ngaruawahia North,RIVER ROAD,Bus,3 or less,20.0,
 172100,Ngaruawahia Central,GALILEO STREET,Bus,3 or less,20.0,
 172100,Ngaruawahia Central,GREAT SOUTH ROAD,Bus,3 or less,17.5,
@@ -40033,7 +40052,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 221600,Turuturu,FANTHAM STREET,Bus,3 or less,5.8,
 221600,Turuturu,MATARIKI STREET,Bus,3 or less,10.0,
 221600,Turuturu,TAWA STREET,Bus,3 or less,5.0,
-221600,Turuturu,TURUTURU ROAD,Bus,3 or less,7.3,
+221600,Turuturu,TURUTURU ROAD,Bus,3 or less,9.7,
 221700,King Edward Park,CAMBERWELL ROAD,Bus,3 or less,55.0,
 221700,King Edward Park,EGMONT STREET,Bus,3 or less,6.0,
 221700,King Edward Park,GLOVER ROAD,Bus,3 or less,16.7,
@@ -41252,7 +41271,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 313100,Ashley Gorge,WATSONS RESERVE ROAD,Bus,3 or less,85.0,
 313200,Oxford,HAREWOOD ROAD,Bus,3 or less,20.0,
 313200,Oxford,MAIN STREET,Bus,3 or less,4.1,
-313300,Starvation Hill-Cust,ASHLEY GORGE ROAD,Bus,3 or less,10.0,
+313300,Starvation Hill-Cust,ASHLEY GORGE ROAD,Bus,3 or less,7.5,
 313300,Starvation Hill-Cust,ASHLEY ROAD,Bus,3 or less,4.4,
 313300,Starvation Hill-Cust,BENNETTS ROAD,Bus,3 or less,10.0,
 313300,Starvation Hill-Cust,BOUNDARY ROAD,Bus,3 or less,11.8,
@@ -41637,7 +41656,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 328100,Sydenham Central,DURHAM STREET,Bus,3 or less,10.0,
 328100,Sydenham Central,HAZELDEAN ROAD,Bus,3 or less,11.0,
 328100,Sydenham Central,MONTREAL STREET,Bus,3 or less,102.4,
-328100,Sydenham Central,ORBELL STREET,Bus,3 or less,6.2,
+328100,Sydenham Central,ORBELL STREET,Bus,3 or less,18.1,
 328100,Sydenham Central,WORDSWORTH STREET,Bus,3 or less,12.5,
 328200,Spreydon South,COBHAM STREET,Bus,3 or less,6.0,
 328200,Spreydon South,HENNESSY PLACE,Bus,3 or less,29.9,
@@ -43125,7 +43144,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 102600,Puketotara,FLAX GROVE,All,3 or less,10.0,
 102600,Puketotara,MANAKO PLACE,All,4,7.0,28.1
 102600,Puketotara,MANGAKARETU ROAD,All,3 or less,3.8,
-102600,Puketotara,MONTROSE ROAD,All,5,6.3,31.5
+102600,Puketotara,MONTROSE ROAD,All,6,6.9,41.5
 102600,Puketotara,POPLAR LANE,All,3 or less,6.4,
 102600,Puketotara,PUKETOTARA ROAD,All,15,4.6,69.6
 102600,Puketotara,SPRINGBANK ROAD,All,3 or less,6.7,
@@ -43159,7 +43178,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 102800,Riverview,BLUE MARLIN DRIVE,All,5,5.6,27.9
 102800,Riverview,BLUE PENGUIN DRIVE,All,7,7.0,49.3
 102800,Riverview,COCHRANE DRIVE,All,3 or less,5.6,
-102800,Riverview,COTTLE WAY,All,3 or less,7.3,
+102800,Riverview,COTTLE WAY,All,3 or less,8.3,
 102800,Riverview,EDKINS ROAD,All,11,4.5,49.6
 102800,Riverview,JAMES KEMP PLACE,All,3 or less,5.0,
 102800,Riverview,KARAKA DRIVE,All,9,4.6,41.0
@@ -44489,7 +44508,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 108700,Marsden Bay,WAI PLACE,All,4,4.9,19.5
 108700,Marsden Bay,WAITEMATA DRIVE,All,3 or less,6.2,
 108800,Ruakaka,ATA-MAHINA WAY,All,3 or less,4.2,
-108800,Ruakaka,BREAM BAY DRIVE,All,11,6.2,68.5
+108800,Ruakaka,BREAM BAY DRIVE,All,12,6.5,78.5
 108800,Ruakaka,CAMELLIA AVENUE,All,3 or less,3.7,
 108800,Ruakaka,DUNE LAKE PLACE,All,3 or less,3.7,
 108800,Ruakaka,FLAX STREET,All,3 or less,2.3,
@@ -44760,7 +44779,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 109400,Ruawai-Matakohe,BLEDISLOE STREET,All,3 or less,6.0,
 109400,Ruawai-Matakohe,BULL ROAD,All,3 or less,3.2,
 109400,Ruawai-Matakohe,CHURCH ROAD,All,3 or less,10.0,
-109400,Ruawai-Matakohe,DUNN ROAD,All,3 or less,3.6,
+109400,Ruawai-Matakohe,DUNN ROAD,All,3 or less,5.7,
 109400,Ruawai-Matakohe,FLOUNDER ROAD,All,3 or less,4.6,
 109400,Ruawai-Matakohe,FREYBERG ROAD,All,3 or less,3.0,
 109400,Ruawai-Matakohe,GREENHILL ROAD,All,3 or less,10.0,
@@ -44974,6 +44993,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 109900,Mangawhai Heads,FINDLAY STREET,All,3 or less,10.0,
 109900,Mangawhai Heads,GREENVIEW DRIVE,All,3 or less,10.0,
 109900,Mangawhai Heads,GROVE ROAD,All,3 or less,9.2,
+109900,Mangawhai Heads,HAUMAKO LANE,All,3 or less,7.2,
 109900,Mangawhai Heads,HILLSIDE AVENUE,All,3 or less,6.0,
 109900,Mangawhai Heads,JACK BOYD DRIVE,All,15,7.5,113.2
 109900,Mangawhai Heads,JORDAN STREET,All,3 or less,4.3,
@@ -45380,6 +45400,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 111500,Tawharanui Peninsula,OMAHA DRIVE,All,6,8.5,51.2
 111500,Tawharanui Peninsula,OMAHA FLATS ROAD,All,8,14.7,117.5
 111500,Tawharanui Peninsula,PARAOA CRESCENT,All,3 or less,6.1,
+111500,Tawharanui Peninsula,PARRY COURT,All,3 or less,8.0,
 111500,Tawharanui Peninsula,PATIKI PLACE,All,3 or less,5.0,
 111500,Tawharanui Peninsula,PIONEER CRESCENT,All,4,4.9,19.6
 111500,Tawharanui Peninsula,POINT WELLS ROAD,All,21,9.0,189.2
@@ -45495,7 +45516,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 111900,Algies Bay-Scotts Landing,KOHATU ROA WAY,All,3 or less,10.0,
 111900,Algies Bay-Scotts Landing,MAHURANGI EAST ROAD,All,5,7.3,36.3
 111900,Algies Bay-Scotts Landing,MARTINS BAY ROAD,All,5,5.8,29.0
-111900,Algies Bay-Scotts Landing,MERA ROAD,All,6,5.0,30.3
+111900,Algies Bay-Scotts Landing,MERA ROAD,All,6,6.3,38.0
 111900,Algies Bay-Scotts Landing,MILLER WAY,All,3 or less,4.8,
 111900,Algies Bay-Scotts Landing,RIDGE ROAD,All,16,6.2,99.0
 111900,Algies Bay-Scotts Landing,SOPHIA ROAD,All,3 or less,27.5,
@@ -45548,7 +45569,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 112300,Helensville Rural,MANUKA GROVE,All,3 or less,5.0,
 112300,Helensville Rural,MINERVA AVENUE,All,3 or less,4.8,
 112300,Helensville Rural,POROKAIWHIRI AVENUE,All,3 or less,5.0,
-112300,Helensville Rural,RIMMER ROAD,All,3 or less,3.0,
+112300,Helensville Rural,RIMMER ROAD,All,3 or less,4.5,
 112300,Helensville Rural,RONGOMAI STREET,All,3 or less,6.0,
 112300,Helensville Rural,SHEFFIELD ROAD,All,3 or less,5.8,
 112300,Helensville Rural,STATE HIGHWAY 16,All,3 or less,3.8,
@@ -46048,7 +46069,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 114900,Whangaparaoa Central,TIROHANGA CRESCENT,All,3 or less,4.6,
 114900,Whangaparaoa Central,WADE RIVER ROAD,All,12,6.5,77.5
 114900,Whangaparaoa Central,WHANGAPARAOA ROAD,All,4,7.2,28.6
-114900,Whangaparaoa Central,WOODRIDGE DRIVE,All,5,5.1,25.3
+114900,Whangaparaoa Central,WOODRIDGE DRIVE,All,6,5.9,35.3
 115000,Kumeu-Huapai, STATE HIGHWAY 16,All,3 or less,11.7,
 115000,Kumeu-Huapai,APORO DRIVE,All,3 or less,4.6,
 115000,Kumeu-Huapai,ARA KAKARA AVENUE,All,3 or less,4.5,
@@ -46609,7 +46630,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 118000,Waitakere,NORTHFIELD ROAD,All,3 or less,8.0,
 118000,Waitakere,STEAM HAULER TRACK,All,3 or less,5.0,
 118000,Waitakere,STEED ROAD,All,3 or less,4.2,
-118000,Waitakere,SUNNYVALE ROAD,All,3 or less,5.6,
+118000,Waitakere,SUNNYVALE ROAD,All,4,6.7,26.9
 118000,Waitakere,SWANSON ROAD,All,3 or less,5.0,
 118000,Waitakere,TE HENGA ROAD,All,3 or less,4.9,
 118000,Waitakere,TOWNSHIP ROAD,All,5,4.5,22.4
@@ -46657,7 +46678,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 118300,Browns Bay Central,CLIFTON ROAD,All,3 or less,8.2,
 118300,Browns Bay Central,GLENCOE ROAD,All,5,5.6,28.0
 118300,Browns Bay Central,OBAN ROAD,All,3 or less,4.9,
-118300,Browns Bay Central,ORCHARD ROAD,All,3 or less,5.8,
+118300,Browns Bay Central,ORCHARD ROAD,All,3 or less,7.2,
 118300,Browns Bay Central,PATERSON MEWS,All,3 or less,8.0,
 118300,Browns Bay Central,STAPLEFORD CRESCENT,All,3 or less,3.3,
 118300,Browns Bay Central,VALLEY ROAD,All,3 or less,5.0,
@@ -46812,7 +46833,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 119400,Greenhithe South,SHELTER DRIVE,All,3 or less,4.7,
 119400,Greenhithe South,TAIMANA PLACE,All,3 or less,8.0,
 119400,Greenhithe South,TE KAWAU PASS,All,3 or less,10.5,
-119400,Greenhithe South,UPPER HARBOUR DRIVE,All,19,4.3,81.2
+119400,Greenhithe South,UPPER HARBOUR DRIVE,All,19,4.6,87.1
 119400,Greenhithe South,VIRIDIAN LANE,All,3 or less,5.0,
 119500,Murrays Bay West,AOTEAROA TERRACE,All,3 or less,7.5,
 119500,Murrays Bay West,BELLBIRD RISE,All,3 or less,6.0,
@@ -47176,7 +47197,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 121900,Totara Vale South,LAMBROWN DRIVE,All,3 or less,5.0,
 121900,Totara Vale South,SUNSET ROAD,All,3 or less,6.6,
 121900,Totara Vale South,TENBLESS COURT,All,3 or less,3.0,
-121900,Totara Vale South,WOODALL PLACE,All,3 or less,4.6,
+121900,Totara Vale South,WOODALL PLACE,All,3 or less,5.3,
 122000,Swanson,AIRDRIE ROAD,All,3 or less,40.0,
 122000,Swanson,ARTHUR ROLFE LANE,All,3 or less,4.8,
 122000,Swanson,BLEWITT COURT,All,3 or less,2.0,
@@ -47240,7 +47261,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 122400,Beach Haven East,FAIRCLOUGH ROAD,All,3 or less,3.5,
 122400,Beach Haven East,FORDHAM STREET,All,4,5.3,21.1
 122400,Beach Haven East,HAYMAN PLACE,All,3 or less,4.5,
-122400,Beach Haven East,JAPONICA DRIVE,All,3 or less,4.6,
+122400,Beach Haven East,JAPONICA DRIVE,All,3 or less,7.3,
 122400,Beach Haven East,LANCASTER ROAD,All,3 or less,4.5,
 122400,Beach Haven East,MARIE COSTELLO WAY,All,3 or less,3.8,
 122400,Beach Haven East,PACKHAM PLACE,All,3 or less,6.0,
@@ -47751,7 +47772,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 126200,Hillcrest East (Auckland),EBAN AVENUE,All,3 or less,2.8,
 126200,Hillcrest East (Auckland),HILLCREST AVENUE,All,3 or less,6.0,
 126200,Hillcrest East (Auckland),HUME DRIVE,All,3 or less,6.0,
-126200,Hillcrest East (Auckland),LYNDEN AVENUE,All,4,4.9,19.5
+126200,Hillcrest East (Auckland),LYNDEN AVENUE,All,5,5.9,29.5
 126200,Hillcrest East (Auckland),MOORE STREET,All,3 or less,7.5,
 126200,Hillcrest East (Auckland),MOUNTBATTEN AVENUE,All,3 or less,5.5,
 126200,Hillcrest East (Auckland),MUNSTEAD PLACE,All,3 or less,7.0,
@@ -47874,7 +47895,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 127000,Te Atatu South-Central,COVIL AVENUE,All,3 or less,5.0,
 127000,Te Atatu South-Central,FLANSHAW ROAD,All,3 or less,9.2,
 127000,Te Atatu South-Central,HIGHLIGHT PARADE,All,3 or less,7.9,
-127000,Te Atatu South-Central,JAEMONT AVENUE,All,4,5.8,23.2
+127000,Te Atatu South-Central,JAEMONT AVENUE,All,5,6.2,31.2
 127000,Te Atatu South-Central,MAREWA STREET,All,3 or less,2.0,
 127000,Te Atatu South-Central,MARLENE AVENUE,All,3 or less,10.0,
 127000,Te Atatu South-Central,MERCHANT AVENUE,All,3 or less,4.2,
@@ -47930,6 +47951,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 127500,Henderson Central,KEELING ROAD,All,3 or less,75.0,
 127500,Henderson Central,RAILSIDE AVENUE,All,3 or less,29.9,
 127600,Waiatarua,BENDALLS LANE,All,3 or less,10.0,
+127600,Waiatarua,BRABANT ROAD,All,3 or less,10.0,
 127600,Waiatarua,BUSH ROAD,All,3 or less,8.0,
 127600,Waiatarua,CASCADE AVENUE,All,3 or less,9.0,
 127600,Waiatarua,FOREST HILL ROAD,All,14,6.3,88.2
@@ -48300,7 +48322,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 130300,Westmere South-Western Springs,RICHMOND ROAD,All,3 or less,10.0,
 130300,Westmere South-Western Springs,WARNOCK STREET,All,3 or less,3.0,
 130300,Westmere South-Western Springs,WARWICK AVENUE,All,4,6.5,26.0
-130300,Westmere South-Western Springs,WEBBER STREET,All,6,6.9,41.1
+130300,Westmere South-Western Springs,WEBBER STREET,All,7,6.6,46.1
 130300,Westmere South-Western Springs,WELLPARK AVENUE,All,4,7.4,29.5
 130400,Ponsonby West,ALBANY ROAD,All,3 or less,9.0,
 130400,Ponsonby West,ARDMORE ROAD,All,4,5.1,20.3
@@ -48558,7 +48580,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 132300,New Lynn North,CASPIAN CLOSE,All,3 or less,3.0,
 132300,New Lynn North,COPLEY STREET,All,3 or less,4.0,
 132300,New Lynn North,KELSTON STREET,All,3 or less,5.7,
-132300,New Lynn North,KOROMIKO STREET,All,3 or less,5.3,
+132300,New Lynn North,KOROMIKO STREET,All,4,5.1,20.4
 132300,New Lynn North,KUAKA PLACE,All,3 or less,3.8,
 132300,New Lynn North,LYNWOOD ROAD,All,3 or less,4.3,
 132300,New Lynn North,MIRO STREET,All,3 or less,4.6,
@@ -48774,7 +48796,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 134700,Kaurilands,SUNRAY AVENUE,All,3 or less,5.3,
 134700,Kaurilands,TITIRANGI ROAD,All,8,7.8,62.0
 134700,Kaurilands,WILLOWBROOK PLACE,All,3 or less,6.0,
-134700,Kaurilands,WOODFERN CRESCENT,All,5,4.9,24.6
+134700,Kaurilands,WOODFERN CRESCENT,All,6,5.4,32.6
 134900,New Lynn Seabrook,GARDNER AVENUE,All,3 or less,4.6,
 134900,New Lynn Seabrook,HUTCHINSON AVENUE,All,5,4.4,22.2
 134900,New Lynn Seabrook,PARKER AVENUE,All,3 or less,3.8,
@@ -49029,10 +49051,10 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 137500,Laingholm,TANE ROAD,All,6,4.7,28.0
 137500,Laingholm,VICTORY ROAD,All,11,8.0,88.5
 137500,Laingholm,WARNER PARK AVENUE,All,3 or less,10.0,
-137500,Laingholm,WESTERN ROAD,All,3 or less,3.7,
+137500,Laingholm,WESTERN ROAD,All,4,4.1,16.2
 137600,Sandringham West,EDEN VIEW ROAD,All,3 or less,6.0,
 137600,Sandringham West,EUSTON ROAD,All,6,5.0,30.0
-137600,Sandringham West,FOWLDS AVENUE,All,3 or less,7.0,
+137600,Sandringham West,FOWLDS AVENUE,All,3 or less,8.0,
 137600,Sandringham West,HAVERSTOCK ROAD,All,3 or less,4.2,
 137600,Sandringham West,HAZELMERE ROAD,All,3 or less,5.5,
 137600,Sandringham West,MARNE ROAD,All,3 or less,6.0,
@@ -49234,7 +49256,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 139500,Blockhouse Bay East,FRANCIS CURTIS AVENUE,All,3 or less,6.7,
 139500,Blockhouse Bay East,LETTERKENNY PLACE,All,3 or less,5.3,
 139500,Blockhouse Bay East,LEWIS STREET,All,3 or less,8.2,
-139500,Blockhouse Bay East,LYNBROOKE AVENUE,All,5,5.6,28.1
+139500,Blockhouse Bay East,LYNBROOKE AVENUE,All,6,6.4,38.1
 139500,Blockhouse Bay East,MCFADZEAN DRIVE,All,3 or less,2.4,
 139500,Blockhouse Bay East,SHIPTON PLACE,All,3 or less,4.6,
 139500,Blockhouse Bay East,WHITNEY STREET,All,3 or less,3.7,
@@ -53655,6 +53677,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 169000,Hauraki Plains South,OHINEWAI ROAD,All,3 or less,6.0,
 169000,Hauraki Plains South,OTANE ROAD,All,3 or less,3.2,
 169000,Hauraki Plains South,RAKINO DRIVE,All,3 or less,3.0,
+169000,Hauraki Plains South,RATA STREET,All,3 or less,8.0,
 169000,Hauraki Plains South,RESERVOIR CANAL ROAD,All,3 or less,4.6,
 169000,Hauraki Plains South,STATE HIGHWAY 2,All,3 or less,23.2,
 169000,Hauraki Plains South,STATE HIGHWAY 27,All,3 or less,6.7,
@@ -54441,7 +54464,8 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 171900,Taupiri-Lake Kainui,TARAHEKE DRIVE,All,3 or less,7.5,
 171900,Taupiri-Lake Kainui,TAUTORO ROAD,All,4,7.8,31.0
 171900,Taupiri-Lake Kainui,TE ARA MAARIE,All,12,3.0,36.0
-171900,Taupiri-Lake Kainui,TE ARA TUPU,All,15,3.0,45.0
+171900,Taupiri-Lake Kainui,TE ARA MARIE,All,10,3.0,30.0
+171900,Taupiri-Lake Kainui,TE ARA TUPU,All,35,3.0,105.0
 171900,Taupiri-Lake Kainui,TE PUTU STREET,All,3 or less,8.0,
 171900,Taupiri-Lake Kainui,TURUTU PLACE,All,4,4.8,19.0
 171900,Taupiri-Lake Kainui,ZILLWOOD LANE,All,3 or less,6.0,
@@ -55093,7 +55117,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 174600,Waharoa-Peria,MILLS STREET,All,3 or less,4.7,
 174600,Waharoa-Peria,MORGAN ROAD,All,3 or less,19.5,
 174600,Waharoa-Peria,MOWBRAY ROAD,All,3 or less,56.1,
-174600,Waharoa-Peria,PERIA ROAD,All,6,19.2,115.2
+174600,Waharoa-Peria,PERIA ROAD,All,6,20.4,122.7
 174600,Waharoa-Peria,PITT STREET,All,3 or less,3.7,
 174600,Waharoa-Peria,STATE HIGHWAY 27,All,3 or less,28.0,
 174600,Waharoa-Peria,STATION ROAD,All,3 or less,14.7,
@@ -56110,7 +56134,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 179600,Peachgrove,TE AROHA STREET,All,3 or less,9.0,
 179600,Peachgrove,YOUNG STREET,All,3 or less,5.5,
 179700,Hamilton East Village,ALBERT STREET,All,9,6.2,56.0
-179700,Hamilton East Village,BEALE STREET,All,3 or less,4.0,
+179700,Hamilton East Village,BEALE STREET,All,3 or less,11.0,
 179700,Hamilton East Village,CLYDE STREET,All,3 or less,19.0,
 179700,Hamilton East Village,COOK STREET,All,3 or less,5.0,
 179700,Hamilton East Village,DAWSON STREET,All,3 or less,9.0,
@@ -56236,7 +56260,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 180800,Silverdale (Hamilton City),SILVERDALE ROAD,All,5,5.4,27.0
 180800,Silverdale (Hamilton City),SOUTHSEA CRESCENT,All,3 or less,4.7,
 180900,Glenview,BRUCE AVENUE,All,3 or less,7.0,
-180900,Glenview,GRETA STREET,All,4,4.3,17.0
+180900,Glenview,GRETA STREET,All,3 or less,4.3,
 180900,Glenview,HOMESTEAD PLACE,All,3 or less,10.0,
 180900,Glenview,KEITHA PLACE,All,3 or less,5.0,
 180900,Glenview,LEWIS STREET,All,3 or less,10.0,
@@ -56285,7 +56309,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 181200,Riverlea,BERKLEY AVENUE,All,3 or less,23.7,
 181200,Riverlea,BEVERLEY CRESCENT,All,3 or less,5.5,
 181200,Riverlea,CALLARD PLACE,All,4,8.3,33.0
-181200,Riverlea,CHESTERMAN ROAD,All,3 or less,6.0,
+181200,Riverlea,CHESTERMAN ROAD,All,3 or less,7.3,
 181200,Riverlea,COBHAM DRIVE,All,3 or less,52.5,
 181200,Riverlea,COTEBROOK LANE,All,3 or less,3.0,
 181200,Riverlea,CRANWELL PLACE,All,3 or less,5.0,
@@ -56515,7 +56539,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 182500,Karapiro,RIVERSIDE LANE,All,3 or less,9.0,
 182500,Karapiro,SHW 1,All,4,9.1,36.4
 182500,Karapiro,SMART ROAD,All,3 or less,8.0,
-182500,Karapiro,TAOTAOROA ROAD,All,3 or less,29.9,
+182500,Karapiro,TAOTAOROA ROAD,All,3 or less,22.5,
 182500,Karapiro,TE MIRO ROAD,All,12,9.5,114.2
 182500,Karapiro,THORNTON ROAD,All,3 or less,6.0,
 182500,Karapiro,TIRAU ROAD,All,3 or less,17.5,
@@ -56528,7 +56552,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 182600,Cambridge North,CARNATION COURT,All,3 or less,9.0,
 182600,Cambridge North,CLEMENTS LANE,All,3 or less,6.0,
 182600,Cambridge North,COOPER CRESCENT,All,4,9.4,37.7
-182600,Cambridge North,COTTER PLACE,All,3 or less,8.0,
+182600,Cambridge North,COTTER PLACE,All,3 or less,9.0,
 182600,Cambridge North,HARRISON CLOSE,All,3 or less,10.0,
 182600,Cambridge North,HOMESTEAD LANE,All,3 or less,3.3,
 182600,Cambridge North,HONISS PLACE,All,3 or less,8.3,
@@ -56580,7 +56604,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 182800,Cambridge East,BOWEN STREET,All,3 or less,3.5,
 182800,Cambridge East,BUCKLAND PLACE,All,3 or less,5.0,
 182800,Cambridge East,CORRIELEA CRESCENT,All,3 or less,3.0,
-182800,Cambridge East,GROSVENOR STREET,All,4,9.9,39.4
+182800,Cambridge East,GROSVENOR STREET,All,5,10.3,51.4
 182800,Cambridge East,KING STREET,All,5,7.4,36.9
 182800,Cambridge East,MACLEAN STREET,All,3 or less,3.6,
 182800,Cambridge East,PRINCES STREET,All,8,8.3,66.6
@@ -57666,7 +57690,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 189400,Wharewaka,MARU TERRACE,All,3 or less,10.0,
 189400,Wharewaka,MATATA WAY,All,3 or less,7.9,
 189400,Wharewaka,MAUNGANAMU DRIVE,All,4,7.0,28.0
-189400,Wharewaka,NEINEI PLACE,All,3 or less,10.0,
+189400,Wharewaka,NEINEI PLACE,All,3 or less,12.5,
 189400,Wharewaka,NGARU CRESCENT,All,4,6.6,26.3
 189400,Wharewaka,NGATA STREET,All,3 or less,5.0,
 189400,Wharewaka,POKAKA CRESCENT,All,3 or less,6.0,
@@ -57795,7 +57819,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 190400,Athenree,ISLAND VISTA,All,3 or less,3.7,
 190400,Athenree,KOUTUNUI ROAD,All,7,5.4,37.6
 190400,Athenree,MARINA WAY,All,3 or less,5.3,
-190400,Athenree,POHUTUKAWA DRIVE,All,3 or less,8.0,
+190400,Athenree,POHUTUKAWA DRIVE,All,3 or less,7.0,
 190400,Athenree,RORETANA DRIVE,All,4,8.2,32.9
 190400,Athenree,SANDLEIGH DRIVE,All,3 or less,6.0,
 190400,Athenree,SEA VISTA,All,4,7.7,31.0
@@ -57805,7 +57829,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 190500,Aongatete,ARRAN DRIVE,All,6,6.4,38.3
 190500,Aongatete,BALLANTYNE WAY,All,11,5.7,62.9
 190500,Aongatete,BANKS DRIVE,All,3 or less,11.5,
-190500,Aongatete,BUSBY ROAD,All,7,5.5,38.7
+190500,Aongatete,BUSBY ROAD,All,8,6.1,48.7
 190500,Aongatete,CARNOUSTIE PLACE,All,3 or less,5.0,
 190500,Aongatete,CHARD ROAD,All,3 or less,6.0,
 190500,Aongatete,ELMWOOD ROAD,All,3 or less,5.6,
@@ -57962,7 +57986,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 191000,Omokoroa,JOSEPHINE PLACE,All,3 or less,5.0,
 191000,Omokoroa,KAYELENE PLACE,All,10,11.7,117.5
 191000,Omokoroa,LAKESIDE TERRACE,All,8,6.1,48.4
-191000,Omokoroa,LINKS VIEW DRIVE,All,3 or less,6.5,
+191000,Omokoroa,LINKS VIEW DRIVE,All,4,9.9,39.5
 191000,Omokoroa,LYNLEY PARK DRIVE,All,12,7.4,89.1
 191000,Omokoroa,MADELEINE PLACE,All,3 or less,7.5,
 191000,Omokoroa,MARGARET DRIVE,All,6,7.8,46.7
@@ -58982,7 +59006,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 195400,Pyes Pa North,TEAL PLACE,All,3 or less,6.7,
 195400,Pyes Pa North,TUPARE HEIGHTS,All,3 or less,4.6,
 195400,Pyes Pa North,WATERSIDE DRIVE,All,15,5.3,78.9
-195500,Arataki South,CARYSFORT STREET,All,3 or less,6.1,
+195500,Arataki South,CARYSFORT STREET,All,4,5.8,23.3
 195500,Arataki South,CONCORD AVENUE,All,5,5.8,29.0
 195500,Arataki South,CRANE STREET,All,3 or less,5.2,
 195500,Arataki South,DOVER PLACE,All,3 or less,5.0,
@@ -59424,7 +59448,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 197300,Doncaster,ALICE LANE,All,3 or less,6.0,
 197300,Doncaster,BELRAY PLACE,All,3 or less,5.0,
 197300,Doncaster,BLANCHE ROAD,All,5,6.7,33.5
-197300,Doncaster,CARRINGTON DRIVE,All,10,5.5,55.0
+197300,Doncaster,CARRINGTON DRIVE,All,11,5.5,61.0
 197300,Doncaster,DONCASTER DRIVE,All,9,10.3,93.0
 197300,Doncaster,DRABBLE CRESCENT,All,6,7.6,45.5
 197300,Doncaster,EVELYN PLACE,All,3 or less,6.0,
@@ -59448,7 +59472,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 197300,Doncaster,TREMOUGH BOULEVARD,All,3 or less,7.0,
 197300,Doncaster,TWIN OAK AVENUE,All,6,6.2,37.0
 197300,Doncaster,WHALEY AVENUE,All,3 or less,1.8,
-197400,Papamoa Beach South,BLAKE BOULEVARD,All,8,5.9,46.9
+197400,Papamoa Beach South,BLAKE BOULEVARD,All,8,6.5,51.9
 197400,Papamoa Beach South,BUTTERWORTH CRESCENT,All,4,5.7,22.9
 197400,Papamoa Beach South,COUTTS STREET,All,3 or less,3.8,
 197400,Papamoa Beach South,DALTON DRIVE,All,3 or less,6.3,
@@ -59540,6 +59564,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 197600,Wairakei,MARION CRESCENT,All,3 or less,5.3,
 197600,Wairakei,MOLLISIA LANE,All,3 or less,3.7,
 197600,Wairakei,MONARO PLACE,All,3 or less,8.0,
+197600,Wairakei,MONILIA WAY,All,3 or less,9.0,
 197600,Wairakei,MONTIA CLOSE,All,3 or less,7.5,
 197600,Wairakei,MONTIICOLA DRIVE,All,8,7.5,59.7
 197600,Wairakei,NGATAIERUA LANE,All,8,3.0,24.0
@@ -60082,7 +60107,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 201700,Kaingaroa-Whakarewarewa,GAVIN ROAD,All,3 or less,3.7,
 201700,Kaingaroa-Whakarewarewa,GROOME STREET,All,3 or less,5.0,
 201700,Kaingaroa-Whakarewarewa,HIGHLANDS ROAD,All,3 or less,12.0,
-201700,Kaingaroa-Whakarewarewa,MANAWA ROAD,All,3 or less,6.0,
+201700,Kaingaroa-Whakarewarewa,MANAWA ROAD,All,3 or less,13.0,
 201700,Kaingaroa-Whakarewarewa,MILLAR ROAD,All,6,4.8,28.7
 201700,Kaingaroa-Whakarewarewa,OKAREKA LOOP ROAD,All,3 or less,10.0,
 201700,Kaingaroa-Whakarewarewa,PETES WAY,All,4,8.5,33.9
@@ -60118,7 +60143,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 201800,Golden Springs,VAILE ROAD,All,3 or less,30.0,
 201800,Golden Springs,WAIKITE VALLEY ROAD,All,3 or less,5.0,
 201900,Manawahe,AWANUIARANGI ROAD,All,4,7.7,31.0
-201900,Manawahe,BRAEMAR ROAD,All,7,6.4,44.7
+201900,Manawahe,BRAEMAR ROAD,All,8,6.7,54.0
 201900,Manawahe,HEREPURU ROAD,All,3 or less,9.7,
 201900,Manawahe,KOKAKO HEIGHTS,All,3 or less,6.9,
 201900,Manawahe,MANAWAHE ROAD,All,5,5.9,29.5
@@ -61221,7 +61246,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 209400,Frimley,LARDON PLACE,All,3 or less,3.0,
 209400,Frimley,LOWRY PLACE,All,5,6.5,32.7
 209400,Frimley,LYNDHURST ROAD,All,4,10.0,40.0
-209400,Frimley,MATARIKI AVENUE,All,21,3.9,82.9
+209400,Frimley,MATARIKI AVENUE,All,22,4.0,87.1
 209400,Frimley,MCKAY CLOSE,All,3 or less,4.7,
 209400,Frimley,MEECH WAY,All,3 or less,6.0,
 209400,Frimley,NOTTINGLEY ROAD,All,5,7.8,38.8
@@ -61251,7 +61276,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 209600,Clive,LAWN ROAD,All,3 or less,10.0,
 209600,Clive,MAIN ROAD,All,9,12.8,115.4
 209600,Clive,MILL ROAD,All,5,5.0,25.0
-209600,Clive,OLD FERRY ROAD,All,3 or less,5.0,
+209600,Clive,OLD FERRY ROAD,All,3 or less,3.9,
 209600,Clive,PITT STREET,All,4,5.5,22.0
 209600,Clive,PLUMTREE LANE,All,3 or less,10.0,
 209600,Clive,READ CRESCENT,All,3 or less,6.0,
@@ -61402,7 +61427,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 210400,Karamu,BUCKINGHAM STREET,All,5,5.1,25.3
 210400,Karamu,CROSSES ROAD,All,3 or less,43.3,
 210400,Karamu,ESSEX CRESCENT,All,4,4.3,17.0
-210400,Karamu,FARMLET ROAD,All,5,7.4,37.0
+210400,Karamu,FARMLET ROAD,All,5,9.0,45.0
 210400,Karamu,GROOME PLACE,All,3 or less,30.0,
 210400,Karamu,HOWARD STREET,All,3 or less,10.0,
 210400,Karamu,MAIN ROAD,All,3 or less,9.4,
@@ -61578,7 +61603,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 211300,Haumoana-Te Awanga,REDWOOD PLACE,All,3 or less,7.0,
 211300,Haumoana-Te Awanga,ROCKWOOD PLACE,All,3 or less,10.0,
 211300,Haumoana-Te Awanga,SHRIMPTON ROAD,All,4,4.5,18.0
-211300,Haumoana-Te Awanga,TE AWANGA TERRACE,All,4,6.8,27.0
+211300,Haumoana-Te Awanga,TE AWANGA TERRACE,All,5,9.4,47.0
 211300,Haumoana-Te Awanga,TIRIMOANA PLACE,All,3 or less,5.0,
 211300,Haumoana-Te Awanga,UNAHI LANE,All,3 or less,6.5,
 211300,Haumoana-Te Awanga,WELLWOOD TERRACE,All,3 or less,4.5,
@@ -61592,7 +61617,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 211400,Lucknow,UPHAM STREET,All,3 or less,4.4,
 211500,Karanema-St Hill,BALE PLACE,All,3 or less,5.0,
 211500,Karanema-St Hill,BROOKVALE ROAD,All,4,4.7,18.6
-211500,Karanema-St Hill,EDEN LANE,All,3 or less,8.0,
+211500,Karanema-St Hill,EDEN LANE,All,3 or less,9.0,
 211500,Karanema-St Hill,GODDARD LANE,All,3 or less,7.0,
 211500,Karanema-St Hill,GUTHRIE ROAD,All,10,6.4,63.7
 211500,Karanema-St Hill,KARANEMA DRIVE,All,3 or less,4.0,
@@ -61903,7 +61928,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 213000,Taradale West,NICHOLAS STREET,All,3 or less,3.8,
 213000,Taradale West,OUTLOOK TERRACE,All,3 or less,5.0,
 213000,Taradale West,PUKEKURA PLACE,All,5,6.6,33.0
-213000,Taradale West,PUKETAPU ROAD,All,4,6.9,27.7
+213000,Taradale West,PUKETAPU ROAD,All,5,7.5,37.7
 213000,Taradale West,RHODES PLACE,All,3 or less,8.3,
 213000,Taradale West,RIDGEWAY TERRACE,All,3 or less,5.0,
 213000,Taradale West,SURREY STREET,All,6,6.2,37.3
@@ -62105,7 +62130,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 214000,Greenmeadows Central,BOWLING ROAD,All,3 or less,5.5,
 214000,Greenmeadows Central,GLOUCESTER STREET,All,3 or less,5.5,
 214000,Greenmeadows Central,LAURENT PLACE,All,5,4.7,23.3
-214000,Greenmeadows Central,OSIER ROAD,All,3 or less,5.0,
+214000,Greenmeadows Central,OSIER ROAD,All,3 or less,6.0,
 214000,Greenmeadows Central,PARK LANE,All,3 or less,4.8,
 214000,Greenmeadows Central,PARK ROAD,All,4,5.3,21.0
 214000,Greenmeadows Central,ROSS PLACE,All,3 or less,3.5,
@@ -62215,6 +62240,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 214800,Onekawa East,SCULLY CRESCENT,All,3 or less,5.5,
 214800,Onekawa East,WYATT AVENUE,All,3 or less,1.5,
 214800,Onekawa East,WYCLIFFE STREET,All,5,4.7,23.3
+214900,Tareha Reserve,ADDINGTON PLACE,All,3 or less,6.0,
 214900,Tareha Reserve,AINTREE PLACE,All,4,6.3,25.2
 214900,Tareha Reserve,ASCOT AVENUE,All,5,5.3,26.7
 214900,Tareha Reserve,CAULFIELD PLACE,All,4,3.8,15.0
@@ -62740,7 +62766,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 216900,Kawaroa,STANDISH STREET,All,3 or less,10.0,
 216900,Kawaroa,STOKE STREET,All,3 or less,1.0,
 216900,Kawaroa,VIVIAN STREET,All,3 or less,5.8,
-216900,Kawaroa,WALLACE PLACE,All,3 or less,3.0,
+216900,Kawaroa,WALLACE PLACE,All,3 or less,5.5,
 216900,Kawaroa,YOUNG STREET,All,3 or less,6.5,
 217000,New Plymouth Central,AUBREY STREET,All,3 or less,5.9,
 217000,New Plymouth Central,COURTENAY STREET,All,3 or less,11.0,
@@ -62914,7 +62940,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 217600,Bell Block East,JOSHUA PLACE,All,3 or less,5.0,
 217600,Bell Block East,JULES CRESCENT,All,10,6.5,64.7
 217600,Bell Block East,KEENE DRIVE,All,5,6.2,31.1
-217600,Bell Block East,LONGSTAFF DRIVE,All,3 or less,7.6,
+217600,Bell Block East,LONGSTAFF DRIVE,All,3 or less,9.3,
 217600,Bell Block East,MANGATI ROAD,All,6,6.1,36.6
 217600,Bell Block East,MARALYN PLACE,All,3 or less,15.6,
 217600,Bell Block East,MEADE PLACE,All,3 or less,6.0,
@@ -63200,7 +63226,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 218900,Waitara East,IHAIA STREET,All,3 or less,3.7,
 218900,Waitara East,IWA ITI STREET,All,3 or less,4.2,
 218900,Waitara East,IWANUI CLOSE,All,3 or less,5.0,
-218900,Waitara East,KING STREET,All,4,7.1,28.3
+218900,Waitara East,KING STREET,All,5,6.6,32.8
 218900,Waitara East,LEON PLACE,All,3 or less,3.0,
 218900,Waitara East,LESLIE STREET,All,3 or less,7.5,
 218900,Waitara East,MACE STREET,All,3 or less,4.8,
@@ -63516,6 +63542,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 220500,Cape Egmont,PUNGAREHU ROAD,All,3 or less,4.3,
 220500,Cape Egmont,PUNIHO ROAD,All,3 or less,9.0,
 220500,Cape Egmont,SOUTH ROAD,All,13,11.2,145.8
+220500,Cape Egmont,STENT ROAD,All,3 or less,10.0,
 220500,Cape Egmont,UPPER NEWALL ROAD,All,3 or less,5.8,
 220500,Cape Egmont,UPPER PUNIHO ROAD,All,3 or less,6.0,
 220500,Cape Egmont,WAREA ROAD,All,3 or less,3.0,
@@ -63623,6 +63650,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 221200,Te Roti-Moeroa,TIROMOANA ROAD,All,3 or less,9.9,
 221300,Egmont Showgrounds,BURNSIDE AVENUE,All,3 or less,9.9,
 221300,Egmont Showgrounds,COUNTY DRIVE,All,5,6.2,31.0
+221300,Egmont Showgrounds,EDNA WILLS PLACE,All,3 or less,6.0,
 221300,Egmont Showgrounds,FITZGERALD ROAD,All,5,13.0,65.0
 221300,Egmont Showgrounds,GLOVER ROAD,All,5,6.2,31.1
 221300,Egmont Showgrounds,GOODSON ROAD,All,3 or less,5.0,
@@ -63695,7 +63723,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 221600,Turuturu,TANNAHILL STREET,All,3 or less,3.7,
 221600,Turuturu,TAWA STREET,All,9,5.6,50.3
 221600,Turuturu,TAWHITI ROAD,All,3 or less,5.0,
-221600,Turuturu,TURUTURU ROAD,All,5,7.6,38.1
+221600,Turuturu,TURUTURU ROAD,All,6,8.4,50.1
 221600,Turuturu,WELCOME WAY,All,3 or less,7.0,
 221600,Turuturu,WYBOURNE ROAD,All,3 or less,8.0,
 221700,King Edward Park,ARGYLE STREET,All,6,5.6,33.3
@@ -65400,7 +65428,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 232500,Pihauatua,SHERE LANE,All,3 or less,4.9,
 232500,Pihauatua,TENNENT DRIVE,All,3 or less,10.0,
 232500,Pihauatua,TURITEA ROAD,All,3 or less,11.0,
-232500,Pihauatua,WHITMORE ROAD,All,3 or less,4.8,
+232500,Pihauatua,WHITMORE ROAD,All,3 or less,6.5,
 232600,Aokautere Rural,CASTLEBRIDGE LANE,All,3 or less,9.9,
 232600,Aokautere Rural,CHATFIELD LANE,All,3 or less,7.8,
 232600,Aokautere Rural,COUNTY HEIGHTS DRIVE,All,3 or less,6.7,
@@ -65736,9 +65764,10 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 234400,Waitarere,TRUEBRIDGE DRIVE,All,3 or less,6.9,
 234400,Waitarere,TWIN PEAKS GRVE,All,3 or less,10.0,
 234400,Waitarere,WAITARERE BEACH ROAD,All,8,8.2,65.9
-234400,Waitarere,WAITARERE RISE AVENUE,All,3 or less,5.0,
+234400,Waitarere,WAITARERE RISE AVENUE,All,3 or less,7.5,
 234400,Waitarere,WAKA TETE PLACE,All,4,8.3,33.0
 234500,Waikawa (Horowhenua District),ARAWHATA ROAD,All,3 or less,3.0,
+234500,Waikawa (Horowhenua District),DRAKE STREET,All,3 or less,6.0,
 234500,Waikawa (Horowhenua District),EMMA DRIVE,All,3 or less,5.0,
 234500,Waikawa (Horowhenua District),HOKIO SAND ROAD,All,5,9.5,47.4
 234500,Waikawa (Horowhenua District),KRISTIN PLACE,All,3 or less,5.0,
@@ -66029,7 +66058,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 236300,Otaki Beach,SEAGRASS PLACE,All,5,5.6,28.0
 236300,Otaki Beach,TASMAN ROAD,All,3 or less,4.2,
 236300,Otaki Beach,THE AVENUE,All,3 or less,2.0,
-236300,Otaki Beach,TOI STREET,All,3 or less,3.2,
+236300,Otaki Beach,TOI STREET,All,4,4.4,17.7
 236400,Forest Lakes (Kapiti Coast District),FOREST LAKES ROAD,All,3 or less,9.6,
 236400,Forest Lakes (Kapiti Coast District),GREENWOOD BOULEVARD,All,3 or less,8.3,
 236400,Forest Lakes (Kapiti Coast District),MAIN ROAD,All,3 or less,10.0,
@@ -66545,7 +66574,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 238100,Waikanae East,KAREAREA AVENUE,All,3 or less,5.0,
 238100,Waikanae East,KEA STREET,All,3 or less,8.8,
 238100,Waikanae East,KERERU STREET,All,3 or less,3.7,
-238100,Waikanae East,KOTARE STREET,All,14,4.9,68.7
+238100,Waikanae East,KOTARE STREET,All,14,5.3,73.7
 238100,Waikanae East,MATATA PLACE,All,3 or less,7.6,
 238100,Waikanae East,MATENGA STREET,All,6,4.6,27.3
 238100,Waikanae East,MATUHI STREET,All,4,5.3,21.0
@@ -66774,7 +66803,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 239600,Camborne,PENSILVA CLOSE,All,3 or less,8.3,
 239600,Camborne,POPE STREET,All,6,5.5,32.7
 239600,Camborne,ST AUSTELL CLOSE,All,3 or less,5.9,
-239600,Camborne,ST IVES DRIVE,All,3 or less,3.8,
+239600,Camborne,ST IVES DRIVE,All,4,5.4,21.4
 239600,Camborne,SUNFLOWER CLOSE,All,3 or less,2.2,
 239600,Camborne,TAUPO CRESCENT,All,3 or less,8.0,
 239600,Camborne,TREGEAR PLACE,All,3 or less,2.7,
@@ -67013,7 +67042,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 241000,Cannons Creek East,PEREMA LEASI LANE,All,7,5.0,35.0
 241000,Cannons Creek East,WARSPITE AVENUE,All,3 or less,4.8,
 241100,Cannons Creek South,NORTHUMBERLAND STREET,All,3 or less,5.0,
-241100,Cannons Creek South,SIEVERS GROVE,All,5,5.0,25.0
+241100,Cannons Creek South,SIEVERS GROVE,All,4,5.0,20.0
 241100,Cannons Creek South,SWANSEA STREET,All,3 or less,5.0,
 241200,Akatarawa,AKATARAWA ROAD,All,3 or less,5.0,
 241200,Akatarawa,BULLS RUN ROAD,All,3 or less,6.5,
@@ -67386,6 +67415,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 243500,Normandale,EASTVIEW GROVE,All,3 or less,9.0,
 243500,Normandale,HARBOUR VIEW ROAD,All,5,5.5,27.7
 243500,Normandale,NORMANDALE ROAD,All,12,5.9,71.3
+243500,Normandale,PAE ARIKI PLACE,All,3 or less,10.0,
 243500,Normandale,PANORAMA GROVE,All,3 or less,6.8,
 243500,Normandale,PEKANGA ROAD,All,3 or less,4.0,
 243500,Normandale,POKOHIWI ROAD,All,4,6.4,25.8
@@ -67534,6 +67564,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 244700,Petone East,WILLIAM STREET,All,3 or less,4.6,
 244800,Hutt Central South,CHILTON GROVE,All,3 or less,7.7,
 244800,Hutt Central South,COLIN GROVE,All,3 or less,8.2,
+244800,Hutt Central South,CORNWALL STREET,All,3 or less,5.0,
 244800,Hutt Central South,EPUNI STREET,All,3 or less,5.0,
 244800,Hutt Central South,HAUTANA SQUARE,All,3 or less,10.0,
 244800,Hutt Central South,HAUTANA STREET,All,3 or less,6.8,
@@ -68368,7 +68399,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 250300,Wadestown,WELD STREET,All,3 or less,3.5,
 250400,Karori South,BAXTER WAY,All,3 or less,3.7,
 250400,Karori South,BEATTY AVENUE,All,3 or less,5.0,
-250400,Karori South,BEAUCHAMP STREET,All,3 or less,7.0,
+250400,Karori South,BEAUCHAMP STREET,All,4,7.3,29.0
 250400,Karori South,BECKER WAY,All,3 or less,5.0,
 250400,Karori South,BURROWS AVENUE,All,3 or less,3.8,
 250400,Karori South,CAMPBELL STREET,All,3 or less,2.6,
@@ -68780,7 +68811,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 254100,Miramar North,MORNINGTON ROAD,All,3 or less,20.0,
 254100,Miramar North,REVANS STREET,All,3 or less,9.5,
 254100,Miramar North,WEKA STREET,All,3 or less,5.0,
-254200,Kilbirnie East,COUTTS STREET,All,3 or less,27.0,
+254200,Kilbirnie East,COUTTS STREET,All,3 or less,20.0,
 254200,Kilbirnie East,KEMP STREET,All,3 or less,6.0,
 254200,Kilbirnie East,LONSDALE CRESCENT,All,3 or less,6.3,
 254200,Kilbirnie East,ROSS STREET,All,3 or less,6.0,
@@ -69381,7 +69412,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 257500,Featherston,WAITE STREET,All,4,5.5,22.0
 257500,Featherston,WAKEFIELD STREET,All,5,11.4,57.0
 257500,Featherston,WALLACE STREET,All,3 or less,8.0,
-257500,Featherston,WATT STREET,All,8,5.7,45.5
+257500,Featherston,WATT STREET,All,9,5.7,51.5
 257500,Featherston,WILLIAM BENTON STREET,All,3 or less,4.0,
 257500,Featherston,WOODWARD STREET EAST,All,3 or less,5.8,
 257700,Greytown,ARBOR PLACE,All,3 or less,10.0,
@@ -69506,7 +69537,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 258200,Oceanic Northland Region,ROCKINGHAM ROAD,All,3 or less,5.5,
 300300,Golden Bay/Mohua,AORERE VALLEY ROAD,All,3 or less,8.5,
 300300,Golden Bay/Mohua,BEACH ROAD,All,3 or less,4.8,
-300300,Golden Bay/Mohua,BISHOP ROAD,All,3 or less,6.4,
+300300,Golden Bay/Mohua,BISHOP ROAD,All,3 or less,7.6,
 300300,Golden Bay/Mohua,COLLINGWOOD-BAINHAM MAIN ROAD,All,7,6.5,45.3
 300300,Golden Bay/Mohua,COLLINGWOOD-PUPONGA MAIN ROAD,All,4,9.2,36.9
 300300,Golden Bay/Mohua,COLLINSON STREET,All,3 or less,10.0,
@@ -69522,7 +69553,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 300300,Golden Bay/Mohua,JAMES ROAD,All,3 or less,160.0,
 300300,Golden Bay/Mohua,KAIHOKA LAKES ROAD,All,3 or less,5.0,
 300300,Golden Bay/Mohua,LONG PLAIN ROAD,All,3 or less,7.4,
-300300,Golden Bay/Mohua,LOOKOUT ROAD,All,3 or less,5.0,
+300300,Golden Bay/Mohua,LOOKOUT ROAD,All,3 or less,7.5,
 300300,Golden Bay/Mohua,MAORI ROAD,All,3 or less,5.0,
 300300,Golden Bay/Mohua,MCCULLUM ROAD,All,3 or less,5.0,
 300300,Golden Bay/Mohua,MCDONALD PLACE,All,3 or less,5.3,
@@ -69687,7 +69718,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 300900,Upper Moutere,SUPPLEJACK VALLEY ROAD,All,3 or less,5.0,
 300900,Upper Moutere,THORN ROAD,All,3 or less,5.0,
 300900,Upper Moutere,THORPE-ORINOCO ROAD,All,3 or less,8.0,
-300900,Upper Moutere,WAIWHERO ROAD,All,11,6.7,74.0
+300900,Upper Moutere,WAIWHERO ROAD,All,12,6.5,78.5
 300900,Upper Moutere,WILLS ROAD,All,5,10.4,52.0
 300900,Upper Moutere,WIN VALLEY ROAD,All,3 or less,3.0,
 301000,Lower Moutere,BATCHELOR FORD ROAD,All,3 or less,10.0,
@@ -70030,7 +70061,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 302400,Richmond West (Tasman District),BEACH ROAD,All,3 or less,223.1,
 302400,Richmond West (Tasman District),BEDFONT STREET,All,3 or less,5.0,
 302400,Richmond West (Tasman District),BERRYFIELD DRIVE,All,7,6.1,42.6
-302400,Richmond West (Tasman District),BORCK AVENUE,All,3 or less,6.7,
+302400,Richmond West (Tasman District),BORCK AVENUE,All,4,7.0,28.0
 302400,Richmond West (Tasman District),BROCK WAY,All,3 or less,100.0,
 302400,Richmond West (Tasman District),CAMBERLEY ROAD,All,3 or less,4.8,
 302400,Richmond West (Tasman District),CARMINE CRESCENT,All,3 or less,4.9,
@@ -70078,7 +70109,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 302500,Wakefield Rural,HOULT VALLEY ROAD WEST,All,3 or less,14.0,
 302500,Wakefield Rural,IRVINE ROAD,All,3 or less,6.8,
 302500,Wakefield Rural,LEE VALLEY ROAD,All,3 or less,5.0,
-302500,Wakefield Rural,LORD RUTHERFORD ROAD SOUTH,All,3 or less,5.6,
+302500,Wakefield Rural,LORD RUTHERFORD ROAD SOUTH,All,3 or less,9.5,
 302500,Wakefield Rural,MAIN ROAD SPRING GROVE,All,7,11.8,82.4
 302500,Wakefield Rural,MOORE ROAD,All,3 or less,29.6,
 302500,Wakefield Rural,MOUNT HESLINGTON ROAD,All,10,10.1,101.1
@@ -70089,6 +70120,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 302500,Wakefield Rural,TRASS VALLEY ROAD,All,3 or less,10.0,
 302500,Wakefield Rural,WAIROA GORGE ROAD,All,5,11.0,55.0
 302500,Wakefield Rural,WAKEFIELD-KOHATU HIGHWAY,All,4,10.8,43.3
+302500,Wakefield Rural,WATKINS LANE,All,3 or less,6.0,
 302600,Brightwater,ARA O WAONUI,All,3 or less,8.0,
 302600,Brightwater,BEN NEVIS CRESCENT,All,3 or less,4.6,
 302600,Brightwater,BRYANT ROAD,All,3 or less,2.2,
@@ -70267,7 +70299,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 303300,Easby Park,WARREN KELLY STREET,All,3 or less,3.8,
 303300,Easby Park,WARWICK STREET,All,3 or less,6.0,
 303300,Easby Park,WILKES STREET,All,3 or less,3.7,
-303300,Easby Park,WILLIAM STREET,All,5,7.0,35.1
+303300,Easby Park,WILLIAM STREET,All,6,7.2,43.1
 303400,Fairose,BRAMLEY STREET,All,3 or less,6.0,
 303400,Fairose,BRENDA LAWSON WAY,All,3 or less,3.8,
 303400,Fairose,BROADVIEW WAY,All,3 or less,5.0,
@@ -70429,7 +70461,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 304300,Atawhai,STRATHAVEN PLACE,All,3 or less,11.3,
 304300,Atawhai,SUNSET PLACE,All,3 or less,7.7,
 304300,Atawhai,TUI GLEN ROAD,All,5,6.1,30.5
-304300,Atawhai,WERNETH RIDGE,All,6,7.1,42.3
+304300,Atawhai,WERNETH RIDGE,All,7,7.5,52.3
 304300,Atawhai,WERNETH STREET,All,3 or less,3.8,
 304300,Atawhai,WHITEHEAD PLACE,All,3 or less,8.0,
 304300,Atawhai,YOUNG WAY,All,3 or less,8.3,
@@ -70478,7 +70510,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 304600,Tahuna Hills,BELLEVUE HEIGHTS,All,3 or less,6.0,
 304600,Tahuna Hills,BISLEY AVENUE,All,4,8.1,32.5
 304600,Tahuna Hills,BUCKINGHAM COURT,All,3 or less,5.6,
-304600,Tahuna Hills,CHAMBERLAIN STREET,All,14,5.8,80.8
+304600,Tahuna Hills,CHAMBERLAIN STREET,All,15,6.2,92.8
 304600,Tahuna Hills,CHAMPION TERRACE,All,3 or less,11.0,
 304600,Tahuna Hills,CLARENCE DRIVE,All,3 or less,7.5,
 304600,Tahuna Hills,COMMODORE PLACE,All,8,4.4,35.6
@@ -71130,7 +71162,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 307200,Lower Wairau,TYTLER STREET,All,3 or less,10.0,
 307200,Lower Wairau,WAIRAU BAR ROAD,All,3 or less,8.5,
 307200,Lower Wairau,WRATTS ROAD,All,6,18.5,111.0
-307300,Woodbourne,AERODROME ROAD,All,3 or less,9.0,
+307300,Woodbourne,AERODROME ROAD,All,4,8.8,35.0
 307300,Woodbourne,ALBERT GROVE,All,3 or less,4.2,
 307300,Woodbourne,ARLINGTON CLOSE,All,3 or less,6.0,
 307300,Woodbourne,AVIGNON PLACE,All,3 or less,5.0,
@@ -71448,7 +71480,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 308600,Witherlea East,ALANA STREET,All,3 or less,5.0,
 308600,Witherlea East,CARLYLE CRESCENT,All,3 or less,4.8,
 308600,Witherlea East,ELISHA DRIVE,All,5,6.2,30.9
-308600,Witherlea East,FYFFE STREET,All,6,5.0,29.7
+308600,Witherlea East,FYFFE STREET,All,6,6.3,37.7
 308600,Witherlea East,GLENDALE PLACE,All,3 or less,3.7,
 308600,Witherlea East,GLENHILL DRIVE,All,3 or less,3.3,
 308600,Witherlea East,GRANT PLACE,All,3 or less,7.5,
@@ -71675,7 +71707,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 310800,Greymouth Rural,KAIATA PARK DRIVE,All,3 or less,6.0,
 310800,Greymouth Rural,MAORI CREEK ROAD,All,3 or less,10.0,
 310800,Greymouth Rural,MARSDEN ROAD,All,3 or less,8.0,
-310800,Greymouth Rural,RUTHERGLEN ROAD,All,5,9.0,45.0
+310800,Greymouth Rural,RUTHERGLEN ROAD,All,6,8.5,51.0
 310800,Greymouth Rural,STATE HIGHWAY 7,All,3 or less,7.5,
 310800,Greymouth Rural,SUTTON ROAD,All,3 or less,4.0,
 310800,Greymouth Rural,WELSHMANS ROAD,All,3 or less,6.7,
@@ -71766,6 +71798,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 311700,Hokitika Rural,RUATAPU-ROSS ROAD,All,3 or less,10.0,
 311700,Hokitika Rural,RUSSELL ROAD,All,3 or less,2.5,
 311700,Hokitika Rural,SOUTHERNWOOD ROAD,All,3 or less,10.0,
+311700,Hokitika Rural,TAKUTAI TERRACE,All,3 or less,10.0,
 311700,Hokitika Rural,WOODSTOCK-RIMU ROAD,All,3 or less,8.0,
 311800,Waitaha,GAY STREET,All,3 or less,5.0,
 311800,Waitaha,MOORHOUSE STREET,All,3 or less,7.0,
@@ -71856,7 +71889,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 312400,Upper Hurunui,MEGOWANS ROAD,All,3 or less,5.0,
 312400,Upper Hurunui,MOORE STREET,All,3 or less,5.0,
 312400,Upper Hurunui,O'CARROLLS ROAD,All,3 or less,4.0,
-312400,Upper Hurunui,OXFORD STREET,All,3 or less,5.5,
+312400,Upper Hurunui,OXFORD STREET,All,3 or less,5.6,
 312400,Upper Hurunui,POWERS ROAD,All,3 or less,1.5,
 312400,Upper Hurunui,PRINCES STREET,All,4,4.8,19.0
 312400,Upper Hurunui,PYRAMID VALLEY ROAD,All,3 or less,20.0,
@@ -72145,7 +72178,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 313400,Loburn,FLETCHERS ROAD,All,3 or less,5.0,
 313400,Loburn,FORESTRY ROAD,All,3 or less,6.0,
 313400,Loburn,GLENBRAE PLACE,All,3 or less,5.8,
-313400,Loburn,HENRYS FORD ROAD,All,3 or less,7.5,
+313400,Loburn,HENRYS FORD ROAD,All,3 or less,10.0,
 313400,Loburn,HODGSONS ROAD,All,3 or less,8.0,
 313400,Loburn,LEITH DRIVE,All,3 or less,5.7,
 313400,Loburn,LOBURN KOWAI ROAD,All,13,5.2,67.4
@@ -72525,7 +72558,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 314800,Mandeville-Ohoka,MANDEVILLE ROAD,All,5,8.4,42.1
 314800,Mandeville-Ohoka,MCHUGHS ROAD,All,4,7.2,28.8
 314800,Mandeville-Ohoka,MCROBERTS ROAD,All,3 or less,9.3,
-314800,Mandeville-Ohoka,MILL ROAD,All,12,9.2,110.0
+314800,Mandeville-Ohoka,MILL ROAD,All,13,10.0,130.0
 314800,Mandeville-Ohoka,MILLL ROAD,All,3 or less,12.0,
 314800,Mandeville-Ohoka,MODENA PLACE,All,3 or less,4.6,
 314800,Mandeville-Ohoka,NO 10 ROAD,All,6,9.9,59.3
@@ -72770,7 +72803,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 315600,Pegasus Bay,EVERGREEN DRIVE,All,4,10.0,40.0
 315600,Pegasus Bay,FEATHERSTONE AVENUE,All,3 or less,5.0,
 315600,Pegasus Bay,FERRY ROAD,All,3 or less,6.0,
-315600,Pegasus Bay,FULLERS ROAD,All,3 or less,6.7,
+315600,Pegasus Bay,FULLERS ROAD,All,4,8.0,32.0
 315600,Pegasus Bay,GLADSTONE ROAD,All,3 or less,6.1,
 315600,Pegasus Bay,KAIN STREET,All,3 or less,7.5,
 315600,Pegasus Bay,LINTOTT STREET,All,3 or less,5.0,
@@ -73087,7 +73120,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 317400,Northwood,HENLEY GREEN,All,3 or less,8.0,
 317400,Northwood,HUSSEY ROAD,All,3 or less,10.0,
 317400,Northwood,JANAL PLACE,All,3 or less,5.0,
-317400,Northwood,JASPER PLACE,All,3 or less,3.0,
+317400,Northwood,JASPER PLACE,All,3 or less,5.5,
 317400,Northwood,MAHLET STREET,All,3 or less,4.0,
 317400,Northwood,MARBLE COURT,All,3 or less,6.4,
 317400,Northwood,MILLSTREAM DRIVE,All,3 or less,6.0,
@@ -73478,7 +73511,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 319500,Avonhead East,OAKDALE STREET,All,3 or less,5.0,
 319500,Avonhead East,RAVENNA STREET,All,3 or less,5.0,
 319500,Avonhead East,SHAFTESBURY STREET,All,3 or less,7.0,
-319500,Avonhead East,STAVELEY STREET,All,4,5.3,21.0
+319500,Avonhead East,STAVELEY STREET,All,5,5.4,27.0
 319500,Avonhead East,TINTERN AVENUE,All,3 or less,5.0,
 319600,Redwood East,CHERRYWOOD PLACE,All,3 or less,6.5,
 319600,Redwood East,CHIPPING LANE,All,3 or less,5.0,
@@ -73514,7 +73547,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 319700,Avonhead South,TOORAK AVENUE,All,3 or less,5.0,
 319700,Avonhead South,WITHELLS ROAD,All,3 or less,5.0,
 319700,Avonhead South,WOODBURY STREET,All,3 or less,5.0,
-319700,Avonhead South,YARDLEY STREET,All,3 or less,4.3,
+319700,Avonhead South,YARDLEY STREET,All,3 or less,4.7,
 319800,Riccarton Racecourse,BUCHANANS ROAD,All,3 or less,5.0,
 319800,Riccarton Racecourse,CICADA PLACE,All,3 or less,4.0,
 319800,Riccarton Racecourse,FIONA PLACE,All,3 or less,2.0,
@@ -73756,7 +73789,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 321300,Prestons,HENRIETTA STREET,All,3 or less,7.5,
 321300,Prestons,HINEAARI STREET,All,3 or less,6.0,
 321300,Prestons,KARERE AVENUE,All,6,6.0,36.1
-321300,Prestons,KATRINE DRIVE,All,3 or less,6.0,
+321300,Prestons,KATRINE DRIVE,All,3 or less,7.0,
 321300,Prestons,KAWHARU STREET,All,3 or less,4.5,
 321300,Prestons,KOHUNGA CRESCENT,All,5,5.6,28.0
 321300,Prestons,KOROWAI STREET,All,3 or less,6.0,
@@ -73887,7 +73920,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 321800,Bush Inn,HANRAHAN STREET,All,3 or less,4.0,
 321800,Bush Inn,ILAM ROAD,All,3 or less,10.0,
 321800,Bush Inn,NEWNHAM TERRACE,All,3 or less,5.0,
-321800,Bush Inn,WAIMAIRI ROAD,All,6,7.1,42.7
+321800,Bush Inn,WAIMAIRI ROAD,All,7,7.2,50.7
 321900,Awatea North,AWATEA GARDENS,All,4,5.7,22.7
 321900,Awatea North,AWATEA ROAD,All,3 or less,4.3,
 321900,Awatea North,CAUDRON ROAD,All,3 or less,5.0,
@@ -74743,7 +74776,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 327300,Halswell North,EL PATRON LANE,All,3 or less,5.0,
 327300,Halswell North,ELMSLIE GROVE,All,3 or less,10.0,
 327300,Halswell North,ENFORCE LANE,All,3 or less,6.1,
-327300,Halswell North,ERNEST GRAY PLACE,All,3 or less,5.3,
+327300,Halswell North,ERNEST GRAY PLACE,All,4,6.5,26.0
 327300,Halswell North,FRANCO ROAD,All,3 or less,5.0,
 327300,Halswell North,GARFORTH GREEN,All,3 or less,4.5,
 327300,Halswell North,GISELE CRESCENT,All,4,7.9,31.5
@@ -74897,7 +74930,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 328100,Sydenham Central,DURHAM STREET,All,3 or less,10.0,
 328100,Sydenham Central,HAZELDEAN ROAD,All,3 or less,11.0,
 328100,Sydenham Central,MONTREAL STREET,All,3 or less,102.4,
-328100,Sydenham Central,ORBELL STREET,All,3 or less,6.2,
+328100,Sydenham Central,ORBELL STREET,All,3 or less,18.1,
 328100,Sydenham Central,WORDSWORTH STREET,All,3 or less,12.5,
 328200,Spreydon South,BARRINGTON STREET,All,4,5.0,20.0
 328200,Spreydon South,COBHAM STREET,All,4,4.3,17.0
@@ -75073,7 +75106,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 329000,Kennedys Bush,THE RIDGE,All,3 or less,10.0,
 329000,Kennedys Bush,THE ROCKS,All,3 or less,10.0,
 329000,Kennedys Bush,THOMAS RICKERBY ROAD,All,3 or less,5.0,
-329000,Kennedys Bush,WATERFORD FARM ROAD,All,3 or less,7.0,
+329000,Kennedys Bush,WATERFORD FARM ROAD,All,3 or less,9.3,
 329000,Kennedys Bush,WATLINGS PLACE,All,4,6.0,24.0
 329000,Kennedys Bush,WELSH ROAD,All,3 or less,4.5,
 329000,Kennedys Bush,WHITES TRAMWAY ROAD,All,3 or less,5.0,
@@ -75348,7 +75381,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 330500,Ensors,MACKENZIE AVENUE,All,8,4.7,37.7
 330500,Ensors,RICHARDSON TERRACE,All,3 or less,3.0,
 330500,Ensors,SEAFORTH PLACE,All,3 or less,6.0,
-330500,Ensors,SILVESTER STREET,All,3 or less,10.0,
+330500,Ensors,SILVESTER STREET,All,3 or less,8.7,
 330500,Ensors,SULLIVAN AVENUE,All,4,5.0,20.0
 330500,Ensors,TABART STREET,All,3 or less,3.0,
 330500,Ensors,VINTNERS LANE,All,3 or less,5.0,
@@ -75566,6 +75599,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 331700,South New Brighton,ROCKING HORSE ROAD,All,19,5.9,112.6
 331700,South New Brighton,SANDRA STREET,All,3 or less,2.6,
 331700,South New Brighton,SEAFIELD PLACE,All,3 or less,5.0,
+331700,South New Brighton,TERN STREET,All,3 or less,8.0,
 331800,Brookhaven-Ferrymead,BRIDLE PATH ROAD,All,3 or less,50.0,
 331800,Brookhaven-Ferrymead,CHARLESWORTH STREET,All,5,6.6,33.1
 331800,Brookhaven-Ferrymead,DELTA WAY,All,3 or less,5.3,
@@ -75582,7 +75616,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 331900,Heathcote Valley,ARDTREA LANE,All,3 or less,8.4,
 331900,Heathcote Valley,AVOCA VALLEY ROAD,All,3 or less,8.0,
 331900,Heathcote Valley,BRIDLE PATH,All,3 or less,5.5,
-331900,Heathcote Valley,BRIDLE PATH ROAD,All,5,4.4,21.9
+331900,Heathcote Valley,BRIDLE PATH ROAD,All,6,6.2,36.9
 331900,Heathcote Valley,CARINYA LANE,All,3 or less,8.9,
 331900,Heathcote Valley,CASTLEVIEW LANE,All,3 or less,3.5,
 331900,Heathcote Valley,COOKS LANE,All,3 or less,10.0,
@@ -75620,7 +75654,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 332000,Mount Pleasant,CHALLIS PLACE,All,3 or less,5.0,
 332000,Mount Pleasant,CRAIGIEBURN LANE,All,3 or less,5.0,
 332000,Mount Pleasant,DRAYTON DRIVE,All,3 or less,4.8,
-332000,Mount Pleasant,HATHERLY LANE,All,3 or less,4.5,
+332000,Mount Pleasant,HATHERLY LANE,All,3 or less,4.7,
 332000,Mount Pleasant,HILLTOP LANE,All,4,6.5,26.0
 332000,Mount Pleasant,JANICE PLACE,All,3 or less,9.0,
 332000,Mount Pleasant,LA COSTA LANE,All,3 or less,8.3,
@@ -76778,7 +76812,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 336100,Lincoln East,ELLERSLIE LANE,All,3 or less,5.0,
 336100,Lincoln East,FARMVIEW LANE,All,3 or less,5.0,
 336100,Lincoln East,FAULKS DRIVE,All,7,7.1,49.6
-336100,Lincoln East,FIFE TUSCAN WAY,All,3 or less,7.9,
+336100,Lincoln East,FIFE TUSCAN WAY,All,3 or less,8.3,
 336100,Lincoln East,FLORENCE DRIVE,All,6,6.6,39.8
 336100,Lincoln East,FOXBRIDGE LANE,All,3 or less,5.0,
 336100,Lincoln East,FRANK CHITTOCK STREET,All,3 or less,7.5,
@@ -77028,6 +77062,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 337200,Chertsey,CORBETTS ROAD NORTH,All,3 or less,75.0,
 337200,Chertsey,DOBSONS FERRY ROAD,All,3 or less,8.2,
 337200,Chertsey,DORIE SCHOOL ROAD,All,3 or less,13.9,
+337200,Chertsey,DROMORE METHVEN ROAD,All,3 or less,8.0,
 337200,Chertsey,GARDINERS ROAD,All,3 or less,8.0,
 337200,Chertsey,GRIGGS ROAD,All,3 or less,32.5,
 337200,Chertsey,HAMPTONS ROAD,All,3 or less,50.0,
@@ -77075,7 +77110,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 337400,Allenton North,ARGYLE PLACE,All,3 or less,4.1,
 337400,Allenton North,BALMORAL PLACE,All,3 or less,2.0,
 337400,Allenton North,BATHURST STREET,All,3 or less,3.0,
-337400,Allenton North,BEAUVAIS PLACE,All,3 or less,7.7,
+337400,Allenton North,BEAUVAIS PLACE,All,4,10.8,43.0
 337400,Allenton North,BELT ROAD,All,3 or less,3.0,
 337400,Allenton North,BENNETT PLACE,All,3 or less,6.3,
 337400,Allenton North,CARTERS ROAD,All,3 or less,13.0,
@@ -77204,7 +77239,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 338100,Ashburton West,WILLS STREET,All,7,7.2,50.4
 338100,Ashburton West,WINTER STREET,All,3 or less,2.6,
 338200,Tinwald South,AGNES STREET,All,3 or less,6.5,
-338200,Tinwald South,ASHBURY DRIVE,All,4,6.3,25.0
+338200,Tinwald South,ASHBURY DRIVE,All,6,7.7,46.0
 338200,Tinwald South,CARTERS ROAD,All,3 or less,10.0,
 338200,Tinwald South,CARTERS TERRACE,All,6,45.8,274.9
 338200,Tinwald South,CATHERINE STREET,All,4,7.0,28.0
@@ -77442,7 +77477,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 339300,Temuka West,ST LEONARDS ROAD,All,3 or less,5.0,
 339300,Temuka West,STUDHOLME STREET,All,3 or less,5.9,
 339300,Temuka West,WALLINGFORD ROAD,All,3 or less,7.2,
-339300,Temuka West,WILKIN STREET,All,3 or less,5.0,
+339300,Temuka West,WILKIN STREET,All,3 or less,6.0,
 339300,Temuka West,WOOD STREET,All,3 or less,5.0,
 339400,Hadlow,BARTON ROAD,All,3 or less,10.0,
 339400,Hadlow,BASSETT ROAD,All,3 or less,10.0,
@@ -78072,7 +78107,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 343500,Lower Waitaki,MACS RIDGE ROAD,All,3 or less,5.0,
 343500,Lower Waitaki,OLD MILL ROAD,All,3 or less,10.0,
 343500,Lower Waitaki,ORBELL ROAD,All,3 or less,5.0,
-343500,Lower Waitaki,PARSONS ROAD,All,3 or less,7.0,
+343500,Lower Waitaki,PARSONS ROAD,All,4,7.8,31.0
 343500,Lower Waitaki,REDCASTLE ROAD,All,3 or less,5.0,
 343500,Lower Waitaki,SIMPSON ROAD,All,3 or less,3.1,
 343600,Waihemo, HERBERT-HAMPDEN ROAD,All,3 or less,6.2,
@@ -78827,7 +78862,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 346400,Cardrona,ATKINS ROAD,All,3 or less,8.8,
 346400,Cardrona,BALLANTYNE ROAD,All,13,7.5,97.2
 346400,Cardrona,BLACK PEAK ROAD,All,3 or less,4.0,
-346400,Cardrona,BUCHANAN RISE,All,3 or less,5.0,
+346400,Cardrona,BUCHANAN RISE,All,3 or less,7.5,
 346400,Cardrona,CARDRONA VALLEY ROAD,All,7,5.3,37.0
 346400,Cardrona,FAULKS ROAD,All,5,5.2,26.0
 346400,Cardrona,GOLDEN RIVER LANE,All,3 or less,5.0,
@@ -81117,7 +81152,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 360700,Donovan Park,VOGEL PLACE,All,3 or less,3.3,
 360800,Myross Bush,AERODROME ROAD,All,3 or less,10.0,
 360800,Myross Bush,BAINFIELD ROAD,All,6,7.3,44.0
-360800,Myross Bush,DRYSDALE ROAD,All,3 or less,5.3,
+360800,Myross Bush,DRYSDALE ROAD,All,4,6.5,26.0
 360800,Myross Bush,FAIRWEATHER ROAD,All,3 or less,7.5,
 360800,Myross Bush,FOX ROAD,All,3 or less,2.0,
 360800,Myross Bush,HIGHLAND RISE,All,3 or less,7.5,
@@ -81294,7 +81329,7 @@ StatisticalArea2Code,StatisticalArea2Name,PhysicalAddressStreet,MarketSegment,IC
 362400,Newfield,CENTRE STREET,All,3 or less,4.6,
 362400,Newfield,DOME STREET,All,4,4.7,18.8
 362400,Newfield,FORFAR CRESCENT,All,3 or less,9.5,
-362400,Newfield,JACK STREET,All,3 or less,7.5,
+362400,Newfield,JACK STREET,All,3 or less,5.0,
 362400,Newfield,KINMONT CRESCENT,All,3 or less,6.0,
 362400,Newfield,LIME STREET,All,3 or less,5.6,
 362400,Newfield,NORWOOD STREET,All,3 or less,3.2,
