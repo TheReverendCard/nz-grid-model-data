@@ -7,8 +7,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_all.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar_all&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "e513cca2b20cb93e42276c4eebbfe35fefdc7cbfcdbe7202de75cf8764e67cf4",
-      "source_status": "stale_transport"
+      "sha256": "19a83df535b6b1660c60f22a5c448ef752114066ebd466723c9586f51f63de18"
     },
     "installed_distributed_generation_trends_solar_only": {
       "content_length": "13903",
@@ -17,8 +16,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_only.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "9a27f2e96d8729bbce4cdc86b7ba307b5099bac57328fe8d836ef89159414609",
-      "source_status": "stale_transport"
+      "sha256": "dd2095bbebc84cb0dd06012d34e86f706a0bc81cb4d45c029d1ce117d3483eab"
     },
     "installed_distributed_generation_trends_solar_residential": {
       "content_length": "14800",
@@ -27,8 +25,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_residential.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar_all&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4&MarketSegment=Res",
-      "sha256": "6b35302f824be8ccf1a887786232f799122da655496a4509fd3a7ce565f106d2",
-      "source_status": "stale_transport"
+      "sha256": "b965418bcb0c826bb9b5dcf78ab7ca9a54529df8a8ed2ab9f663f966dba39b26"
     },
     "installed_distributed_generation_trends_solar_with_battery": {
       "content_length": "14725",
@@ -37,26 +34,25 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_with_battery.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solarplusbattery&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "205ff4268118c3484e6af16bf8d2a6b00686c4b697ebba5cf97d02f2254a5734",
-      "source_status": "stale_transport"
+      "sha256": "43aef1c33a04756af4d59399840d6cf3bcbddc51a6c6eea1d86f6ad1c00b0b52"
     },
     "solar_installations_by_region": {
       "content_length": "11290",
       "description": "Current solar installation counts/capacity by region and market segment from the Electricity Registry",
-      "etag": "0x8DF5E037D953D48",
-      "last_modified": "Sat, 19 Dec 2026 19:08:39 GMT",
+      "etag": "0x8DF5F95DCB802BE",
+      "last_modified": "Mon, 21 Dec 2026 19:08:56 GMT",
       "local_file": "data/distributed_generation/solar_installations_by_region.csv",
       "request_url": "https://emidatasets.blob.core.windows.net/publicdata/Datasets/Retail/SolarInstallations/SolarInstallationsByRegion.csv",
-      "sha256": "57cc6975ca4c20fcbcb912af530b81f31a26fc13d49a81b29d07a69d0bfeee98"
+      "sha256": "ce189f156395430867a9dc8ec99a803124e0b1083ad55e8dba1cc00b6183eba8"
     },
     "solar_installations_by_street": {
-      "content_length": "4395620",
+      "content_length": "4397512",
       "description": "Current street-level solar installation counts/capacity and market segment from the Electricity Registry",
-      "etag": "0x8DF5E0380EBDE11",
-      "last_modified": "Sat, 19 Dec 2026 19:08:45 GMT",
+      "etag": "0x8DF5F95E089BDAC",
+      "last_modified": "Mon, 21 Dec 2026 19:09:03 GMT",
       "local_file": "data/distributed_generation/solar_installations_by_street.csv",
       "request_url": "https://emidatasets.blob.core.windows.net/publicdata/Datasets/Retail/SolarInstallations/SolarInstallationsByStreet.csv",
-      "sha256": "bff1ab304602e10242b0ca5cf921cf497e692451eacfebe6f9751299823a8b42"
+      "sha256": "bd7f599329f65c0f7afac67ed6dcd8ae9e29785aca4cd032a9cd4cabd92460ef"
     }
   },
   "source": "New Zealand Electricity Authority EMI"

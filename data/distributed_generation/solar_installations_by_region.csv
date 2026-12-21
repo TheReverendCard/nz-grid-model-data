@@ -1,10 +1,10 @@
 RegionType,RegionCode,Region,MarketSegment,ICPs,GenerationCapacityKilowattsAvg,GenerationCapacityKilowattsSum
-NZ,NZ,New Zealand,Res,89873,6.1,552498.2
+NZ,NZ,New Zealand,Res,89873,6.1,552504.2
 NZ,NZ,New Zealand,Bus,8957,90.0,806071.5
-NZ,NZ,New Zealand,All,98830,13.7,1358569.6
-ISLAND,NI,North Island,Res,60831,6.0,365654.6
+NZ,NZ,New Zealand,All,98830,13.7,1358575.6
+ISLAND,NI,North Island,Res,60831,6.0,365660.6
 ISLAND,NI,North Island,Bus,6329,74.3,470443.2
-ISLAND,NI,North Island,All,67160,12.4,836097.8
+ISLAND,NI,North Island,All,67160,12.4,836103.8
 ISLAND,SI,South Island,Res,29042,6.4,186843.6
 ISLAND,SI,South Island,Bus,2628,127.7,335628.2
 ISLAND,SI,South Island,All,31670,16.5,522471.8
@@ -32,9 +32,9 @@ REG_COUNCIL,7,Taranaki,All,3175,12.4,39362.2
 REG_COUNCIL,8,Manawatu-Wanganui,Res,4261,6.3,26786.9
 REG_COUNCIL,8,Manawatu-Wanganui,Bus,451,26.0,11734.3
 REG_COUNCIL,8,Manawatu-Wanganui,All,4712,8.2,38521.1
-REG_COUNCIL,9,Wellington,Res,8245,6.0,49126.0
+REG_COUNCIL,9,Wellington,Res,8245,6.0,49132.0
 REG_COUNCIL,9,Wellington,Bus,434,34.9,15126.3
-REG_COUNCIL,9,Wellington,All,8679,7.4,64252.3
+REG_COUNCIL,9,Wellington,All,8679,7.4,64258.3
 REG_COUNCIL,16,Tasman,Res,2320,6.7,15659.9
 REG_COUNCIL,16,Tasman,Bus,225,36.2,8135.9
 REG_COUNCIL,16,Tasman,All,2545,9.4,23795.8
@@ -122,9 +122,9 @@ NWK_REPORTING_REGION,21,Manawatū (Powerco),All,2376,8.8,20890.8
 NWK_REPORTING_REGION,22,Kāpiti and Horowhenua (Electra),Res,2543,6.1,15395.7
 NWK_REPORTING_REGION,22,Kāpiti and Horowhenua (Electra),Bus,137,19.1,2614.2
 NWK_REPORTING_REGION,22,Kāpiti and Horowhenua (Electra),All,2680,6.7,18009.8
-NWK_REPORTING_REGION,23,Wellington (Wellington Electricity),Res,4701,5.6,26457.1
+NWK_REPORTING_REGION,23,Wellington (Wellington Electricity),Res,4701,5.6,26463.1
 NWK_REPORTING_REGION,23,Wellington (Wellington Electricity),Bus,202,29.5,5957.3
-NWK_REPORTING_REGION,23,Wellington (Wellington Electricity),All,4903,6.6,32414.5
+NWK_REPORTING_REGION,23,Wellington (Wellington Electricity),All,4903,6.6,32420.5
 NWK_REPORTING_REGION,24,Nelson (Nelson Electricity),Bus,3 or less,10.0,
 NWK_REPORTING_REGION,24,Nelson (Nelson Electricity),All,3 or less,10.0,
 NWK_REPORTING_REGION,25,Tasman (Network Tasman),Res,4151,6.3,26225.6
