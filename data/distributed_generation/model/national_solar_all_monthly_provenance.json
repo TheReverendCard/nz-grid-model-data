@@ -37,20 +37,20 @@
   "official_reconciliations": {
     "2026-11-30": {
       "direct_source": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar_all&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "direct_sha256": "528707d8b10c15555cfc52213a0c308132e3ed4b6b64184dc85ff08ec3fac355",
+      "direct_sha256": "fdf910adaa894d5eeb96d4a3440d90ea0c0fc1bf9ef662416ca04a100b58565f",
       "direct_row": {
         "month_end": "2026-11-30",
-        "icp_count": 98860,
-        "icp_uptake_rate_pct": 4.1536,
-        "installed_capacity_mw": 1358.938,
+        "icp_count": 98911,
+        "icp_uptake_rate_pct": 4.15574,
+        "installed_capacity_mw": 1359.674,
         "average_capacity_kw": 13.746,
-        "new_installations": 1806,
-        "average_new_install_capacity_kw": 26.236
+        "new_installations": 1835,
+        "average_new_install_capacity_kw": 25.977
       },
       "official_minus_derived": {
-        "icp_count": 216,
-        "installed_capacity_mw": 2.778,
-        "new_installations": 142
+        "icp_count": 267,
+        "installed_capacity_mw": 3.514,
+        "new_installations": 171
       }
     }
   }
