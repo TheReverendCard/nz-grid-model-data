@@ -61,22 +61,22 @@
   },
   "current_registry_snapshot": {
     "residential": {
-      "icps": 89955,
+      "icps": 89957,
       "average_capacity_kw": 6.2,
-      "capacity_mw": 553.3212
+      "capacity_mw": 553.338
     },
     "business": {
-      "icps": 8967,
-      "average_capacity_kw": 89.9,
-      "capacity_mw": 806.5135
+      "icps": 8969,
+      "average_capacity_kw": 90.0,
+      "capacity_mw": 806.9535
     },
     "all": {
-      "icps": 98922,
-      "average_capacity_kw": 13.7,
-      "capacity_mw": 1359.8348
+      "icps": 98926,
+      "average_capacity_kw": 13.8,
+      "capacity_mw": 1360.2916
     },
-    "regional_residential_capacity_mw_sum": 553.1667,
-    "regional_residential_icps_sum": 89950
+    "regional_residential_capacity_mw_sum": 553.1835,
+    "regional_residential_icps_sum": 89952
   },
   "model_use": {
     "distributed_solar_scope": "Future distributed-solar scenarios use <25 kW ICP adoption plus a separate 25 kW to <1 MW capacity component; >=1 MW is treated as utility-scale.",
