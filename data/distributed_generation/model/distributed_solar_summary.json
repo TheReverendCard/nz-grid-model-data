@@ -23,38 +23,38 @@
     "latest_trend": {
       "residential_solar": {
         "month_end": "2026-11-30",
-        "icp_count": 89955,
-        "icp_uptake_rate_pct": 4.42221,
-        "installed_capacity_mw": 553.321,
+        "icp_count": 89957,
+        "icp_uptake_rate_pct": 4.4223,
+        "installed_capacity_mw": 553.338,
         "average_capacity_kw": 6.151,
-        "new_installations": 1666,
-        "average_new_install_capacity_kw": 14.932
+        "new_installations": 1667,
+        "average_new_install_capacity_kw": 14.929
       },
       "all_solar": {
         "month_end": "2026-11-30",
-        "icp_count": 98922,
-        "icp_uptake_rate_pct": 4.15618,
-        "installed_capacity_mw": 1359.835,
-        "average_capacity_kw": 13.747,
-        "new_installations": 1841,
-        "average_new_install_capacity_kw": 25.952
+        "icp_count": 98926,
+        "icp_uptake_rate_pct": 4.15635,
+        "installed_capacity_mw": 1360.292,
+        "average_capacity_kw": 13.751,
+        "new_installations": 1842,
+        "average_new_install_capacity_kw": 25.943
       },
       "all_solar_source": "direct_ea_solar_all",
       "solar_battery_attachment": {
         "month_end": "2026-11-30",
-        "all_solar_icps": 98922,
-        "solar_only_icps": 72941,
-        "solar_plus_battery_icps": 25981,
-        "solar_plus_battery_icps_subtraction_check": 25981,
-        "battery_attachment_share_of_solar_pct": 26.26413,
-        "all_new_solar_installations": 1841,
+        "all_solar_icps": 98926,
+        "solar_only_icps": 72943,
+        "solar_plus_battery_icps": 25983,
+        "solar_plus_battery_icps_subtraction_check": 25983,
+        "battery_attachment_share_of_solar_pct": 26.26509,
+        "all_new_solar_installations": 1842,
         "new_solar_only_installations": 914,
-        "new_solar_plus_battery_installations": 927,
-        "new_solar_plus_battery_installations_subtraction_check": 927,
-        "battery_attachment_share_of_new_solar_pct": 50.35307,
-        "solar_plus_battery_registered_capacity_mw": 226.208,
+        "new_solar_plus_battery_installations": 928,
+        "new_solar_plus_battery_installations_subtraction_check": 928,
+        "battery_attachment_share_of_new_solar_pct": 50.38002,
+        "solar_plus_battery_registered_capacity_mw": 226.225,
         "solar_plus_battery_average_registered_kw": 8.707,
-        "solar_plus_battery_average_new_registered_kw": 11.87,
+        "solar_plus_battery_average_new_registered_kw": 11.868,
         "category_reliability": "post_2023_11_registry_categories"
       }
     }
