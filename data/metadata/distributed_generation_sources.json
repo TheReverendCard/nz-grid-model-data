@@ -7,7 +7,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_all.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar_all&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "abf599eab667b0e84c3fc198606d17ea8a39d063970c5b06120fe414fda56fd4"
+      "sha256": "6b71c011f71893bae0c3d36f4c131c406379bb7be44e9c682fc0c6de0de99a87"
     },
     "installed_distributed_generation_trends_solar_only": {
       "content_length": "13903",
@@ -16,7 +16,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_only.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "ff1e10dca407cecd32286039aea77a66e86811874e61a4cdbfc2a267bd6d057a"
+      "sha256": "089f95ee003ad8f113fd6ac32b256461fbe1ee205bf227fe7204bda49c3bcd5c"
     },
     "installed_distributed_generation_trends_solar_residential": {
       "content_length": "14800",
@@ -25,7 +25,7 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_residential.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solar_all&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4&MarketSegment=Res",
-      "sha256": "61377947705cb01fdccd77537e2339946c6b705d433dc8361a4a0af49e6f63be"
+      "sha256": "04dc86dd51a0bab3a1840578e5d97270a3fbf04e49809ee3bd5f2d62929c8cef"
     },
     "installed_distributed_generation_trends_solar_with_battery": {
       "content_length": "14725",
@@ -34,22 +34,22 @@
       "last_modified": "",
       "local_file": "data/distributed_generation/installed_dg_trends_solar_with_battery.csv",
       "request_url": "https://www.emi.ea.govt.nz/Retail/Download/DataReport/CSV/GUEHMT?DateFrom=20130901&FuelType=solarplusbattery&Show=CapacityAvg&_rsdr=ALL&_si=v%7C4",
-      "sha256": "8a76b2d6ff652bfd52ee5a08922ca0b6a695d7f1b00dfecfb5da3e3a343e21eb"
+      "sha256": "bd0da84b7d9660881ea1237156469b8a29b370ac5cbab763071fb22e7ca2c849"
     },
     "solar_installations_by_region": {
-      "content_length": "11291",
+      "content_length": "11296",
       "description": "Current solar installation counts/capacity by region and market segment from the Electricity Registry",
-      "etag": "0x8DF677180833301",
-      "last_modified": "Thu, 31 Dec 2026 19:08:49 GMT",
+      "etag": "0x8DF683AAC28D45B",
+      "last_modified": "Fri, 01 Jan 2027 19:08:51 GMT",
       "local_file": "data/distributed_generation/solar_installations_by_region.csv",
       "request_url": "https://emidatasets.blob.core.windows.net/publicdata/Datasets/Retail/SolarInstallations/SolarInstallationsByRegion.csv",
-      "sha256": "1031042bd7a3af58a5a8b74aa7c5ad7774f9dbcebc4fc154ee6fea0b92c00434"
+      "sha256": "81f1f15702e8c11b2a9072146ad42f27b2df9fe5ca6cb5961e08592655846b54"
     },
     "solar_installations_by_street": {
       "content_length": "4402572",
       "description": "Current street-level solar installation counts/capacity and market segment from the Electricity Registry",
-      "etag": "0x8DF6771841C574D",
-      "last_modified": "Thu, 31 Dec 2026 19:08:55 GMT",
+      "etag": "0x8DF683AAFB99C8A",
+      "last_modified": "Fri, 01 Jan 2027 19:08:57 GMT",
       "local_file": "data/distributed_generation/solar_installations_by_street.csv",
       "request_url": "https://emidatasets.blob.core.windows.net/publicdata/Datasets/Retail/SolarInstallations/SolarInstallationsByStreet.csv",
       "sha256": "b16994ced510a0d8be89e872ea76c291049fce4e5be7218fe0379213496a55e0"
